@@ -1,0 +1,196 @@
+- main [ref=f2e2]:
+  - region "Geographic exploration" [ref=f2e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f2e4]
+    - generic "Detailed geographic map" [ref=f2e159]:
+      - generic [ref=f2e160]:
+        - region "Map" [ref=f2e161]
+        - 'button "Selected inspiration: Coastal Denmark acceptance landmark" [ref=f2e450] [cursor=pointer]'
+      - group [ref=f2e164]:
+        - generic "Toggle attribution" [ref=f2e165]
+        - generic [ref=f2e166]:
+          - link "MapLibre" [ref=f2e168] [cursor=pointer]:
+            - /url: https://maplibre.org/
+          - text: "|"
+          - link "OpenFreeMap" [ref=f2e169] [cursor=pointer]:
+            - /url: https://openfreemap.org
+          - link "© OpenMapTiles" [ref=f2e170] [cursor=pointer]:
+            - /url: https://www.openmaptiles.org/
+          - text: Data from
+          - link "OpenStreetMap" [ref=f2e171] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+    - generic "Globe controls":
+      - generic [ref=f2e6]:
+        - button "＋ Add inspiration" [ref=f2e7] [cursor=pointer]
+        - button "Collection 11" [ref=f2e279] [cursor=pointer]
+      - generic [ref=f2e9]:
+        - strong [ref=f2e10]: Wanderlust
+        - generic [ref=f2e11]: Drag · scroll · select a marker
+      - generic [ref=f2e12]:
+        - button "Zoom out" [ref=f2e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=f2e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=f2e15] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f2e16]:
+      - button "Coastal Denmark acceptance landmark 55.68°, 12.57°" [ref=f2e452] [cursor=pointer]:
+        - text: Coastal Denmark acceptance landmark
+        - generic [ref=f2e453]: 55.68°, 12.57°
+      - button "Singapore acceptance landmark 1.35°, 103.82°" [ref=f2e454] [cursor=pointer]:
+        - text: Singapore acceptance landmark
+        - generic [ref=f2e455]: 1.35°, 103.82°
+    - status [ref=f2e18]: Detailed map ready · OpenFreeMap detail active · 2 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f2e19] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden] [ref=f2e20]:
+    - generic [ref=f2e21]:
+      - generic [ref=f2e22]:
+        - paragraph [ref=f2e23]: Your collection
+        - heading [level=2] [ref=f2e24]: Saved inspirations
+        - text: 11 of 11 inspirations
+      - button [ref=f2e25] [cursor=pointer]: ×
+    - paragraph [ref=f2e26]: Every inspiration is reachable here, including places without coordinates.
+    - search [ref=f2e27]:
+      - generic [ref=f2e28]:
+        - text: Search collection
+        - searchbox [ref=f2e29]
+      - generic [ref=f2e30]:
+        - generic [ref=f2e31]:
+          - text: Category
+          - combobox [ref=f2e32]
+        - generic [ref=f2e33]:
+          - text: Tag
+          - combobox [ref=f2e34]
+      - button [ref=f2e35] [cursor=pointer]: Clear filters
+    - paragraph [ref=f2e36]
+    - list [ref=f2e37]:
+      - listitem [ref=f2e456]:
+        - button [ref=f2e457] [cursor=pointer]:
+          - generic [ref=f2e458]:
+            - strong [ref=f2e459]: Coastal Denmark acceptance landmark
+            - generic [ref=f2e460]: 55.6761°, 12.5683°
+      - listitem [ref=f2e462]:
+        - button [ref=f2e463] [cursor=pointer]:
+          - generic [ref=f2e464]:
+            - strong [ref=f2e465]: Singapore acceptance landmark
+            - generic [ref=f2e466]: 1.3521°, 103.8198°
+      - listitem [ref=f2e468]:
+        - button [ref=f2e469] [cursor=pointer]:
+          - generic [ref=f2e470]:
+            - strong [ref=f2e471]: API observation test 92da2187
+            - generic [ref=f2e472]: Location not recorded
+      - listitem [ref=f2e474]:
+        - button [ref=f2e475] [cursor=pointer]:
+          - generic [ref=f2e476]:
+            - strong [ref=f2e477]: API source test two 7231f389
+            - generic [ref=f2e478]: Location not recorded
+      - listitem [ref=f2e480]:
+        - button [ref=f2e481] [cursor=pointer]:
+          - generic [ref=f2e482]:
+            - strong [ref=f2e483]: API source test one 7231f389
+            - generic [ref=f2e484]: Location not recorded
+      - listitem [ref=f2e486]:
+        - button [ref=f2e487] [cursor=pointer]:
+          - generic [ref=f2e488]:
+            - strong [ref=f2e489]: API observation test d77a5116
+            - generic [ref=f2e490]: Location not recorded
+      - listitem [ref=f2e492]:
+        - button [ref=f2e493] [cursor=pointer]:
+          - generic [ref=f2e494]:
+            - strong [ref=f2e495]: API source test two 9d078e62
+            - generic [ref=f2e496]: Location not recorded
+      - listitem [ref=f2e498]:
+        - button [ref=f2e499] [cursor=pointer]:
+          - generic [ref=f2e500]:
+            - strong [ref=f2e501]: API source test one 9d078e62
+            - generic [ref=f2e502]: Location not recorded
+      - listitem [ref=f2e504]:
+        - button [ref=f2e505] [cursor=pointer]:
+          - generic [ref=f2e506]:
+            - strong [ref=f2e507]: W06 browser verification 20261127
+            - generic [ref=f2e508]: Location not recorded · Synthetic observation journey
+      - listitem [ref=f2e510]:
+        - button [ref=f2e511] [cursor=pointer]:
+          - generic [ref=f2e512]:
+            - strong [ref=f2e513]: API source test two ef631631
+            - generic [ref=f2e514]: Location not recorded
+      - listitem [ref=f2e516]:
+        - button [ref=f2e517] [cursor=pointer]:
+          - generic [ref=f2e518]:
+            - strong [ref=f2e519]: API source test one ef631631
+            - generic [ref=f2e520]: Location not recorded
+    - region [ref=f2e39]:
+      - generic [ref=f2e40]:
+        - generic [ref=f2e41]:
+          - paragraph [ref=f2e42]: Reference shelf
+          - heading [level=2] [ref=f2e43]: Sources
+        - generic [ref=f2e117]: 10 sources
+      - generic [ref=f2e44]:
+        - generic [ref=f2e45]:
+          - text: URL (optional)
+          - textbox [ref=f2e46]:
+            - /placeholder: https://…
+        - generic [ref=f2e47]:
+          - text: Title (optional)
+          - textbox [ref=f2e48]
+        - generic [ref=f2e49]:
+          - text: Source type (optional)
+          - textbox [ref=f2e50]:
+            - /placeholder: Article, video, blog…
+        - button [ref=f2e51] [cursor=pointer]: Save source
+        - alert [ref=f2e52]
+      - list [ref=f2e118]:
+        - listitem [ref=f2e119]:
+          - generic [ref=f2e120]:
+            - button [ref=f2e121] [cursor=pointer]: W09 Synthetic Source
+            - generic [ref=f2e122]: Article
+        - listitem [ref=f2e123]:
+          - generic [ref=f2e124]:
+            - button [ref=f2e125] [cursor=pointer]: W08 source 988787c1
+            - generic [ref=f2e126]: Type not recorded
+        - listitem [ref=f2e127]:
+          - generic [ref=f2e128]:
+            - button [ref=f2e129] [cursor=pointer]: Synthetic unsupported article
+            - generic [ref=f2e130]: Article
+        - listitem [ref=f2e131]:
+          - generic [ref=f2e132]:
+            - button [ref=f2e133] [cursor=pointer]: Synthetic Kyoto Walkthrough
+            - generic [ref=f2e134]: YouTube video
+        - listitem [ref=f2e135]:
+          - generic [ref=f2e136]:
+            - button [ref=f2e137] [cursor=pointer]: API observation source 92da2187
+            - generic [ref=f2e138]: Type not recorded
+        - listitem [ref=f2e139]:
+          - generic [ref=f2e140]:
+            - button [ref=f2e141] [cursor=pointer]: API source 7231f389
+            - generic [ref=f2e142]: Type not recorded
+        - listitem [ref=f2e143]:
+          - generic [ref=f2e144]:
+            - button [ref=f2e145] [cursor=pointer]: API observation source d77a5116
+            - generic [ref=f2e146]: Type not recorded
+        - listitem [ref=f2e147]:
+          - generic [ref=f2e148]:
+            - button [ref=f2e149] [cursor=pointer]: API source 9d078e62
+            - generic [ref=f2e150]: Type not recorded
+        - listitem [ref=f2e151]:
+          - generic [ref=f2e152]:
+            - button [ref=f2e153] [cursor=pointer]: W06 browser source
+            - generic [ref=f2e154]: Video
+        - listitem [ref=f2e155]:
+          - generic [ref=f2e156]:
+            - button [ref=f2e157] [cursor=pointer]: API source ef631631
+            - generic [ref=f2e158]: Type not recorded
+  - complementary [aria-hidden] [ref=f2e535]:
+    - generic [ref=f2e54]:
+      - generic [ref=f2e55]:
+        - paragraph [ref=f2e56]: Selected place
+        - heading [level=2] [ref=f2e536]: Inspiration details
+      - button [active] [ref=f2e537] [cursor=pointer]: ×
+    - generic [ref=f2e59]:
+      - generic [ref=f2e525]:
+        - heading [level=3] [ref=f2e538]: Coastal Denmark acceptance landmark
+        - generic [ref=f2e527]:
+          - term [ref=f2e528]: Location
+          - definition [ref=f2e529]: 55.6761°, 12.5683°
+        - button [ref=f2e539] [cursor=pointer]: Edit
+      - region [ref=f2e540]:
+        - heading [level=4] [ref=f2e541]: Sources for this inspiration
+        - paragraph [ref=f2e533]: No sources linked yet.
+        - alert [ref=f2e534]

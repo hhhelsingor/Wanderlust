@@ -1,0 +1,172 @@
+- main [ref=f10e2]:
+  - region "Geographic exploration" [ref=f10e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f10e4]
+    - generic "Globe controls":
+      - generic [ref=f10e6]:
+        - button "＋ Add inspiration" [ref=f10e7] [cursor=pointer]
+        - button "Collection 10" [ref=f10e60] [cursor=pointer]
+      - generic [ref=f10e9]:
+        - strong [ref=f10e10]: Wanderlust
+        - generic [ref=f10e61]: Drag · scroll · select a marker
+      - generic [ref=f10e11]:
+        - button "Zoom out" [ref=f10e12] [cursor=pointer]: −
+        - button "Zoom in" [ref=f10e13] [cursor=pointer]: ＋
+        - button "Reset" [ref=f10e14] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f10e15]:
+      - button "W17-19 Denmark Test 56.16°, 10.20°" [ref=f10e168] [cursor=pointer]:
+        - text: W17-19 Denmark Test
+        - generic [ref=f10e169]: 56.16°, 10.20°
+    - status [ref=f10e17]: Local globe ready · 1 located marker.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f10e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden] [ref=f10e19]:
+    - generic [ref=f10e20]:
+      - generic [ref=f10e21]:
+        - paragraph [ref=f10e22]: Your collection
+        - heading [level=2] [ref=f10e23]: Saved inspirations
+        - text: 10 of 10 inspirations
+      - button [ref=f10e24] [cursor=pointer]: ×
+    - paragraph [ref=f10e25]: Every inspiration is reachable here, including places without coordinates.
+    - search [ref=f10e26]:
+      - generic [ref=f10e27]:
+        - text: Search collection
+        - searchbox [ref=f10e28]
+      - generic [ref=f10e29]:
+        - generic [ref=f10e30]:
+          - text: Category
+          - combobox [ref=f10e31]
+        - generic [ref=f10e32]:
+          - text: Tag
+          - combobox [ref=f10e33]
+      - button [ref=f10e34] [cursor=pointer]: Clear filters
+    - paragraph [ref=f10e35]
+    - list [ref=f10e36]:
+      - listitem [ref=f10e170]:
+        - button [ref=f10e171] [cursor=pointer]:
+          - generic [ref=f10e172]:
+            - strong [ref=f10e173]: W17-19 Denmark Test
+            - generic [ref=f10e174]: 56.1629°, 10.2039° · Temporary verification place
+      - listitem [ref=f10e176]:
+        - button [ref=f10e177] [cursor=pointer]:
+          - generic [ref=f10e178]:
+            - strong [ref=f10e179]: API observation test 92da2187
+            - generic [ref=f10e180]: Location not recorded
+      - listitem [ref=f10e182]:
+        - button [ref=f10e183] [cursor=pointer]:
+          - generic [ref=f10e184]:
+            - strong [ref=f10e185]: API source test two 7231f389
+            - generic [ref=f10e186]: Location not recorded
+      - listitem [ref=f10e188]:
+        - button [ref=f10e189] [cursor=pointer]:
+          - generic [ref=f10e190]:
+            - strong [ref=f10e191]: API source test one 7231f389
+            - generic [ref=f10e192]: Location not recorded
+      - listitem [ref=f10e194]:
+        - button [ref=f10e195] [cursor=pointer]:
+          - generic [ref=f10e196]:
+            - strong [ref=f10e197]: API observation test d77a5116
+            - generic [ref=f10e198]: Location not recorded
+      - listitem [ref=f10e200]:
+        - button [ref=f10e201] [cursor=pointer]:
+          - generic [ref=f10e202]:
+            - strong [ref=f10e203]: API source test two 9d078e62
+            - generic [ref=f10e204]: Location not recorded
+      - listitem [ref=f10e206]:
+        - button [ref=f10e207] [cursor=pointer]:
+          - generic [ref=f10e208]:
+            - strong [ref=f10e209]: API source test one 9d078e62
+            - generic [ref=f10e210]: Location not recorded
+      - listitem [ref=f10e212]:
+        - button [ref=f10e213] [cursor=pointer]:
+          - generic [ref=f10e214]:
+            - strong [ref=f10e215]: W06 browser verification 20261127
+            - generic [ref=f10e216]: Location not recorded · Synthetic observation journey
+      - listitem [ref=f10e218]:
+        - button [ref=f10e219] [cursor=pointer]:
+          - generic [ref=f10e220]:
+            - strong [ref=f10e221]: API source test two ef631631
+            - generic [ref=f10e222]: Location not recorded
+      - listitem [ref=f10e224]:
+        - button [ref=f10e225] [cursor=pointer]:
+          - generic [ref=f10e226]:
+            - strong [ref=f10e227]: API source test one ef631631
+            - generic [ref=f10e228]: Location not recorded
+    - region [ref=f10e38]:
+      - generic [ref=f10e39]:
+        - generic [ref=f10e40]:
+          - paragraph [ref=f10e41]: Reference shelf
+          - heading [level=2] [ref=f10e42]: Sources
+        - generic [ref=f10e125]: 10 sources
+      - generic [ref=f10e43]:
+        - generic [ref=f10e44]:
+          - text: URL (optional)
+          - textbox [ref=f10e45]:
+            - /placeholder: https://…
+        - generic [ref=f10e46]:
+          - text: Title (optional)
+          - textbox [ref=f10e47]
+        - generic [ref=f10e48]:
+          - text: Source type (optional)
+          - textbox [ref=f10e49]:
+            - /placeholder: Article, video, blog…
+        - button [ref=f10e50] [cursor=pointer]: Save source
+        - alert [ref=f10e51]
+      - list [ref=f10e126]:
+        - listitem [ref=f10e127]:
+          - generic [ref=f10e128]:
+            - button [ref=f10e129] [cursor=pointer]: W09 Synthetic Source
+            - generic [ref=f10e130]: Article
+        - listitem [ref=f10e131]:
+          - generic [ref=f10e132]:
+            - button [ref=f10e133] [cursor=pointer]: W08 source 988787c1
+            - generic [ref=f10e134]: Type not recorded
+        - listitem [ref=f10e135]:
+          - generic [ref=f10e136]:
+            - button [ref=f10e137] [cursor=pointer]: Synthetic unsupported article
+            - generic [ref=f10e138]: Article
+        - listitem [ref=f10e139]:
+          - generic [ref=f10e140]:
+            - button [ref=f10e141] [cursor=pointer]: Synthetic Kyoto Walkthrough
+            - generic [ref=f10e142]: YouTube video
+        - listitem [ref=f10e143]:
+          - generic [ref=f10e144]:
+            - button [ref=f10e145] [cursor=pointer]: API observation source 92da2187
+            - generic [ref=f10e146]: Type not recorded
+        - listitem [ref=f10e147]:
+          - generic [ref=f10e148]:
+            - button [ref=f10e149] [cursor=pointer]: API source 7231f389
+            - generic [ref=f10e150]: Type not recorded
+        - listitem [ref=f10e151]:
+          - generic [ref=f10e152]:
+            - button [ref=f10e153] [cursor=pointer]: API observation source d77a5116
+            - generic [ref=f10e154]: Type not recorded
+        - listitem [ref=f10e155]:
+          - generic [ref=f10e156]:
+            - button [ref=f10e157] [cursor=pointer]: API source 9d078e62
+            - generic [ref=f10e158]: Type not recorded
+        - listitem [ref=f10e159]:
+          - generic [ref=f10e160]:
+            - button [ref=f10e161] [cursor=pointer]: W06 browser source
+            - generic [ref=f10e162]: Video
+        - listitem [ref=f10e163]:
+          - generic [ref=f10e164]:
+            - button [ref=f10e165] [cursor=pointer]: API source ef631631
+            - generic [ref=f10e166]: Type not recorded
+  - complementary "Inspiration details" [ref=f10e230]:
+    - generic [ref=f10e53]:
+      - generic [ref=f10e54]:
+        - paragraph [ref=f10e55]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f10e231]
+      - button "Close place details" [ref=f10e232] [cursor=pointer]: ×
+    - generic [ref=f10e58]:
+      - generic [ref=f10e233]:
+        - heading "W17-19 Denmark Test" [level=3] [ref=f10e234]
+        - paragraph [ref=f10e235]: Temporary verification place
+        - generic [ref=f10e236]:
+          - term [ref=f10e237]: Location
+          - definition [ref=f10e238]: 56.1629°, 10.2039°
+        - button "Edit" [ref=f10e239] [cursor=pointer]
+      - region "Sources for this inspiration" [ref=f10e240]:
+        - heading "Sources for this inspiration" [level=4] [ref=f10e241]
+        - paragraph [ref=f10e242]: No sources linked yet.
+        - alert [ref=f10e243]

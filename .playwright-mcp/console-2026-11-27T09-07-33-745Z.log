@@ -1,0 +1,2 @@
+[     919ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:15273/favicon.ico:1
+[   33321ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:15273/api/inspirations/e42d03ce-63c4-47a3-bb9d-4c1e9c159a0e/sources/f93b8003-8eaa-44df-8605-71799a1ca6ab/observations:1

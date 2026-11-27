@@ -1,0 +1,10 @@
+- main [ref=f2e2]:
+  - heading "Wanderlust" [level=1] [ref=f2e3]
+  - paragraph [ref=f2e4]: Local environment is ready.
+  - generic [ref=f2e5]:
+    - term [ref=f2e6]: Environment
+    - definition [ref=f2e7]: w01-local
+    - term [ref=f2e8]: Running revision
+    - definition [ref=f2e9]: w01-src-038131913a093e04
+    - term [ref=f2e10]: Backend
+    - definition [ref=f2e11]: backend (ok)

@@ -1,0 +1,43 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "＋ Add source" [ref=e8] [cursor=pointer]
+        - button "Collection 5" [ref=e48] [cursor=pointer]
+      - generic [ref=e10]:
+        - strong [ref=e11]: Wanderlust
+        - generic [ref=e12]: Drag · scroll · select a marker
+      - generic [ref=e13]:
+        - button "Zoom out" [ref=e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=e16] [cursor=pointer]
+    - status [ref=e17]: Local globe ready · 4 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=e121]:
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - paragraph [ref=e124]: Selected place
+        - heading "Inspiration details" [level=2] [ref=e125]
+      - button "Close place details" [active] [ref=e126] [cursor=pointer]: ×
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - heading "W30 Unlocated Optional" [level=3] [ref=e129]
+        - generic [ref=e130]:
+          - term [ref=e131]: Location
+          - definition [ref=e132]: Location not recorded
+        - generic [ref=e133]:
+          - button "Edit" [ref=e134] [cursor=pointer]
+          - button "Delete inspiration" [ref=e135] [cursor=pointer]
+      - region "Sources for this inspiration" [ref=e136]:
+        - heading "Sources for this inspiration" [level=4] [ref=e137]
+        - paragraph [ref=e138]: No sources linked yet.
+        - generic [ref=e139]:
+          - combobox "Source to link" [ref=e140]:
+            - option "Choose a source…" [selected]
+            - option "Wonders of Singapore, More Travel Please"
+            - option "Best things to do in Singapore 2027 - Island Hopper TV"
+          - button "Link source" [ref=e141] [cursor=pointer]
+        - alert [ref=e142]

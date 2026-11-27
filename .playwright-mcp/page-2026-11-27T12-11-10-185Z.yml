@@ -1,0 +1,233 @@
+- main [ref=f7e2]:
+  - region "Geographic exploration" [ref=f7e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f7e4]
+    - generic "Detailed geographic map" [ref=f7e325]:
+      - generic [ref=f7e326]:
+        - region "Map" [ref=f7e327]
+        - 'button "Selected inspiration: W17-19 Denmark Test" [ref=f7e338] [cursor=pointer]'
+      - group [ref=f7e331]:
+        - generic "Toggle attribution" [ref=f7e332]
+        - generic [ref=f7e333]:
+          - link "MapLibre" [ref=f7e334] [cursor=pointer]:
+            - /url: https://maplibre.org/
+          - text: "|"
+          - link "OpenFreeMap" [ref=f7e335] [cursor=pointer]:
+            - /url: https://openfreemap.org
+          - link "© OpenMapTiles" [ref=f7e336] [cursor=pointer]:
+            - /url: https://www.openmaptiles.org/
+          - text: Data from
+          - link "OpenStreetMap" [ref=f7e337] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+    - generic "Globe controls":
+      - generic [ref=f7e6]:
+        - button "＋ Add inspiration" [ref=f7e7] [cursor=pointer]
+        - button "Collection 10" [ref=f7e216] [cursor=pointer]
+      - generic [ref=f7e9]:
+        - strong [ref=f7e10]: Wanderlust
+        - generic [ref=f7e155]: Drag · scroll · select a marker
+      - generic [ref=f7e11]:
+        - button "Zoom out" [ref=f7e12] [cursor=pointer]: −
+        - button "Zoom in" [ref=f7e13] [cursor=pointer]: ＋
+        - button "Reset" [ref=f7e14] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f7e15]:
+      - button "W17-19 Denmark Test 56.16°, 10.20°" [ref=f7e340] [cursor=pointer]:
+        - text: W17-19 Denmark Test
+        - generic [ref=f7e341]: 56.16°, 10.20°
+    - status [ref=f7e17]: Detailed map ready · OpenFreeMap detail active · 1 located marker.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f7e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden] [ref=f7e220]:
+    - generic [ref=f7e20]:
+      - generic [ref=f7e21]:
+        - paragraph [ref=f7e22]: Your collection
+        - heading [level=2] [ref=f7e221]: Saved inspirations
+        - text: 10 of 10 inspirations
+      - button [ref=f7e222] [cursor=pointer]: ×
+    - paragraph [ref=f7e25]: Every inspiration is reachable here, including places without coordinates.
+    - search [ref=f7e223]:
+      - generic [ref=f7e27]:
+        - text: Search collection
+        - searchbox [ref=f7e224]
+      - generic [ref=f7e29]:
+        - generic [ref=f7e30]:
+          - text: Category
+          - combobox [ref=f7e225]
+        - generic [ref=f7e32]:
+          - text: Tag
+          - combobox [ref=f7e226]
+      - button [ref=f7e227] [cursor=pointer]: Clear filters
+    - paragraph [ref=f7e35]
+    - list [ref=f7e36]:
+      - listitem [ref=f7e342]:
+        - button [ref=f7e343] [cursor=pointer]:
+          - generic [ref=f7e344]:
+            - strong [ref=f7e345]: W17-19 Denmark Test
+            - generic [ref=f7e346]: 56.1629°, 10.2039° · Temporary verification place
+      - listitem [ref=f7e348]:
+        - button [ref=f7e349] [cursor=pointer]:
+          - generic [ref=f7e350]:
+            - strong [ref=f7e351]: API observation test 92da2187
+            - generic [ref=f7e352]: Location not recorded
+      - listitem [ref=f7e354]:
+        - button [ref=f7e355] [cursor=pointer]:
+          - generic [ref=f7e356]:
+            - strong [ref=f7e357]: API source test two 7231f389
+            - generic [ref=f7e358]: Location not recorded
+      - listitem [ref=f7e360]:
+        - button [ref=f7e361] [cursor=pointer]:
+          - generic [ref=f7e362]:
+            - strong [ref=f7e363]: API source test one 7231f389
+            - generic [ref=f7e364]: Location not recorded
+      - listitem [ref=f7e366]:
+        - button [ref=f7e367] [cursor=pointer]:
+          - generic [ref=f7e368]:
+            - strong [ref=f7e369]: API observation test d77a5116
+            - generic [ref=f7e370]: Location not recorded
+      - listitem [ref=f7e372]:
+        - button [ref=f7e373] [cursor=pointer]:
+          - generic [ref=f7e374]:
+            - strong [ref=f7e375]: API source test two 9d078e62
+            - generic [ref=f7e376]: Location not recorded
+      - listitem [ref=f7e378]:
+        - button [ref=f7e379] [cursor=pointer]:
+          - generic [ref=f7e380]:
+            - strong [ref=f7e381]: API source test one 9d078e62
+            - generic [ref=f7e382]: Location not recorded
+      - listitem [ref=f7e384]:
+        - button [ref=f7e385] [cursor=pointer]:
+          - generic [ref=f7e386]:
+            - strong [ref=f7e387]: W06 browser verification 20261127
+            - generic [ref=f7e388]: Location not recorded · Synthetic observation journey
+      - listitem [ref=f7e390]:
+        - button [ref=f7e391] [cursor=pointer]:
+          - generic [ref=f7e392]:
+            - strong [ref=f7e393]: API source test two ef631631
+            - generic [ref=f7e394]: Location not recorded
+      - listitem [ref=f7e396]:
+        - button [ref=f7e397] [cursor=pointer]:
+          - generic [ref=f7e398]:
+            - strong [ref=f7e399]: API source test one ef631631
+            - generic [ref=f7e400]: Location not recorded
+    - region [ref=f7e288]:
+      - generic [ref=f7e92]:
+        - generic [ref=f7e93]:
+          - paragraph [ref=f7e94]: Reference shelf
+          - heading [level=2] [ref=f7e289]: Sources
+        - generic [ref=f7e113]: 10 sources
+      - generic [ref=f7e96]:
+        - generic [ref=f7e97]:
+          - text: URL (optional)
+          - textbox [ref=f7e290]:
+            - /placeholder: https://…
+        - generic [ref=f7e99]:
+          - text: Title (optional)
+          - textbox [ref=f7e291]
+        - generic [ref=f7e101]:
+          - text: Source type (optional)
+          - textbox [ref=f7e292]:
+            - /placeholder: Article, video, blog…
+        - button [ref=f7e293] [cursor=pointer]: Save source
+        - alert [ref=f7e104]
+      - list [ref=f7e114]:
+        - listitem [ref=f7e115]:
+          - generic [ref=f7e116]:
+            - button [ref=f7e294] [cursor=pointer]: W09 Synthetic Source
+            - generic [ref=f7e118]: Article
+        - listitem [ref=f7e119]:
+          - generic [ref=f7e120]:
+            - button [ref=f7e295] [cursor=pointer]: W08 source 988787c1
+            - generic [ref=f7e122]: Type not recorded
+        - listitem [ref=f7e123]:
+          - generic [ref=f7e124]:
+            - button [ref=f7e296] [cursor=pointer]: Synthetic unsupported article
+            - generic [ref=f7e126]: Article
+        - listitem [ref=f7e127]:
+          - generic [ref=f7e128]:
+            - button [ref=f7e297] [cursor=pointer]: Synthetic Kyoto Walkthrough
+            - generic [ref=f7e130]: YouTube video
+        - listitem [ref=f7e131]:
+          - generic [ref=f7e132]:
+            - button [ref=f7e298] [cursor=pointer]: API observation source 92da2187
+            - generic [ref=f7e134]: Type not recorded
+        - listitem [ref=f7e135]:
+          - generic [ref=f7e136]:
+            - button [ref=f7e299] [cursor=pointer]: API source 7231f389
+            - generic [ref=f7e138]: Type not recorded
+        - listitem [ref=f7e139]:
+          - generic [ref=f7e140]:
+            - button [ref=f7e300] [cursor=pointer]: API observation source d77a5116
+            - generic [ref=f7e142]: Type not recorded
+        - listitem [ref=f7e143]:
+          - generic [ref=f7e144]:
+            - button [ref=f7e301] [cursor=pointer]: API source 9d078e62
+            - generic [ref=f7e146]: Type not recorded
+        - listitem [ref=f7e147]:
+          - generic [ref=f7e148]:
+            - button [ref=f7e302] [cursor=pointer]: W06 browser source
+            - generic [ref=f7e150]: Video
+        - listitem [ref=f7e151]:
+          - generic [ref=f7e152]:
+            - button [ref=f7e303] [cursor=pointer]: API source ef631631
+            - generic [ref=f7e154]: Type not recorded
+  - complementary "Inspiration details" [ref=f7e402]:
+    - generic [ref=f7e106]:
+      - generic [ref=f7e107]:
+        - paragraph [ref=f7e108]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f7e403]
+      - button "Close place details" [ref=f7e404] [cursor=pointer]: ×
+    - generic [ref=f7e111]:
+      - generic [ref=f7e405]:
+        - heading "W17-19 Denmark Test" [level=3] [ref=f7e406]
+        - paragraph [ref=f7e407]: Temporary verification place
+        - generic [ref=f7e408]:
+          - term [ref=f7e409]: Location
+          - definition [ref=f7e410]: 56.1629°, 10.2039°
+        - button "Edit" [ref=f7e411] [cursor=pointer]
+      - generic [ref=f7e412]:
+        - generic [ref=f7e413]:
+          - text: Title
+          - textbox "Title" [ref=f7e414]: W17-19 Denmark Test
+          - alert
+        - generic [ref=f7e415]:
+          - text: Description (optional)
+          - textbox "Description (optional)" [ref=f7e416]: Temporary verification place
+        - generic [ref=f7e417]:
+          - text: Personal note (optional)
+          - textbox "Personal note (optional)" [ref=f7e418]
+        - group "Location (optional)" [ref=f7e419]:
+          - generic [ref=f7e421]:
+            - generic [ref=f7e422]:
+              - text: Latitude
+              - textbox "Latitude" [ref=f7e423]: "56.1629"
+            - generic [ref=f7e424]:
+              - text: Longitude
+              - textbox "Longitude" [ref=f7e425]: "10.2039"
+          - alert
+        - generic [ref=f7e426]:
+          - text: Categories (comma-separated)
+          - textbox "Categories (comma-separated)" [ref=f7e427]
+        - generic [ref=f7e428]:
+          - text: Tags (comma-separated)
+          - textbox "Tags (comma-separated)" [ref=f7e429]
+        - generic [ref=f7e430]:
+          - button "Save changes" [ref=f7e431] [cursor=pointer]
+          - button "Remove inspiration" [ref=f7e432] [cursor=pointer]
+        - alert [ref=f7e433]
+      - region "Sources for this inspiration" [ref=f7e434]:
+        - heading "Sources for this inspiration" [level=4] [ref=f7e435]
+        - paragraph [ref=f7e436]: No sources linked yet.
+        - generic [ref=f7e437]:
+          - combobox "Source to link" [ref=f7e438]:
+            - option "Choose a source…" [selected]
+            - option "W09 Synthetic Source"
+            - option "W08 source 988787c1"
+            - option "Synthetic unsupported article"
+            - option "Synthetic Kyoto Walkthrough"
+            - option "API observation source 92da2187"
+            - option "API source 7231f389"
+            - option "API observation source d77a5116"
+            - option "API source 9d078e62"
+            - option "W06 browser source"
+            - option "API source ef631631"
+          - button "Link source" [ref=f7e439] [cursor=pointer]
+        - alert [ref=f7e440]

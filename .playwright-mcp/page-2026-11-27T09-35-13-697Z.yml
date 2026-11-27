@@ -1,0 +1,136 @@
+- main [ref=f4e2]:
+  - generic [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - paragraph [ref=f4e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=f4e6]
+    - generic [ref=f4e7]: Local collection
+  - paragraph [ref=f4e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=f4e9]:
+    - generic [ref=f4e10]:
+      - paragraph [ref=f4e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=f4e12]
+      - paragraph [ref=f4e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=f4e14]:
+      - generic [ref=f4e15]:
+        - text: Title *
+        - textbox "Title" [ref=f4e16]
+        - alert
+      - generic [ref=f4e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=f4e18]
+      - generic [ref=f4e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=f4e20]
+      - generic [ref=f4e21]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=f4e22]
+      - generic [ref=f4e23]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=f4e24]
+      - group "Location (optional)" [ref=f4e25]:
+        - generic [ref=f4e27]:
+          - generic [ref=f4e28]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=f4e29]
+            - alert
+          - generic [ref=f4e30]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=f4e31]
+            - alert
+      - button "Save inspiration" [ref=f4e32] [cursor=pointer]
+      - alert [ref=f4e33]: The collection could not be loaded. Please try again.
+  - region "Geographic exploration" [ref=f4e34]:
+    - generic [ref=f4e35]:
+      - generic [ref=f4e36]:
+        - generic [ref=f4e37]:
+          - strong [ref=f4e38]: Explore the Earth
+          - generic [ref=f4e39]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=f4e40]:
+          - button "Zoom out" [ref=f4e41] [cursor=pointer]: −
+          - button "Zoom in" [ref=f4e42] [cursor=pointer]: +
+          - button "Reset view" [ref=f4e43] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=f4e44]
+      - status [ref=f4e46]: "The collection could not be loaded (verification mode: collection GET unavailable)."
+    - complementary "Saved inspirations" [ref=f4e47]:
+      - generic [ref=f4e48]:
+        - generic [ref=f4e49]:
+          - paragraph [ref=f4e50]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=f4e51]
+        - generic [ref=f4e52]: Unavailable
+      - paragraph [ref=f4e53]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - search "Search and filter collection" [ref=f4e54]:
+        - generic [ref=f4e55]:
+          - text: Search collection
+          - searchbox "Search collection" [ref=f4e56]
+        - generic [ref=f4e57]:
+          - generic [ref=f4e58]:
+            - text: Category
+            - combobox "Category" [ref=f4e59]:
+              - option "All categories" [selected]
+          - generic [ref=f4e60]:
+            - text: Tag
+            - combobox "Tag" [ref=f4e61]:
+              - option "All tags" [selected]
+        - button "Clear filters" [ref=f4e62] [cursor=pointer]
+      - paragraph [ref=f4e63]
+      - list [ref=f4e64]:
+        - alert [ref=f4e65]: "The collection could not be loaded (verification mode: collection GET unavailable). Please try again."
+      - generic [ref=f4e66]: Select a marker or collection item to see its details.
+      - region "Sources" [ref=f4e67]:
+        - generic [ref=f4e68]:
+          - generic [ref=f4e69]:
+            - paragraph [ref=f4e70]: Reference shelf
+            - heading "Sources" [level=2] [ref=f4e71]
+          - generic [ref=f4e72]: 9 sources
+        - generic [ref=f4e73]:
+          - generic [ref=f4e74]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=f4e75]:
+              - /placeholder: https://…
+          - generic [ref=f4e76]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=f4e77]
+          - generic [ref=f4e78]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=f4e79]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [ref=f4e80] [cursor=pointer]
+          - alert [ref=f4e81]
+        - list [ref=f4e82]:
+          - listitem [ref=f4e83]:
+            - generic [ref=f4e84]:
+              - button "W08 source 988787c1" [ref=f4e85] [cursor=pointer]
+              - generic [ref=f4e86]: Type not recorded
+          - listitem [ref=f4e87]:
+            - generic [ref=f4e88]:
+              - button "Synthetic unsupported article" [ref=f4e89] [cursor=pointer]
+              - generic [ref=f4e90]: Article
+          - listitem [ref=f4e91]:
+            - generic [ref=f4e92]:
+              - button "Synthetic Kyoto Walkthrough" [ref=f4e93] [cursor=pointer]
+              - generic [ref=f4e94]: YouTube video
+          - listitem [ref=f4e95]:
+            - generic [ref=f4e96]:
+              - button "API observation source 92da2187" [ref=f4e97] [cursor=pointer]
+              - generic [ref=f4e98]: Type not recorded
+          - listitem [ref=f4e99]:
+            - generic [ref=f4e100]:
+              - button "API source 7231f389" [ref=f4e101] [cursor=pointer]
+              - generic [ref=f4e102]: Type not recorded
+          - listitem [ref=f4e103]:
+            - generic [ref=f4e104]:
+              - button "API observation source d77a5116" [ref=f4e105] [cursor=pointer]
+              - generic [ref=f4e106]: Type not recorded
+          - listitem [ref=f4e107]:
+            - generic [ref=f4e108]:
+              - button "API source 9d078e62" [ref=f4e109] [cursor=pointer]
+              - generic [ref=f4e110]: Type not recorded
+          - listitem [ref=f4e111]:
+            - generic [ref=f4e112]:
+              - button "W06 browser source" [ref=f4e113] [cursor=pointer]
+              - generic [ref=f4e114]: Video
+          - listitem [ref=f4e115]:
+            - generic [ref=f4e116]:
+              - button "API source ef631631" [ref=f4e117] [cursor=pointer]
+              - generic [ref=f4e118]: Type not recorded
+  - generic [ref=f4e119]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

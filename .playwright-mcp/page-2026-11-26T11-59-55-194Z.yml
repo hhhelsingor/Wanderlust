@@ -1,0 +1,65 @@
+- main [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - paragraph [ref=f2e5]: Wanderlust · W-02 feasibility slice
+      - heading "Places worth wandering toward" [level=1] [ref=f2e6]
+    - generic [ref=f2e7]: Synthetic collection
+  - paragraph [ref=f2e8]: A local, tactile globe for exploring saved inspirations. Drag to turn the Earth, scroll to travel closer, or use the collection below.
+  - region "Geographic exploration" [ref=f2e9]:
+    - generic [ref=f2e10]:
+      - generic [ref=f2e11]:
+        - generic [ref=f2e12]:
+          - strong [ref=f2e13]: Explore the Earth
+          - generic [ref=f2e14]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=f2e15]:
+          - button "Zoom out" [ref=f2e16] [cursor=pointer]: −
+          - button "Zoom in" [ref=f2e17] [cursor=pointer]: +
+          - button "Reset view" [ref=f2e18] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=f2e19]:
+        - paragraph [ref=f2e20]: The globe could not start. The collection remains fully usable and includes every synthetic inspiration.
+      - status [ref=f2e21]: "Globe unavailable: Globe initialization was intentionally disabled for fallback testing. Use the keyboard-accessible collection instead."
+    - complementary "Synthetic inspirations" [ref=f2e22]:
+      - generic [ref=f2e23]:
+        - generic [ref=f2e24]:
+          - paragraph [ref=f2e25]: Your collection
+          - heading "Synthetic inspirations" [level=2] [ref=f2e26]
+        - generic [ref=f2e27]: 7 records
+      - paragraph [ref=f2e28]: Every record is reachable by keyboard, including when the globe is unavailable.
+      - list [ref=f2e29]:
+        - listitem [ref=f2e74]:
+          - button "Aurora over Tromsø 69.6492°, 18.9553° · Northern light trail" [ref=f2e75] [cursor=pointer]:
+            - generic [ref=f2e76]:
+              - strong [ref=f2e77]: Aurora over Tromsø
+              - generic [ref=f2e78]: 69.6492°, 18.9553° · Northern light trail
+        - listitem [ref=f2e80]:
+          - button "Tea terraces of Munnar 10.0889°, 77.0595° · A green hillside ritual" [ref=f2e81] [cursor=pointer]:
+            - generic [ref=f2e82]:
+              - strong [ref=f2e83]: Tea terraces of Munnar
+              - generic [ref=f2e84]: 10.0889°, 77.0595° · A green hillside ritual
+        - listitem [ref=f2e86]:
+          - button "Lanterns in Kyoto 35.0116°, 135.7681° · Evening walk" [ref=f2e87] [cursor=pointer]:
+            - generic [ref=f2e88]:
+              - strong [ref=f2e89]: Lanterns in Kyoto
+              - generic [ref=f2e90]: 35.0116°, 135.7681° · Evening walk
+        - listitem [ref=f2e92]:
+          - button "Quiet lanes of Nara 35.0211°, 135.7622° · Deer and old gardens" [ref=f2e93] [cursor=pointer]:
+            - generic [ref=f2e94]:
+              - strong [ref=f2e95]: Quiet lanes of Nara
+              - generic [ref=f2e96]: 35.0211°, 135.7622° · Deer and old gardens
+        - listitem [ref=f2e98]:
+          - button "Same horizon · north -33.8568°, 151.2153° · Harbour light" [ref=f2e99] [cursor=pointer]:
+            - generic [ref=f2e100]:
+              - strong [ref=f2e101]: Same horizon · north
+              - generic [ref=f2e102]: "-33.8568°, 151.2153° · Harbour light"
+        - listitem [ref=f2e104]:
+          - button "Same horizon · south -33.8568°, 151.2153° · A second perspective" [ref=f2e105] [cursor=pointer]:
+            - generic [ref=f2e106]:
+              - strong [ref=f2e107]: Same horizon · south
+              - generic [ref=f2e108]: "-33.8568°, 151.2153° · A second perspective"
+        - listitem [ref=f2e110]:
+          - button "A recipe still to place Coordinates not recorded" [ref=f2e111] [cursor=pointer]:
+            - generic [ref=f2e112]:
+              - strong [ref=f2e113]: A recipe still to place
+              - generic [ref=f2e114]: Coordinates not recorded
+      - generic [ref=f2e72]: Lanterns in Kyoto · latitude 35.0116°, longitude 135.7681°. Evening walk.
+  - generic [ref=f2e73]: W-02 local experiment · no map tiles, cloud APIs, or saved data

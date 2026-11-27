@@ -1,0 +1,94 @@
+- main [ref=f3e2]:
+  - region "Geographic exploration" [ref=f3e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f3e4]
+    - generic "Globe controls":
+      - generic [ref=f3e6]:
+        - button "＋ Add inspiration" [ref=f3e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f3e8] [cursor=pointer]
+        - button "Collection 5" [ref=f3e9] [cursor=pointer]
+      - generic [ref=f3e10]:
+        - strong [ref=f3e11]: Wanderlust
+        - generic [ref=f3e12]: Drag · scroll · select a marker
+      - generic [ref=f3e13]:
+        - button "Zoom out" [ref=f3e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f3e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f3e16] [cursor=pointer]
+    - status [ref=f3e17]: Local globe ready · 4 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f3e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=f3e19]:
+    - generic [ref=f3e20]:
+      - generic [ref=f3e21]:
+        - paragraph [ref=f3e22]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f3e23]
+      - button "Close place details" [ref=f3e24] [cursor=pointer]: ×
+    - generic [ref=f3e25]:
+      - generic [ref=f3e26]:
+        - heading "W28 Link States Test" [level=3] [ref=f3e27]
+        - paragraph [ref=f3e28]: Disposable verification record
+        - generic [ref=f3e29]:
+          - term [ref=f3e30]: Location
+          - definition [ref=f3e31]: Location not recorded
+        - generic [ref=f3e32]:
+          - button "Edit" [ref=f3e33] [cursor=pointer]
+          - button "Delete inspiration" [ref=f3e34] [cursor=pointer]
+      - region "Sources for this inspiration" [ref=f3e35]:
+        - heading "Sources for this inspiration" [level=4] [ref=f3e36]
+        - list [ref=f3e37]:
+          - listitem [ref=f3e38]:
+            - generic [ref=f3e39]:
+              - link "W28 Sentosa Video" [ref=f3e41] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=W28Video9&t=0s
+              - generic [ref=f3e42]: YouTube
+            - generic [ref=f3e43]:
+              - text: A key Sentosa scene with the full context
+              - list [ref=f3e44]:
+                - listitem [ref=f3e45]:
+                  - link "4:20" [ref=f3e46] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=W28Video9&t=260s
+            - generic [ref=f3e47]:
+              - button "Edit link" [ref=f3e48] [cursor=pointer]
+              - button "Edit source" [ref=f3e49] [cursor=pointer]
+          - listitem [ref=f3e50]:
+            - generic [ref=f3e51]:
+              - link "Wonders of Singapore, More Travel Please" [ref=f3e53] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=q6WfR8H956s&t=0s
+              - generic [ref=f3e54]: YouTube
+            - generic [ref=f3e55]: Observation-only state
+            - generic [ref=f3e56]:
+              - button "Edit link" [ref=f3e57] [cursor=pointer]
+              - button "Edit source" [ref=f3e58] [cursor=pointer]
+          - listitem [ref=f3e59]:
+            - generic [ref=f3e60]:
+              - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=f3e62] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I&t=0s
+              - generic [ref=f3e63]: YouTube
+            - generic [ref=f3e64]:
+              - text: 1 timestamp
+              - list [ref=f3e65]:
+                - listitem [ref=f3e66]:
+                  - link "1:30" [ref=f3e67] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I&t=90s
+            - generic [ref=f3e68]:
+              - button "Edit link" [ref=f3e69] [cursor=pointer]
+              - button "Edit source" [ref=f3e70] [cursor=pointer]
+          - listitem [ref=f3e71]:
+            - generic [ref=f3e72]:
+              - generic [ref=f3e73]: W28 Source Only State
+              - generic [ref=f3e75]: Article
+            - generic [ref=f3e76]: Source only
+            - generic [ref=f3e77]:
+              - button "Edit link" [ref=f3e78] [cursor=pointer]
+              - button "Edit source" [ref=f3e79] [cursor=pointer]
+        - paragraph [ref=f3e80]: Create another source below to link it here.
+        - alert [ref=f3e81]
+  - dialog "Delete inspiration" [ref=f3e82]:
+    - generic [ref=f3e83]:
+      - generic [ref=f3e84]:
+        - paragraph [ref=f3e85]: Please confirm
+        - heading "Delete inspiration" [level=2] [ref=f3e86]
+      - button "Cancel confirmation" [active] [ref=f3e87] [cursor=pointer]: ×
+    - paragraph [ref=f3e88]: Delete “W28 Link States Test”? This removes the inspiration and its linked source associations and observations, but does not delete the source records themselves.
+    - generic [ref=f3e89]:
+      - button "Cancel" [ref=f3e90] [cursor=pointer]
+      - button "Delete inspiration" [ref=f3e91] [cursor=pointer]

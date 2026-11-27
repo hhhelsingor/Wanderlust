@@ -1,0 +1,64 @@
+- main [ref=f8e2]:
+  - generic [ref=f8e3]:
+    - generic [ref=f8e4]:
+      - paragraph [ref=f8e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=f8e6]
+    - generic [ref=f8e7]: Local collection
+  - paragraph [ref=f8e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=f8e9]:
+    - generic [ref=f8e10]:
+      - paragraph [ref=f8e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=f8e12]
+      - paragraph [ref=f8e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=f8e14]:
+      - generic [ref=f8e15]:
+        - text: Title *
+        - textbox "Title" [ref=f8e16]
+      - generic [ref=f8e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=f8e18]
+      - generic [ref=f8e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=f8e20]
+      - group "Location (optional)" [ref=f8e21]:
+        - generic [ref=f8e23]:
+          - generic [ref=f8e24]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=f8e25]
+          - generic [ref=f8e26]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=f8e27]
+      - button "Save inspiration" [ref=f8e28] [cursor=pointer]
+      - status [ref=f8e29]
+  - region "Geographic exploration" [ref=f8e30]:
+    - generic [ref=f8e31]:
+      - generic [ref=f8e32]:
+        - generic [ref=f8e33]:
+          - strong [ref=f8e34]: Explore the Earth
+          - generic [ref=f8e35]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=f8e36]:
+          - button "Zoom out" [ref=f8e37] [cursor=pointer]: −
+          - button "Zoom in" [ref=f8e38] [cursor=pointer]: +
+          - button "Reset view" [ref=f8e39] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=f8e40]
+      - status [ref=f8e42]: Local globe ready · 1 located marker.
+    - complementary "Saved inspirations" [ref=f8e43]:
+      - generic [ref=f8e44]:
+        - generic [ref=f8e45]:
+          - paragraph [ref=f8e46]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=f8e47]
+        - generic [ref=f8e48]: 2 inspirations
+      - paragraph [ref=f8e49]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - list [ref=f8e50]:
+        - listitem [ref=f8e51]:
+          - button "Unlocated W-03 idea Location not recorded" [ref=f8e52] [cursor=pointer]:
+            - generic [ref=f8e53]:
+              - strong [ref=f8e54]: Unlocated W-03 idea
+              - generic [ref=f8e55]: Location not recorded
+        - listitem [ref=f8e57]:
+          - button "W-03 Kyoto evening 35.0116°, 135.7681° · Lantern-lit lanes" [ref=f8e58] [cursor=pointer]:
+            - generic [ref=f8e59]:
+              - strong [ref=f8e60]: W-03 Kyoto evening
+              - generic [ref=f8e61]: 35.0116°, 135.7681° · Lantern-lit lanes
+      - generic [ref=f8e63]: Select a marker or collection item to see its details.
+  - generic [ref=f8e64]: W-03 local journey · no map tiles, cloud APIs, or runtime AI

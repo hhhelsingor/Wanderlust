@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "hooks": {
+        "agentStop": [
+            {
+                "type": "command",
+                "powershell": "& ./.github/hooks/scripts/update-second-brain.ps1",
+                "cwd": ".",
+                "timeoutSec": 10
+            }
+        ]
+    }
+}

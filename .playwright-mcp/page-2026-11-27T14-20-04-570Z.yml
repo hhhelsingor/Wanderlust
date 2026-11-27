@@ -1,0 +1,79 @@
+- main [ref=f3e2]:
+  - region "Geographic exploration" [ref=f3e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f3e4]
+    - generic "Globe controls":
+      - generic [ref=f3e6]:
+        - button "＋ Add inspiration" [ref=f3e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f3e8] [cursor=pointer]
+        - button "Collection 2" [ref=f3e9] [cursor=pointer]
+      - generic [ref=f3e10]:
+        - strong [ref=f3e11]: Wanderlust
+        - generic [ref=f3e12]: Drag · scroll · select a marker
+      - generic [ref=f3e13]:
+        - button "Zoom out" [ref=f3e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f3e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f3e16] [cursor=pointer]
+    - status [ref=f3e17]: Local globe ready · 2 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f3e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Saved inspirations" [ref=f3e19]:
+    - generic [ref=f3e20]:
+      - generic [ref=f3e21]:
+        - paragraph [ref=f3e22]: Your collection
+        - heading "Saved inspirations" [level=2] [ref=f3e23]
+        - text: 2 of 2 inspirations
+      - button "Close collection" [active] [ref=f3e24] [cursor=pointer]: ×
+    - paragraph [ref=f3e25]: Every inspiration is reachable here, including places without coordinates.
+    - search "Search and filter collection" [ref=f3e26]:
+      - generic [ref=f3e27]:
+        - text: Search collection
+        - searchbox "Search collection" [ref=f3e28]
+      - generic [ref=f3e29]:
+        - generic [ref=f3e30]:
+          - text: Category
+          - combobox "Category" [ref=f3e31]:
+            - option "All categories" [selected]
+            - option "Attraction"
+        - generic [ref=f3e32]:
+          - text: Tag
+          - combobox "Tag" [ref=f3e33]:
+            - option "All tags" [selected]
+      - button "Clear filters" [ref=f3e34] [cursor=pointer]
+    - paragraph [ref=f3e35]
+    - list [ref=f3e36]:
+      - listitem [ref=f3e37]:
+        - button "Gardens by the Bay 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction" [ref=f3e38] [cursor=pointer]:
+          - generic [ref=f3e39]:
+            - strong [ref=f3e40]: Gardens by the Bay
+            - generic [ref=f3e41]: 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction
+      - listitem [ref=f3e43]:
+        - button "The Jewel Changi Airport 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction" [ref=f3e44] [cursor=pointer]:
+          - generic [ref=f3e45]:
+            - strong [ref=f3e46]: The Jewel Changi Airport
+            - generic [ref=f3e47]: 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction
+    - region "Sources" [ref=f3e49]:
+      - generic [ref=f3e50]:
+        - generic [ref=f3e51]:
+          - paragraph [ref=f3e52]: Reference shelf
+          - heading "Sources" [level=2] [ref=f3e53]
+        - generic [ref=f3e54]: 2 sources
+      - button "＋ Add source" [ref=f3e55] [cursor=pointer]
+      - list [ref=f3e56]:
+        - listitem [ref=f3e57]:
+          - generic [ref=f3e58]:
+            - link "Wonders of Singapore, More Travel Please" [ref=f3e59] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=q6WfR8H956s
+            - generic [ref=f3e60]: YouTube
+          - generic [ref=f3e61]:
+            - button "View details" [ref=f3e62] [cursor=pointer]
+            - button "Edit" [ref=f3e63] [cursor=pointer]
+            - button "Delete" [ref=f3e64] [cursor=pointer]
+        - listitem [ref=f3e65]:
+          - generic [ref=f3e66]:
+            - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=f3e67] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I
+            - generic [ref=f3e68]: YouTube
+          - generic [ref=f3e69]:
+            - button "View details" [ref=f3e70] [cursor=pointer]
+            - button "Edit" [ref=f3e71] [cursor=pointer]
+            - button "Delete" [ref=f3e72] [cursor=pointer]

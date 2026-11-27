@@ -1,0 +1,162 @@
+- main [ref=f8e2]:
+  - generic [ref=f8e3]:
+    - generic [ref=f8e4]:
+      - paragraph [ref=f8e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=f8e6]
+    - generic [ref=f8e7]: Local collection
+  - paragraph [ref=f8e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=f8e9]:
+    - generic [ref=f8e10]:
+      - paragraph [ref=f8e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=f8e12]
+      - paragraph [ref=f8e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=f8e14]:
+      - generic [ref=f8e15]:
+        - text: Title *
+        - textbox "Title" [ref=f8e16]
+        - alert
+      - generic [ref=f8e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=f8e18]
+      - generic [ref=f8e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=f8e20]
+      - group "Location (optional)" [ref=f8e21]:
+        - generic [ref=f8e23]:
+          - generic [ref=f8e24]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=f8e25]
+            - alert
+          - generic [ref=f8e26]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=f8e27]
+            - alert
+      - button "Save inspiration" [ref=f8e28] [cursor=pointer]
+      - alert [ref=f8e29]
+  - region "Geographic exploration" [ref=f8e30]:
+    - generic [ref=f8e31]:
+      - generic [ref=f8e32]:
+        - generic [ref=f8e33]:
+          - strong [ref=f8e34]: Explore the Earth
+          - generic [ref=f8e35]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=f8e36]:
+          - button "Zoom out" [ref=f8e37] [cursor=pointer]: −
+          - button "Zoom in" [ref=f8e38] [cursor=pointer]: +
+          - button "Reset view" [ref=f8e39] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=f8e40]
+      - status [ref=f8e42]: Local globe ready · 8 located markers.
+    - complementary "Saved inspirations" [ref=f8e43]:
+      - generic [ref=f8e44]:
+        - generic [ref=f8e45]:
+          - paragraph [ref=f8e46]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=f8e47]
+        - generic [ref=f8e48]: 21 inspirations
+      - paragraph [ref=f8e49]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - list [ref=f8e50]:
+        - listitem [ref=f8e51]:
+          - button "W04-RELOAD-20261126-1322 Location not recorded · Reload-persisted description" [ref=f8e52] [cursor=pointer]:
+            - generic [ref=f8e53]:
+              - strong [ref=f8e54]: W04-RELOAD-20261126-1322
+              - generic [ref=f8e55]: Location not recorded · Reload-persisted description
+        - listitem [ref=f8e57]:
+          - button "W03-FINAL-located-20261126-1318 35.0116°, 135.7681° · Final located description" [ref=f8e58] [cursor=pointer]:
+            - generic [ref=f8e59]:
+              - strong [ref=f8e60]: W03-FINAL-located-20261126-1318
+              - generic [ref=f8e61]: 35.0116°, 135.7681° · Final located description
+        - listitem [ref=f8e63]:
+          - button "W03-FINAL-title-only-20261126-1318 Location not recorded" [ref=f8e64] [cursor=pointer]:
+            - generic [ref=f8e65]:
+              - strong [ref=f8e66]: W03-FINAL-title-only-20261126-1318
+              - generic [ref=f8e67]: Location not recorded
+        - listitem [ref=f8e69]:
+          - button "Iteration 3 unlocated Location not recorded · No location yet" [ref=f8e70] [cursor=pointer]:
+            - generic [ref=f8e71]:
+              - strong [ref=f8e72]: Iteration 3 unlocated
+              - generic [ref=f8e73]: Location not recorded · No location yet
+        - listitem [ref=f8e75]:
+          - button "Iteration 3 located 35.0116°, 135.7681°" [ref=f8e76] [cursor=pointer]:
+            - generic [ref=f8e77]:
+              - strong [ref=f8e78]: Iteration 3 located
+              - generic [ref=f8e79]: 35.0116°, 135.7681°
+        - listitem [ref=f8e81]:
+          - button "Iteration 3 title-only Location not recorded" [ref=f8e82] [cursor=pointer]:
+            - generic [ref=f8e83]:
+              - strong [ref=f8e84]: Iteration 3 title-only
+              - generic [ref=f8e85]: Location not recorded
+        - listitem [ref=f8e87]:
+          - button "W03-R2-located-202611261317 35.0116°, 135.7681°" [ref=f8e88] [cursor=pointer]:
+            - generic [ref=f8e89]:
+              - strong [ref=f8e90]: W03-R2-located-202611261317
+              - generic [ref=f8e91]: 35.0116°, 135.7681°
+        - listitem [ref=f8e93]:
+          - button "W03-R2-title-only-202611261315 Location not recorded" [ref=f8e94] [cursor=pointer]:
+            - generic [ref=f8e95]:
+              - strong [ref=f8e96]: W03-R2-title-only-202611261315
+              - generic [ref=f8e97]: Location not recorded
+        - listitem [ref=f8e99]:
+          - button "W03-R1-proxy-located-20261126131308 35.0116°, 135.7681°" [ref=f8e100] [cursor=pointer]:
+            - generic [ref=f8e101]:
+              - strong [ref=f8e102]: W03-R1-proxy-located-20261126131308
+              - generic [ref=f8e103]: 35.0116°, 135.7681°
+        - listitem [ref=f8e105]:
+          - button "W03-R1-proxy-title-20261126131308 Location not recorded" [ref=f8e106] [cursor=pointer]:
+            - generic [ref=f8e107]:
+              - strong [ref=f8e108]: W03-R1-proxy-title-20261126131308
+              - generic [ref=f8e109]: Location not recorded
+        - listitem [ref=f8e111]:
+          - button "W03-R1-iter2-located-20261126131224 35.0116°, 135.7681°" [ref=f8e112] [cursor=pointer]:
+            - generic [ref=f8e113]:
+              - strong [ref=f8e114]: W03-R1-iter2-located-20261126131224
+              - generic [ref=f8e115]: 35.0116°, 135.7681°
+        - listitem [ref=f8e117]:
+          - button "W03-R1-iter2-title-20261126131224 Location not recorded" [ref=f8e118] [cursor=pointer]:
+            - generic [ref=f8e119]:
+              - strong [ref=f8e120]: W03-R1-iter2-title-20261126131224
+              - generic [ref=f8e121]: Location not recorded
+        - listitem [ref=f8e123]:
+          - button "W03-R1-iter2-title-20261126131219 Location not recorded" [ref=f8e124] [cursor=pointer]:
+            - generic [ref=f8e125]:
+              - strong [ref=f8e126]: W03-R1-iter2-title-20261126131219
+              - generic [ref=f8e127]: Location not recorded
+        - listitem [ref=f8e129]:
+          - button "W03-R1-located-20261126-1309 35.0116°, 135.7681°" [ref=f8e130] [cursor=pointer]:
+            - generic [ref=f8e131]:
+              - strong [ref=f8e132]: W03-R1-located-20261126-1309
+              - generic [ref=f8e133]: 35.0116°, 135.7681°
+        - listitem [ref=f8e135]:
+          - button "W03-R1-title-only-20261126-1309 Location not recorded" [ref=f8e136] [cursor=pointer]:
+            - generic [ref=f8e137]:
+              - strong [ref=f8e138]: W03-R1-title-only-20261126-1309
+              - generic [ref=f8e139]: Location not recorded
+        - listitem [ref=f8e141]:
+          - button "Final proxy contract check Location not recorded" [ref=f8e142] [cursor=pointer]:
+            - generic [ref=f8e143]:
+              - strong [ref=f8e144]: Final proxy contract check
+              - generic [ref=f8e145]: Location not recorded
+        - listitem [ref=f8e147]:
+          - button "Corrective located 51.5000°, -0.1200°" [ref=f8e148] [cursor=pointer]:
+            - generic [ref=f8e149]:
+              - strong [ref=f8e150]: Corrective located
+              - generic [ref=f8e151]: 51.5000°, -0.1200°
+        - listitem [ref=f8e153]:
+          - button "Corrective UI title-only Location not recorded" [ref=f8e154] [cursor=pointer]:
+            - generic [ref=f8e155]:
+              - strong [ref=f8e156]: Corrective UI title-only
+              - generic [ref=f8e157]: Location not recorded
+        - listitem [ref=f8e159]:
+          - button "Revision probe title Location not recorded" [ref=f8e160] [cursor=pointer]:
+            - generic [ref=f8e161]:
+              - strong [ref=f8e162]: Revision probe title
+              - generic [ref=f8e163]: Location not recorded
+        - listitem [ref=f8e165]:
+          - button "Unlocated W-03 idea Location not recorded" [ref=f8e166] [cursor=pointer]:
+            - generic [ref=f8e167]:
+              - strong [ref=f8e168]: Unlocated W-03 idea
+              - generic [ref=f8e169]: Location not recorded
+        - listitem [ref=f8e171]:
+          - button "W-03 Kyoto evening 35.0116°, 135.7681° · Lantern-lit lanes" [ref=f8e172] [cursor=pointer]:
+            - generic [ref=f8e173]:
+              - strong [ref=f8e174]: W-03 Kyoto evening
+              - generic [ref=f8e175]: 35.0116°, 135.7681° · Lantern-lit lanes
+      - generic [ref=f8e177]: Select a marker or collection item to see its details.
+  - generic [ref=f8e178]: W-04 local journey · no map tiles, cloud APIs, or runtime AI

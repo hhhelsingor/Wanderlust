@@ -1,0 +1,170 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "Collection 11" [ref=e8] [cursor=pointer]
+      - generic [ref=e9]:
+        - strong [ref=e10]: Wanderlust
+        - generic [ref=e11]: Drag · scroll · select a marker
+      - generic [ref=e12]:
+        - button "Zoom out" [ref=e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=e15] [cursor=pointer]
+    - navigation "Located inspirations" [ref=e16]:
+      - button "W20 Singapore landmark test 20261127 1.35°, 103.82°" [ref=e18] [cursor=pointer]:
+        - text: W20 Singapore landmark test 20261127
+        - generic [ref=e19]: 1.35°, 103.82°
+      - button "W20 Denmark landmark test 20261127 56.16°, 10.20°" [ref=e20] [cursor=pointer]:
+        - text: W20 Denmark landmark test 20261127
+        - generic [ref=e21]: 56.16°, 10.20°
+    - status [ref=e22]: Local globe ready · 2 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e23] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden]:
+    - generic:
+      - generic:
+        - paragraph: Your collection
+        - heading [level=2]: Saved inspirations
+        - text: 11 of 11 inspirations
+      - button: ×
+    - paragraph: Every inspiration is reachable here, including places without coordinates.
+    - search:
+      - generic:
+        - text: Search collection
+        - searchbox
+      - generic:
+        - generic:
+          - text: Category
+          - combobox
+        - generic:
+          - text: Tag
+          - combobox
+      - button: Clear filters
+    - paragraph
+    - list:
+      - listitem:
+        - button:
+          - generic:
+            - strong: W20 Singapore landmark test 20261127
+            - generic: 1.3521°, 103.8198°
+      - listitem:
+        - button:
+          - generic:
+            - strong: W20 Denmark landmark test 20261127
+            - generic: 56.1629°, 10.2039°
+      - listitem:
+        - button:
+          - generic:
+            - strong: API observation test 92da2187
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two 7231f389
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one 7231f389
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API observation test d77a5116
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: W06 browser verification 20261127
+            - generic: Location not recorded · Synthetic observation journey
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two ef631631
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one ef631631
+            - generic: Location not recorded
+    - region:
+      - generic:
+        - generic:
+          - paragraph: Reference shelf
+          - heading [level=2]: Sources
+        - generic: 10 sources
+      - generic:
+        - generic:
+          - text: URL (optional)
+          - textbox:
+            - /placeholder: https://…
+        - generic:
+          - text: Title (optional)
+          - textbox
+        - generic:
+          - text: Source type (optional)
+          - textbox:
+            - /placeholder: Article, video, blog…
+        - button: Save source
+        - alert
+      - list:
+        - listitem:
+          - generic:
+            - button: W09 Synthetic Source
+            - generic: Article
+        - listitem:
+          - generic:
+            - button: W08 source 988787c1
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: Synthetic unsupported article
+            - generic: Article
+        - listitem:
+          - generic:
+            - button: Synthetic Kyoto Walkthrough
+            - generic: YouTube video
+        - listitem:
+          - generic:
+            - button: API observation source 92da2187
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API source 7231f389
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API observation source d77a5116
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API source 9d078e62
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: W06 browser source
+            - generic: Video
+        - listitem:
+          - generic:
+            - button: API source ef631631
+            - generic: Type not recorded
+  - complementary [aria-hidden]:
+    - generic:
+      - generic:
+        - paragraph: Selected place
+        - heading [level=2]: Inspiration details
+      - button: ×
+    - generic:
+      - paragraph: Select a marker to see its details.

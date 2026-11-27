@@ -1,0 +1,58 @@
+- main [ref=f4e2]:
+  - region "Geographic exploration" [ref=f4e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f4e4]
+    - generic "Globe controls":
+      - generic [ref=f4e6]:
+        - button "＋ Add inspiration" [ref=f4e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f4e8] [cursor=pointer]
+        - button "Collection 4" [ref=f4e9] [cursor=pointer]
+      - strong [ref=f4e11]: Wanderlust
+      - generic [ref=f4e12]:
+        - button "Zoom out" [ref=f4e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=f4e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=f4e15] [cursor=pointer]
+    - status [ref=f4e16]: Local globe ready · 4 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f4e17] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Save something to return to" [ref=f4e18]:
+    - generic [ref=f4e19]:
+      - generic [ref=f4e20]:
+        - paragraph [ref=f4e21]: Begin an inspiration
+        - heading "Save something to return to" [level=2] [ref=f4e22]
+      - button "Close add inspiration" [ref=f4e23] [cursor=pointer]: ×
+    - paragraph [ref=f4e24]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=f4e25]:
+      - generic [ref=f4e26]:
+        - text: Title *
+        - textbox "Title" [active] [ref=f4e27]
+        - alert
+      - generic [ref=f4e28]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=f4e29]
+      - generic [ref=f4e30]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=f4e31]
+      - generic [ref=f4e32]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=f4e33]
+      - generic [ref=f4e34]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=f4e35]
+      - group "Location (optional)" [ref=f4e36]:
+        - generic [ref=f4e38]:
+          - text: Paste coordinates (latitude, longitude)
+          - textbox "Paste coordinates (latitude, longitude)" [ref=f4e39]:
+            - /placeholder: 25.1388049554517, 55.127674195745826
+          - alert
+        - generic [ref=f4e40]:
+          - generic [ref=f4e41]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=f4e42]
+            - alert
+          - generic [ref=f4e43]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=f4e44]
+            - alert
+      - generic [ref=f4e45]:
+        - button "Save inspiration" [ref=f4e46] [cursor=pointer]
+        - alert

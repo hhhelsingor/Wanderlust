@@ -1,0 +1,16 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "＋ Add source" [ref=e8] [cursor=pointer]
+        - button "Collection 3" [active] [ref=e9] [cursor=pointer]
+      - strong [ref=e11]: Wanderlust
+      - generic [ref=e13]:
+        - button "Zoom out" [ref=e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=e16] [cursor=pointer]
+    - status [ref=e17]: Local globe ready · 1 located marker.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/

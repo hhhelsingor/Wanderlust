@@ -1,0 +1,111 @@
+- main [ref=f3e2]:
+  - region "Geographic exploration" [ref=f3e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f3e4]
+    - generic "Globe controls":
+      - generic [ref=f3e6]:
+        - button "＋ Add inspiration" [ref=f3e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f3e8] [cursor=pointer]
+        - button "Collection 5" [ref=f3e89] [cursor=pointer]
+      - generic [ref=f3e10]:
+        - strong [ref=f3e11]: Wanderlust
+        - generic [ref=f3e12]: Drag · scroll · select a marker
+      - generic [ref=f3e13]:
+        - button "Zoom out" [ref=f3e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f3e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f3e16] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f3e17]:
+      - button "W30 Separate Example 25.14°, 55.13°" [ref=f3e91] [cursor=pointer]:
+        - text: W30 Separate Example
+        - generic [ref=f3e92]: 25.14°, 55.13°
+      - button "The Merlion 1.29°, 103.85°" [ref=f3e93] [cursor=pointer]:
+        - text: The Merlion
+        - generic [ref=f3e94]: 1.29°, 103.85°
+      - button "Sentosa Island 1.25°, 103.83°" [ref=f3e95] [cursor=pointer]:
+        - text: Sentosa Island
+        - generic [ref=f3e96]: 1.25°, 103.83°
+      - button "Gardens by the Bay 1.28°, 103.86°" [ref=f3e97] [cursor=pointer]:
+        - text: Gardens by the Bay
+        - generic [ref=f3e98]: 1.28°, 103.86°
+      - button "The Jewel Changi Airport 1.36°, 103.99°" [ref=f3e99] [cursor=pointer]:
+        - text: The Jewel Changi Airport
+        - generic [ref=f3e100]: 1.36°, 103.99°
+    - status [ref=f3e31]: Local globe ready · 5 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f3e32] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Saved inspirations" [ref=f3e101]:
+    - generic [ref=f3e102]:
+      - generic [ref=f3e103]:
+        - paragraph [ref=f3e104]: Your collection
+        - heading "Saved inspirations" [level=2] [ref=f3e105]
+        - text: 5 of 5 inspirations
+      - button "Close collection" [active] [ref=f3e106] [cursor=pointer]: ×
+    - paragraph [ref=f3e107]: Every inspiration is reachable here, including places without coordinates.
+    - search "Search and filter collection" [ref=f3e108]:
+      - generic [ref=f3e109]:
+        - text: Search collection
+        - searchbox "Search collection" [ref=f3e110]
+      - generic [ref=f3e111]:
+        - generic [ref=f3e112]:
+          - text: Category
+          - combobox "Category" [ref=f3e113]:
+            - option "All categories" [selected]
+            - option "Attraction"
+        - generic [ref=f3e114]:
+          - text: Tag
+          - combobox "Tag" [ref=f3e115]:
+            - option "All tags" [selected]
+            - option "Instagrammable"
+      - button "Clear filters" [ref=f3e116] [cursor=pointer]
+    - paragraph [ref=f3e117]
+    - list [ref=f3e118]:
+      - listitem [ref=f3e119]:
+        - button "W30 Separate Example 25.1388°, 55.1277°" [ref=f3e120] [cursor=pointer]:
+          - generic [ref=f3e121]:
+            - strong [ref=f3e122]: W30 Separate Example
+            - generic [ref=f3e123]: 25.1388°, 55.1277°
+      - listitem [ref=f3e125]:
+        - 'button "The Merlion 1.2868°, 103.8545° · A statue in Singapore of the mythical merlion · Attraction · #Instagrammable" [ref=f3e126] [cursor=pointer]':
+          - generic [ref=f3e127]:
+            - strong [ref=f3e128]: The Merlion
+            - generic [ref=f3e129]: "1.2868°, 103.8545° · A statue in Singapore of the mythical merlion · Attraction · #Instagrammable"
+      - listitem [ref=f3e131]:
+        - button "Sentosa Island 1.2494°, 103.8303° · Island off Singapore · Attraction" [ref=f3e132] [cursor=pointer]:
+          - generic [ref=f3e133]:
+            - strong [ref=f3e134]: Sentosa Island
+            - generic [ref=f3e135]: 1.2494°, 103.8303° · Island off Singapore · Attraction
+      - listitem [ref=f3e137]:
+        - button "Gardens by the Bay 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction" [ref=f3e138] [cursor=pointer]:
+          - generic [ref=f3e139]:
+            - strong [ref=f3e140]: Gardens by the Bay
+            - generic [ref=f3e141]: 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction
+      - listitem [ref=f3e143]:
+        - button "The Jewel Changi Airport 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction" [ref=f3e144] [cursor=pointer]:
+          - generic [ref=f3e145]:
+            - strong [ref=f3e146]: The Jewel Changi Airport
+            - generic [ref=f3e147]: 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction
+    - region "Sources" [ref=f3e149]:
+      - generic [ref=f3e150]:
+        - generic [ref=f3e151]:
+          - paragraph [ref=f3e152]: Reference shelf
+          - heading "Sources" [level=2] [ref=f3e153]
+        - generic [ref=f3e154]: 2 sources
+      - button "＋ Add source" [ref=f3e155] [cursor=pointer]
+      - list [ref=f3e156]:
+        - listitem [ref=f3e157]:
+          - generic [ref=f3e158]:
+            - link "Wonders of Singapore, More Travel Please" [ref=f3e159] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=q6WfR8H956s
+            - generic [ref=f3e160]: YouTube
+          - generic [ref=f3e161]:
+            - button "View details" [ref=f3e162] [cursor=pointer]
+            - button "Edit" [ref=f3e163] [cursor=pointer]
+            - button "Delete" [ref=f3e164] [cursor=pointer]
+        - listitem [ref=f3e165]:
+          - generic [ref=f3e166]:
+            - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=f3e167] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I
+            - generic [ref=f3e168]: YouTube
+          - generic [ref=f3e169]:
+            - button "View details" [ref=f3e170] [cursor=pointer]
+            - button "Edit" [ref=f3e171] [cursor=pointer]
+            - button "Delete" [ref=f3e172] [cursor=pointer]

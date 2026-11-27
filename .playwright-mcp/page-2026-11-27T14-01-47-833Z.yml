@@ -1,0 +1,54 @@
+- main [ref=f4e2]:
+  - region "Geographic exploration" [ref=f4e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f4e4]
+    - generic "Globe controls":
+      - generic [ref=f4e6]:
+        - button "＋ Add inspiration" [ref=f4e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f4e8] [cursor=pointer]
+        - button "Collection 5" [ref=f4e204] [cursor=pointer]
+      - strong [ref=f4e11]: Wanderlust
+      - generic [ref=f4e13]:
+        - button "Zoom out" [ref=f4e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f4e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f4e16] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f4e316]:
+      - button "The Jewel Changi Airport 1.36°, 103.99°" [ref=f4e318] [cursor=pointer]:
+        - text: The Jewel Changi Airport
+        - generic [ref=f4e319]: 1.36°, 103.99°
+    - status [ref=f4e17]: Inspiration saved with its source link.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f4e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=f4e87]:
+    - generic [ref=f4e88]:
+      - generic [ref=f4e89]:
+        - paragraph [ref=f4e90]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f4e91]
+      - button "Close place details" [active] [ref=f4e92] [cursor=pointer]: ×
+    - generic [ref=f4e93]:
+      - generic [ref=f4e348]:
+        - heading "The Jewel Changi Airport" [level=3] [ref=f4e349]
+        - paragraph [ref=f4e350]: Indoor circular waterfall in the mall connected to Changi Airport in Singapore
+        - generic [ref=f4e351]:
+          - term [ref=f4e352]: Location
+          - definition [ref=f4e353]: 1.3592°, 103.9894°
+          - term [ref=f4e354]: Categories
+          - definition [ref=f4e355]: Attraction
+        - generic [ref=f4e356]:
+          - button "Edit" [ref=f4e357] [cursor=pointer]
+          - button "Delete inspiration" [ref=f4e358] [cursor=pointer]
+      - region "Sources for this inspiration" [ref=f4e359]:
+        - heading "Sources for this inspiration" [level=4] [ref=f4e360]
+        - list [ref=f4e361]:
+          - listitem [ref=f4e362]:
+            - generic [ref=f4e363]:
+              - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=f4e365] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I
+              - generic [ref=f4e366]: YouTube
+            - article [ref=f4e368]:
+              - paragraph [ref=f4e369]: The Jewel
+              - list [ref=f4e370]:
+                - listitem [ref=f4e371]:
+                  - link "18:45" [ref=f4e372] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I&t=1125
+            - button "Edit source" [ref=f4e374] [cursor=pointer]
+        - alert [ref=f4e375]

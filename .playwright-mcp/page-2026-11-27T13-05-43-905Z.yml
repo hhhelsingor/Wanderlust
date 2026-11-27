@@ -1,0 +1,184 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "Collection 6" [ref=e8] [cursor=pointer]
+      - generic [ref=e9]:
+        - strong [ref=e10]: Wanderlust
+        - generic [ref=e11]: Drag · scroll · select a marker
+      - generic [ref=e12]:
+        - button "Zoom out" [ref=e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=e15] [cursor=pointer]
+    - navigation "Located inspirations" [ref=e16]:
+      - button "The Jewel Changi Airport 1.36°, 103.99°" [ref=e18] [cursor=pointer]:
+        - text: The Jewel Changi Airport
+        - generic [ref=e19]: 1.36°, 103.99°
+    - status [ref=e20]: Local globe ready · 1 located marker.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e21] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden]:
+    - generic:
+      - generic:
+        - paragraph: Your collection
+        - heading [level=2]: Saved inspirations
+        - text: 6 of 6 inspirations
+      - button: ×
+    - paragraph: Every inspiration is reachable here, including places without coordinates.
+    - search:
+      - generic:
+        - text: Search collection
+        - searchbox
+      - generic:
+        - generic:
+          - text: Category
+          - combobox
+        - generic:
+          - text: Tag
+          - combobox
+      - button: Clear filters
+    - paragraph
+    - list:
+      - listitem:
+        - button:
+          - generic:
+            - strong: The Jewel Changi Airport
+            - generic: 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: W06 browser verification 20261127
+            - generic: Location not recorded · Synthetic observation journey
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two ef631631
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one ef631631
+            - generic: Location not recorded
+    - region:
+      - generic:
+        - generic:
+          - paragraph: Reference shelf
+          - heading [level=2]: Sources
+        - generic: 10 sources
+      - generic:
+        - generic:
+          - text: URL (optional)
+          - textbox:
+            - /placeholder: https://…
+        - generic:
+          - text: Title (optional)
+          - textbox
+        - generic:
+          - text: Source type (optional)
+          - textbox:
+            - /placeholder: Article, video, blog…
+        - button: Save source
+        - alert
+      - list:
+        - listitem:
+          - generic:
+            - link:
+              - /url: https://example.com/w09-synthetic-source
+              - text: W09 Synthetic Source
+            - generic: Article
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - text: W08 source 988787c1
+            - generic: Type not recorded
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - link:
+              - /url: https://example.com/synthetic-travel-article
+              - text: Synthetic unsupported article
+            - generic: Article
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - link:
+              - /url: https://www.youtube.com/watch?v=W06SyntheticKyoto
+              - text: Synthetic Kyoto Walkthrough
+            - generic: YouTube video
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - link:
+              - /url: https://www.youtube.com/watch?v=w06test
+              - text: API observation source 92da2187
+            - generic: Type not recorded
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - text: API source 7231f389
+            - generic: Type not recorded
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - link:
+              - /url: https://www.youtube.com/watch?v=w06test
+              - text: API observation source d77a5116
+            - generic: Type not recorded
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - text: API source 9d078e62
+            - generic: Type not recorded
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - link:
+              - /url: https://www.youtube.com/watch?v=w06demo
+              - text: W06 browser source
+            - generic: Video
+          - generic:
+            - button: Edit
+            - button: Delete
+        - listitem:
+          - generic:
+            - text: API source ef631631
+            - generic: Type not recorded
+          - generic:
+            - button: Edit
+            - button: Delete
+  - complementary [aria-hidden]:
+    - generic:
+      - generic:
+        - paragraph: Selected place
+        - heading [level=2]: Inspiration details
+      - button: ×
+    - generic:
+      - paragraph: Select a marker to see its details.

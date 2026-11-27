@@ -1,0 +1,2 @@
+[    1566ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:15273/favicon.ico:1
+[   86214ms] [WARNING] Expected value to be of type number, but found null instead. @ blob:http://localhost:15273/3203bc59-160d-46bf-b7a5-e72680cc31c2:1

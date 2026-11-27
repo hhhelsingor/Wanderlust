@@ -1,0 +1,42 @@
+- main [ref=f4e2]:
+  - region "Geographic exploration" [ref=f4e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f4e4]
+    - generic "Globe controls":
+      - generic [ref=f4e6]:
+        - button "＋ Add inspiration" [ref=f4e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f4e8] [cursor=pointer]
+        - button "Collection 5" [ref=f4e204] [cursor=pointer]
+      - strong [ref=f4e11]: Wanderlust
+      - generic [ref=f4e13]:
+        - button "Zoom out" [ref=f4e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f4e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f4e16] [cursor=pointer]
+    - status [ref=f4e17]: Inspiration saved with its source link.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f4e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=f4e87]:
+    - generic [ref=f4e88]:
+      - generic [ref=f4e89]:
+        - paragraph [ref=f4e90]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f4e91]
+      - button "Close place details" [ref=f4e92] [cursor=pointer]: ×
+    - generic [ref=f4e93]:
+      - generic [ref=f4e205]:
+        - heading "W24 Disposable Linked Two" [level=3] [ref=f4e206]
+        - generic [ref=f4e207]:
+          - term [ref=f4e208]: Location
+          - definition [ref=f4e209]: Location not recorded
+        - generic [ref=f4e210]:
+          - button "Edit" [ref=f4e211] [cursor=pointer]
+          - button "Delete inspiration" [ref=f4e212] [cursor=pointer]
+      - region "Sources for this inspiration" [ref=f4e213]:
+        - heading "Sources for this inspiration" [level=4] [ref=f4e214]
+        - list [ref=f4e215]:
+          - listitem [ref=f4e216]:
+            - generic [ref=f4e217]:
+              - link "W24 Disposable YouTube Source" [ref=f4e219] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=W24Disposable
+              - generic [ref=f4e220]: video
+            - paragraph [ref=f4e222]: No observations recorded yet.
+            - button "Edit source" [ref=f4e224] [cursor=pointer]
+        - alert [ref=f4e225]

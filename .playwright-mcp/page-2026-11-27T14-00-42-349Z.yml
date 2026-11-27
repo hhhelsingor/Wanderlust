@@ -1,0 +1,41 @@
+- main [ref=f4e2]:
+  - region "Geographic exploration" [ref=f4e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f4e4]
+    - generic "Globe controls":
+      - generic [ref=f4e6]:
+        - button "＋ Add inspiration" [ref=f4e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f4e8] [cursor=pointer]
+        - button "Collection 4" [ref=f4e137] [cursor=pointer]
+      - strong [ref=f4e11]: Wanderlust
+      - generic [ref=f4e13]:
+        - button "Zoom out" [ref=f4e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f4e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f4e16] [cursor=pointer]
+    - status [ref=f4e17]: Inspiration saved with its source link.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f4e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=f4e87]:
+    - generic [ref=f4e88]:
+      - generic [ref=f4e89]:
+        - paragraph [ref=f4e90]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f4e91]
+      - button "Close place details" [active] [ref=f4e92] [cursor=pointer]: ×
+    - generic [ref=f4e186]:
+      - heading "W24 Disposable YouTube Source" [level=3] [ref=f4e187]
+      - paragraph [ref=f4e188]:
+        - link "https://www.youtube.com/watch?v=W24Disposable" [ref=f4e189] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=W24Disposable
+      - generic [ref=f4e190]:
+        - term [ref=f4e191]: Source type
+        - definition [ref=f4e192]: video
+      - generic [ref=f4e193]:
+        - button "Create inspiration" [ref=f4e194] [cursor=pointer]
+        - button "Edit source" [ref=f4e195] [cursor=pointer]
+        - button "Delete source" [ref=f4e196] [cursor=pointer]
+        - button "Back" [ref=f4e197] [cursor=pointer]
+      - generic [ref=f4e198]:
+        - heading "Supports these inspirations" [level=4] [ref=f4e199]
+        - paragraph
+        - list [ref=f4e200]:
+          - listitem [ref=f4e201]:
+            - button "W24 Disposable Linked One" [ref=f4e202] [cursor=pointer]

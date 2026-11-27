@@ -1,0 +1,98 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=e6]
+    - generic [ref=e7]: Local collection
+  - paragraph [ref=e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=e9]:
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=e12]
+      - paragraph [ref=e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - text: Title *
+        - textbox "Title" [ref=e16]
+        - alert
+      - generic [ref=e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=e18]
+      - generic [ref=e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=e20]
+      - generic [ref=e21]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=e22]
+      - generic [ref=e23]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=e24]
+      - group "Location (optional)" [ref=e25]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=e29]
+            - alert
+          - generic [ref=e30]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=e31]
+            - alert
+      - button "Save inspiration" [ref=e32] [cursor=pointer]
+      - alert [ref=e33]
+  - region "Geographic exploration" [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - strong [ref=e38]: Explore the Earth
+          - generic [ref=e39]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=e40]:
+          - button "Zoom out" [ref=e41] [cursor=pointer]: −
+          - button "Zoom in" [ref=e42] [cursor=pointer]: +
+          - button "Reset view" [ref=e43] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=e44]
+      - status [ref=e46]: Loading saved inspirations…
+    - complementary "Saved inspirations" [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - paragraph [ref=e50]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=e51]
+        - generic [ref=e52]: 0 of 0 inspirations
+      - paragraph [ref=e53]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - search "Search and filter collection" [ref=e54]:
+        - generic [ref=e55]:
+          - text: Search collection
+          - searchbox "Search collection" [ref=e56]
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - text: Category
+            - combobox "Category" [ref=e59]:
+              - option "All categories" [selected]
+          - generic [ref=e60]:
+            - text: Tag
+            - combobox "Tag" [ref=e61]:
+              - option "All tags" [selected]
+        - button "Clear filters" [ref=e62] [cursor=pointer]
+      - paragraph [ref=e63]
+      - list [ref=e64]:
+        - listitem [ref=e65]: No inspirations saved yet. Your next idea can start with a title.
+      - generic [ref=e66]: Select a marker or collection item to see its details.
+      - region "Sources" [ref=e67]:
+        - generic [ref=e69]:
+          - paragraph [ref=e70]: Reference shelf
+          - heading "Sources" [level=2] [ref=e71]
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=e74]:
+              - /placeholder: https://…
+          - generic [ref=e75]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=e76]
+          - generic [ref=e77]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=e78]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [ref=e79] [cursor=pointer]
+          - alert [ref=e80]
+        - list
+  - generic [ref=e81]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

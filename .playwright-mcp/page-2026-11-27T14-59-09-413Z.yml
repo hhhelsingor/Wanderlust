@@ -1,0 +1,104 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "＋ Add source" [ref=e8] [cursor=pointer]
+        - button "Collection 5" [ref=e46] [cursor=pointer]
+      - generic [ref=e10]:
+        - strong [ref=e11]: Wanderlust
+        - generic [ref=e12]: Drag · scroll · select a marker
+      - generic [ref=e13]:
+        - button "Zoom out" [ref=e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=e16] [cursor=pointer]
+    - status [ref=e17]: "Source saved: W28 Sentosa Video."
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Saved inspirations" [ref=e85]:
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - paragraph [ref=e88]: Your collection
+        - heading "Saved inspirations" [level=2] [ref=e89]
+        - text: 5 of 5 inspirations
+      - button "Close collection" [active] [ref=e90] [cursor=pointer]: ×
+    - paragraph [ref=e91]: Every inspiration is reachable here, including places without coordinates.
+    - search "Search and filter collection" [ref=e92]:
+      - generic [ref=e93]:
+        - text: Search collection
+        - searchbox "Search collection" [ref=e94]
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - text: Category
+          - combobox "Category" [ref=e97]:
+            - option "All categories" [selected]
+            - option "Attraction"
+        - generic [ref=e98]:
+          - text: Tag
+          - combobox "Tag" [ref=e99]:
+            - option "All tags" [selected]
+            - option "Instagrammable"
+      - button "Clear filters" [ref=e100] [cursor=pointer]
+    - paragraph [ref=e101]
+    - list [ref=e102]:
+      - listitem [ref=e103]:
+        - button "W28 Link States Test Location not recorded · Disposable verification record" [ref=e104] [cursor=pointer]:
+          - generic [ref=e105]:
+            - strong [ref=e106]: W28 Link States Test
+            - generic [ref=e107]: Location not recorded · Disposable verification record
+      - listitem [ref=e109]:
+        - 'button "The Merlion 1.2868°, 103.8545° · A statue in Singapore of the mythical merlion · Attraction · #Instagrammable" [ref=e110] [cursor=pointer]':
+          - generic [ref=e111]:
+            - strong [ref=e112]: The Merlion
+            - generic [ref=e113]: "1.2868°, 103.8545° · A statue in Singapore of the mythical merlion · Attraction · #Instagrammable"
+      - listitem [ref=e115]:
+        - button "Sentosa Island 1.2494°, 103.8303° · Island off Singapore · Attraction" [ref=e116] [cursor=pointer]:
+          - generic [ref=e117]:
+            - strong [ref=e118]: Sentosa Island
+            - generic [ref=e119]: 1.2494°, 103.8303° · Island off Singapore · Attraction
+      - listitem [ref=e121]:
+        - button "Gardens by the Bay 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction" [ref=e122] [cursor=pointer]:
+          - generic [ref=e123]:
+            - strong [ref=e124]: Gardens by the Bay
+            - generic [ref=e125]: 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction
+      - listitem [ref=e127]:
+        - button "The Jewel Changi Airport 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction" [ref=e128] [cursor=pointer]:
+          - generic [ref=e129]:
+            - strong [ref=e130]: The Jewel Changi Airport
+            - generic [ref=e131]: 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction
+    - region "Sources" [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - paragraph [ref=e136]: Reference shelf
+          - heading "Sources" [level=2] [ref=e137]
+        - generic [ref=e138]: 3 sources
+      - button "＋ Add source" [ref=e139] [cursor=pointer]
+      - list [ref=e140]:
+        - listitem [ref=e141]:
+          - generic [ref=e142]:
+            - link "W28 Sentosa Video" [ref=e143] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=W28Video9&start=12
+            - generic [ref=e144]: YouTube
+          - generic [ref=e145]:
+            - button "View details" [ref=e146] [cursor=pointer]
+            - button "Edit" [ref=e147] [cursor=pointer]
+            - button "Delete" [ref=e148] [cursor=pointer]
+        - listitem [ref=e149]:
+          - generic [ref=e150]:
+            - link "Wonders of Singapore, More Travel Please" [ref=e151] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=q6WfR8H956s
+            - generic [ref=e152]: YouTube
+          - generic [ref=e153]:
+            - button "View details" [ref=e154] [cursor=pointer]
+            - button "Edit" [ref=e155] [cursor=pointer]
+            - button "Delete" [ref=e156] [cursor=pointer]
+        - listitem [ref=e157]:
+          - generic [ref=e158]:
+            - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=e159] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I
+            - generic [ref=e160]: YouTube
+          - generic [ref=e161]:
+            - button "View details" [ref=e162] [cursor=pointer]
+            - button "Edit" [ref=e163] [cursor=pointer]
+            - button "Delete" [ref=e164] [cursor=pointer]

@@ -1,0 +1,234 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=e6]
+    - generic [ref=e7]: Local collection
+  - paragraph [ref=e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=e9]:
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=e12]
+      - paragraph [ref=e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - text: Title *
+        - textbox "Title" [ref=e16]
+        - alert
+      - generic [ref=e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=e18]
+      - generic [ref=e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=e20]
+      - generic [ref=e21]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=e22]
+      - generic [ref=e23]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=e24]
+      - group "Location (optional)" [ref=e25]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=e29]
+            - alert
+          - generic [ref=e30]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=e31]
+            - alert
+      - button "Save inspiration" [ref=e32] [cursor=pointer]
+      - alert [ref=e33]: Inspiration saved.
+  - region "Geographic exploration" [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - strong [ref=e38]: Explore the Earth
+          - generic [ref=e39]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=e40]:
+          - button "Zoom out" [ref=e41] [cursor=pointer]: −
+          - button "Zoom in" [ref=e42] [cursor=pointer]: +
+          - button "Reset view" [ref=e43] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=e44]
+      - status [ref=e46]: Local globe ready · no saved locations yet.
+    - complementary "Saved inspirations" [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - paragraph [ref=e50]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=e51]
+        - generic [ref=e52]: 10 of 10 inspirations
+      - paragraph [ref=e53]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - search "Search and filter collection" [ref=e54]:
+        - generic [ref=e55]:
+          - text: Search collection
+          - searchbox "Search collection" [ref=e56]
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - text: Category
+            - combobox "Category" [ref=e59]:
+              - option "All categories" [selected]
+              - option "Food"
+              - option "Nature"
+              - option "Transport"
+          - generic [ref=e60]:
+            - text: Tag
+            - combobox "Tag" [ref=e61]:
+              - option "All tags" [selected]
+              - option "alps"
+              - option "cheese"
+              - option "rail"
+        - button "Clear filters" [ref=e62] [cursor=pointer]
+      - paragraph [ref=e63]
+      - list [ref=e64]:
+        - listitem [ref=e778]:
+          - 'button "W07 Alpine Food Route Location not recorded · Mountain villages, scenic hikes, and local cheese. · Food, Nature, Transport · #alps, #cheese, #rail" [ref=e779] [cursor=pointer]':
+            - generic [ref=e780]:
+              - strong [ref=e781]: W07 Alpine Food Route
+              - generic [ref=e782]: "Location not recorded · Mountain villages, scenic hikes, and local cheese. · Food, Nature, Transport · #alps, #cheese, #rail"
+        - listitem [ref=e784]:
+          - button "API observation test 92da2187 Location not recorded" [ref=e785] [cursor=pointer]:
+            - generic [ref=e786]:
+              - strong [ref=e787]: API observation test 92da2187
+              - generic [ref=e788]: Location not recorded
+        - listitem [ref=e790]:
+          - button "API source test two 7231f389 Location not recorded" [ref=e791] [cursor=pointer]:
+            - generic [ref=e792]:
+              - strong [ref=e793]: API source test two 7231f389
+              - generic [ref=e794]: Location not recorded
+        - listitem [ref=e796]:
+          - button "API source test one 7231f389 Location not recorded" [ref=e797] [cursor=pointer]:
+            - generic [ref=e798]:
+              - strong [ref=e799]: API source test one 7231f389
+              - generic [ref=e800]: Location not recorded
+        - listitem [ref=e802]:
+          - button "API observation test d77a5116 Location not recorded" [ref=e803] [cursor=pointer]:
+            - generic [ref=e804]:
+              - strong [ref=e805]: API observation test d77a5116
+              - generic [ref=e806]: Location not recorded
+        - listitem [ref=e808]:
+          - button "API source test two 9d078e62 Location not recorded" [ref=e809] [cursor=pointer]:
+            - generic [ref=e810]:
+              - strong [ref=e811]: API source test two 9d078e62
+              - generic [ref=e812]: Location not recorded
+        - listitem [ref=e814]:
+          - button "API source test one 9d078e62 Location not recorded" [ref=e815] [cursor=pointer]:
+            - generic [ref=e816]:
+              - strong [ref=e817]: API source test one 9d078e62
+              - generic [ref=e818]: Location not recorded
+        - listitem [ref=e820]:
+          - button "W06 browser verification 20261127 Location not recorded · Synthetic observation journey" [ref=e821] [cursor=pointer]:
+            - generic [ref=e822]:
+              - strong [ref=e823]: W06 browser verification 20261127
+              - generic [ref=e824]: Location not recorded · Synthetic observation journey
+        - listitem [ref=e826]:
+          - button "API source test two ef631631 Location not recorded" [ref=e827] [cursor=pointer]:
+            - generic [ref=e828]:
+              - strong [ref=e829]: API source test two ef631631
+              - generic [ref=e830]: Location not recorded
+        - listitem [ref=e832]:
+          - button "API source test one ef631631 Location not recorded" [ref=e833] [cursor=pointer]:
+            - generic [ref=e834]:
+              - strong [ref=e835]: API source test one ef631631
+              - generic [ref=e836]: Location not recorded
+      - generic [ref=e66]:
+        - heading "W07 Alpine Food Route" [level=3] [ref=e838]
+        - generic [ref=e839]:
+          - generic [ref=e840]:
+            - text: Title
+            - textbox "Title" [ref=e841]: W07 Alpine Food Route
+            - alert
+          - generic [ref=e842]:
+            - text: Description (optional)
+            - textbox "Description (optional)" [ref=e843]: Mountain villages, scenic hikes, and local cheese.
+          - generic [ref=e844]:
+            - text: Personal note (optional)
+            - textbox "Personal note (optional)" [ref=e845]: "W07 synthetic note: compare rail passes and fondue."
+          - group "Location (optional)" [ref=e846]:
+            - generic [ref=e848]:
+              - generic [ref=e849]:
+                - text: Latitude
+                - textbox "Latitude" [ref=e850]
+              - generic [ref=e851]:
+                - text: Longitude
+                - textbox "Longitude" [ref=e852]
+            - alert
+          - generic [ref=e853]:
+            - text: Categories (comma-separated)
+            - textbox "Categories (comma-separated)" [ref=e854]: Food, Nature, Transport
+          - generic [ref=e855]:
+            - text: Tags (comma-separated)
+            - textbox "Tags (comma-separated)" [ref=e856]: alps, cheese, rail
+          - generic [ref=e857]:
+            - button "Save changes" [ref=e858] [cursor=pointer]
+            - button "Remove inspiration" [ref=e859] [cursor=pointer]
+          - alert [ref=e860]
+        - region "Sources for this inspiration" [ref=e861]:
+          - heading "Sources for this inspiration" [level=4] [ref=e862]
+          - paragraph [ref=e863]: No sources linked yet.
+          - generic [ref=e864]:
+            - combobox "Source to link" [ref=e865]:
+              - option "Choose a source…" [selected]
+              - option "Synthetic unsupported article"
+              - option "Synthetic Kyoto Walkthrough"
+              - option "API observation source 92da2187"
+              - option "API source 7231f389"
+              - option "API observation source d77a5116"
+              - option "API source 9d078e62"
+              - option "W06 browser source"
+              - option "API source ef631631"
+            - button "Link source" [ref=e866] [cursor=pointer]
+          - alert [ref=e867]
+      - region "Sources" [ref=e67]:
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Reference shelf
+            - heading "Sources" [level=2] [ref=e71]
+          - generic [ref=e136]: 8 sources
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=e74]:
+              - /placeholder: https://…
+          - generic [ref=e75]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=e76]
+          - generic [ref=e77]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=e78]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [ref=e79] [cursor=pointer]
+          - alert [ref=e80]
+        - list [ref=e137]:
+          - listitem [ref=e138]:
+            - generic [ref=e139]:
+              - button "Synthetic unsupported article" [ref=e140] [cursor=pointer]
+              - generic [ref=e141]: Article
+          - listitem [ref=e142]:
+            - generic [ref=e143]:
+              - button "Synthetic Kyoto Walkthrough" [ref=e144] [cursor=pointer]
+              - generic [ref=e145]: YouTube video
+          - listitem [ref=e146]:
+            - generic [ref=e147]:
+              - button "API observation source 92da2187" [ref=e148] [cursor=pointer]
+              - generic [ref=e149]: Type not recorded
+          - listitem [ref=e150]:
+            - generic [ref=e151]:
+              - button "API source 7231f389" [ref=e152] [cursor=pointer]
+              - generic [ref=e153]: Type not recorded
+          - listitem [ref=e154]:
+            - generic [ref=e155]:
+              - button "API observation source d77a5116" [ref=e156] [cursor=pointer]
+              - generic [ref=e157]: Type not recorded
+          - listitem [ref=e158]:
+            - generic [ref=e159]:
+              - button "API source 9d078e62" [ref=e160] [cursor=pointer]
+              - generic [ref=e161]: Type not recorded
+          - listitem [ref=e162]:
+            - generic [ref=e163]:
+              - button "W06 browser source" [ref=e164] [cursor=pointer]
+              - generic [ref=e165]: Video
+          - listitem [ref=e166]:
+            - generic [ref=e167]:
+              - button "API source ef631631" [ref=e168] [cursor=pointer]
+              - generic [ref=e169]: Type not recorded
+  - generic [ref=e81]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

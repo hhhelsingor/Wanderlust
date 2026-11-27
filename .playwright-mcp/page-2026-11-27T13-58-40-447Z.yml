@@ -1,0 +1,44 @@
+- main [ref=f1e2]:
+  - region "Geographic exploration" [ref=f1e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f1e4]
+    - generic "Globe controls":
+      - generic [ref=f1e6]:
+        - button "＋ Add inspiration" [ref=f1e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f1e8] [cursor=pointer]
+        - button "Collection 3" [ref=f1e125] [cursor=pointer]
+      - generic [ref=f1e10]:
+        - strong [ref=f1e11]: Wanderlust
+        - generic [ref=f1e12]: Drag · scroll · select a marker
+      - generic [ref=f1e13]:
+        - button "Zoom out" [ref=f1e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f1e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f1e16] [cursor=pointer]
+    - status [ref=f1e17]: Inspiration saved with its source link.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f1e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=f1e74]:
+    - generic [ref=f1e75]:
+      - generic [ref=f1e76]:
+        - paragraph [ref=f1e77]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f1e78]
+      - button "Close place details" [ref=f1e79] [cursor=pointer]: ×
+    - generic [ref=f1e80]:
+      - generic [ref=f1e126]:
+        - heading "W25 linked inspiration two" [level=3] [ref=f1e127]
+        - generic [ref=f1e128]:
+          - term [ref=f1e129]: Location
+          - definition [ref=f1e130]: Location not recorded
+        - generic [ref=f1e131]:
+          - button "Edit" [ref=f1e132] [cursor=pointer]
+          - button "Delete inspiration" [ref=f1e133] [cursor=pointer]
+      - region "Sources for this inspiration" [ref=f1e134]:
+        - heading "Sources for this inspiration" [level=4] [ref=f1e135]
+        - list [ref=f1e136]:
+          - listitem [ref=f1e137]:
+            - generic [ref=f1e138]:
+              - link "W24 disposable video source" [ref=f1e140] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=ScMzIvxBSi4
+              - generic [ref=f1e141]: YouTube
+            - paragraph [ref=f1e143]: No observations recorded yet.
+            - button "Edit source" [ref=f1e145] [cursor=pointer]
+        - alert [ref=f1e146]

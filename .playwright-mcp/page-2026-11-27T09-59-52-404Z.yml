@@ -1,0 +1,177 @@
+- main [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - paragraph [ref=f3e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=f3e6]
+    - generic [ref=f3e7]: Local collection
+  - paragraph [ref=f3e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=f3e9]:
+    - generic [ref=f3e10]:
+      - paragraph [ref=f3e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=f3e12]
+      - paragraph [ref=f3e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=f3e14]:
+      - generic [ref=f3e15]:
+        - text: Title *
+        - textbox "Title" [ref=f3e16]
+        - alert
+      - generic [ref=f3e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=f3e18]
+      - generic [ref=f3e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=f3e20]
+      - generic [ref=f3e21]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=f3e22]
+      - generic [ref=f3e23]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=f3e24]
+      - group "Location (optional)" [ref=f3e25]:
+        - generic [ref=f3e27]:
+          - generic [ref=f3e28]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=f3e29]
+            - alert
+          - generic [ref=f3e30]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=f3e31]
+            - alert
+      - button "Save inspiration" [ref=f3e32] [cursor=pointer]
+      - alert [ref=f3e33]
+  - region "Geographic exploration" [ref=f3e34]:
+    - generic [ref=f3e35]:
+      - generic [ref=f3e36]:
+        - generic [ref=f3e37]:
+          - strong [ref=f3e38]: Explore the Earth
+          - generic [ref=f3e39]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=f3e40]:
+          - button "Zoom out" [ref=f3e41] [cursor=pointer]: −
+          - button "Zoom in" [ref=f3e42] [cursor=pointer]: +
+          - button "Reset view" [ref=f3e43] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=f3e44]:
+        - paragraph [ref=f3e45]: The globe could not start. Every saved inspiration remains available in the collection.
+      - navigation "Located inspirations" [ref=f3e46]:
+        - button "W10 Synthetic Incomplete 35.01°, 135.77°" [ref=f3e232] [cursor=pointer]:
+          - text: W10 Synthetic Incomplete
+          - generic [ref=f3e233]: 35.01°, 135.77°
+      - status [ref=f3e50]: "Globe unavailable: Globe initialization was intentionally disabled for fallback testing. The collection remains fully usable."
+    - complementary "Saved inspirations" [ref=f3e51]:
+      - generic [ref=f3e52]:
+        - generic [ref=f3e53]:
+          - paragraph [ref=f3e54]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=f3e55]
+        - generic [ref=f3e56]: 1 of 1 inspiration
+      - paragraph [ref=f3e57]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - search "Search and filter collection" [ref=f3e58]:
+        - generic [ref=f3e59]:
+          - text: Search collection
+          - searchbox "Search collection" [ref=f3e60]
+        - generic [ref=f3e61]:
+          - generic [ref=f3e62]:
+            - text: Category
+            - combobox "Category" [ref=f3e63]:
+              - option "All categories" [selected]
+              - option "culture"
+              - option "food"
+          - generic [ref=f3e64]:
+            - text: Tag
+            - combobox "Tag" [ref=f3e65]:
+              - option "All tags" [selected]
+              - option "kyoto"
+              - option "w10"
+        - button "Clear filters" [ref=f3e66] [cursor=pointer]
+      - paragraph [ref=f3e67]
+      - list [ref=f3e68]:
+        - listitem [ref=f3e234]:
+          - 'button "W10 Synthetic Incomplete 35.0116°, 135.7681° · W10 synthetic description · culture, food · #w10, #kyoto" [ref=f3e235] [cursor=pointer]':
+            - generic [ref=f3e236]:
+              - strong [ref=f3e237]: W10 Synthetic Incomplete
+              - generic [ref=f3e238]: "35.0116°, 135.7681° · W10 synthetic description · culture, food · #w10, #kyoto"
+      - generic [ref=f3e81]:
+        - heading "W10 Synthetic Incomplete" [level=3] [ref=f3e240]
+        - generic [ref=f3e241]:
+          - generic [ref=f3e242]:
+            - text: Title
+            - textbox "Title" [ref=f3e243]: W10 Synthetic Incomplete
+            - alert
+          - generic [ref=f3e244]:
+            - text: Description (optional)
+            - textbox "Description (optional)" [ref=f3e245]: W10 synthetic description
+          - generic [ref=f3e246]:
+            - text: Personal note (optional)
+            - textbox "Personal note (optional)" [ref=f3e247]: W10 personal note
+          - group "Location (optional)" [ref=f3e248]:
+            - generic [ref=f3e250]:
+              - generic [ref=f3e251]:
+                - text: Latitude
+                - textbox "Latitude" [ref=f3e252]: "35.0116"
+              - generic [ref=f3e253]:
+                - text: Longitude
+                - textbox "Longitude" [ref=f3e254]: "135.7681"
+            - alert
+          - generic [ref=f3e255]:
+            - text: Categories (comma-separated)
+            - textbox "Categories (comma-separated)" [ref=f3e256]: culture, food
+          - generic [ref=f3e257]:
+            - text: Tags (comma-separated)
+            - textbox "Tags (comma-separated)" [ref=f3e258]: w10, kyoto
+          - generic [ref=f3e259]:
+            - button "Save changes" [ref=f3e260] [cursor=pointer]
+            - button "Remove inspiration" [ref=f3e261] [cursor=pointer]
+          - alert [ref=f3e262]
+        - region "Sources for this inspiration" [ref=f3e263]:
+          - heading "Sources for this inspiration" [level=4] [ref=f3e264]
+          - list [ref=f3e265]:
+            - listitem [ref=f3e266]:
+              - generic [ref=f3e267]:
+                - button "W10 Source" [ref=f3e268] [cursor=pointer]
+                - generic [ref=f3e269]: Article
+                - article [ref=f3e271]:
+                  - paragraph [ref=f3e272]: W10 observation from source
+                  - list [ref=f3e273]:
+                    - listitem [ref=f3e274]:
+                      - generic [ref=f3e275]: 0:42 (informational only — this source cannot open a video moment)
+                    - listitem [ref=f3e276]:
+                      - generic [ref=f3e277]: 1:24 (informational only — this source cannot open a video moment)
+                  - button "Remove observation" [ref=f3e278] [cursor=pointer]
+                - generic [ref=f3e279]:
+                  - generic [ref=f3e280]:
+                    - text: Observation
+                    - textbox "Observation" [ref=f3e281]:
+                      - /placeholder: What did the source show or say?
+                  - generic [ref=f3e283]:
+                    - text: Timestamp seconds (optional)
+                    - spinbutton "Timestamp seconds (optional)" [ref=f3e284]
+                  - button "Add another timestamp" [ref=f3e285] [cursor=pointer]
+                  - button "Save observation" [ref=f3e286] [cursor=pointer]
+                  - alert [ref=f3e287]
+              - button "Remove link" [ref=f3e288] [cursor=pointer]
+          - paragraph [ref=f3e289]: Create another source below to link it here.
+          - alert [ref=f3e290]
+      - region "Sources" [ref=f3e82]:
+        - generic [ref=f3e83]:
+          - generic [ref=f3e84]:
+            - paragraph [ref=f3e85]: Reference shelf
+            - heading "Sources" [level=2] [ref=f3e86]
+          - generic [ref=f3e87]: 1 source
+        - generic [ref=f3e88]:
+          - generic [ref=f3e89]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=f3e90]:
+              - /placeholder: https://…
+          - generic [ref=f3e91]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=f3e92]
+          - generic [ref=f3e93]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=f3e94]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [ref=f3e95] [cursor=pointer]
+          - alert [ref=f3e96]
+        - list [ref=f3e97]:
+          - listitem [ref=f3e98]:
+            - generic [ref=f3e99]:
+              - button "W10 Source" [ref=f3e100] [cursor=pointer]
+              - generic [ref=f3e101]: Article
+  - generic [ref=f3e102]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

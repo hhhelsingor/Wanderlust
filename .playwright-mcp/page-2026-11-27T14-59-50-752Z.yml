@@ -1,0 +1,45 @@
+- main [ref=f1e2]:
+  - region "Geographic exploration" [ref=f1e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f1e4]
+    - generic "Globe controls":
+      - generic [ref=f1e6]:
+        - button "＋ Add inspiration" [ref=f1e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f1e8] [cursor=pointer]
+        - button "Collection 5" [ref=f1e9] [cursor=pointer]
+      - generic [ref=f1e10]:
+        - strong [ref=f1e11]: Wanderlust
+        - generic [ref=f1e12]: Drag · scroll · select a marker
+      - generic [ref=f1e13]:
+        - button "Zoom out" [ref=f1e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f1e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f1e16] [cursor=pointer]
+    - status [ref=f1e17]: Local globe ready · 4 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f1e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=f1e19]:
+    - generic [ref=f1e20]:
+      - generic [ref=f1e21]:
+        - paragraph [ref=f1e22]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f1e23]
+      - button "Close place details" [active] [ref=f1e24] [cursor=pointer]: ×
+    - generic [ref=f1e25]:
+      - generic [ref=f1e26]:
+        - heading "W28 Link States Test" [level=3] [ref=f1e27]
+        - paragraph [ref=f1e28]: Disposable verification record
+        - generic [ref=f1e29]:
+          - term [ref=f1e30]: Location
+          - definition [ref=f1e31]: Location not recorded
+        - generic [ref=f1e32]:
+          - button "Edit" [ref=f1e33] [cursor=pointer]
+          - button "Delete inspiration" [ref=f1e34] [cursor=pointer]
+      - region "Sources for this inspiration" [ref=f1e35]:
+        - heading "Sources for this inspiration" [level=4] [ref=f1e36]
+        - paragraph [ref=f1e37]: No sources linked yet.
+        - generic [ref=f1e38]:
+          - combobox "Source to link" [ref=f1e39]:
+            - option "Choose a source…" [selected]
+            - option "W28 Sentosa Video"
+            - option "Wonders of Singapore, More Travel Please"
+            - option "Best things to do in Singapore 2027 - Island Hopper TV"
+          - button "Link source" [ref=f1e40] [cursor=pointer]
+        - alert [ref=f1e41]

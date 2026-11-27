@@ -1,0 +1,43 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "＋ Add source" [ref=e8] [cursor=pointer]
+        - button "Collection 2" [ref=e136] [cursor=pointer]
+      - generic [ref=e10]:
+        - strong [ref=e11]: Wanderlust
+        - generic [ref=e12]: Drag · scroll · select a marker
+      - generic [ref=e13]:
+        - button "Zoom out" [ref=e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=e16] [cursor=pointer]
+    - status [ref=e17]: Inspiration saved with its source link.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=e86]:
+    - generic [ref=e87]:
+      - generic [ref=e88]:
+        - paragraph [ref=e89]: Selected place
+        - heading "Inspiration details" [level=2] [ref=e90]
+      - button "Close place details" [active] [ref=e91] [cursor=pointer]: ×
+    - generic [ref=e186]:
+      - heading "W24 disposable video source" [level=3] [ref=e187]
+      - paragraph [ref=e188]:
+        - link "https://www.youtube.com/watch?v=ScMzIvxBSi4" [ref=e189] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=ScMzIvxBSi4
+      - generic [ref=e190]:
+        - term [ref=e191]: Source type
+        - definition [ref=e192]: YouTube
+      - generic [ref=e193]:
+        - button "Create inspiration" [ref=e194] [cursor=pointer]
+        - button "Edit source" [ref=e195] [cursor=pointer]
+        - button "Delete source" [ref=e196] [cursor=pointer]
+        - button "Back" [ref=e197] [cursor=pointer]
+      - generic [ref=e198]:
+        - heading "Supports these inspirations" [level=4] [ref=e199]
+        - paragraph
+        - list [ref=e200]:
+          - listitem [ref=e201]:
+            - button "W25 linked inspiration one" [ref=e202] [cursor=pointer]

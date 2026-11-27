@@ -1,0 +1,241 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=e6]
+    - generic [ref=e7]: Local collection
+  - paragraph [ref=e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=e9]:
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=e12]
+      - paragraph [ref=e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - text: Title *
+        - textbox "Title" [ref=e16]
+        - alert
+      - generic [ref=e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=e18]
+      - generic [ref=e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=e20]
+      - generic [ref=e21]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=e22]
+      - generic [ref=e23]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=e24]
+      - group "Location (optional)" [ref=e25]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=e29]
+            - alert
+          - generic [ref=e30]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=e31]
+            - alert
+      - button "Save inspiration" [ref=e32] [cursor=pointer]
+      - alert [ref=e33]: Inspiration saved.
+  - region "Geographic exploration" [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - strong [ref=e38]: Explore the Earth
+          - generic [ref=e39]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=e40]:
+          - button "Zoom out" [ref=e41] [cursor=pointer]: −
+          - button "Zoom in" [ref=e42] [cursor=pointer]: +
+          - button "Reset view" [ref=e43] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=e44]
+      - status [ref=e46]: Local globe ready · 1 located marker.
+    - complementary "Saved inspirations" [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - paragraph [ref=e50]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=e51]
+        - generic [ref=e52]: 11 of 11 inspirations
+      - paragraph [ref=e53]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - search "Search and filter collection" [ref=e54]:
+        - generic [ref=e55]:
+          - text: Search collection
+          - searchbox "Search collection" [active] [ref=e56]
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - text: Category
+            - combobox "Category" [ref=e59]:
+              - option "All categories" [selected]
+              - option "Desert"
+              - option "Edited Category"
+              - option "Mountains"
+              - option "Nature"
+          - generic [ref=e60]:
+            - text: Tag
+            - combobox "Tag" [ref=e61]:
+              - option "All tags" [selected]
+              - option "alpine"
+              - option "comet"
+              - option "edited-tag"
+              - option "sand"
+        - button "Clear filters" [ref=e62] [cursor=pointer]
+      - paragraph [ref=e63]
+      - list [ref=e64]:
+        - listitem [ref=e531]:
+          - 'button "W07 Fresh Desert 20261127 B 25.2000°, 55.3000° · W07 unique description mirage · Nature, Desert, Edited Category · #sand, #comet, #edited-tag" [ref=e532] [cursor=pointer]':
+            - generic [ref=e533]:
+              - strong [ref=e534]: W07 Fresh Desert 20261127 B
+              - generic [ref=e535]: "25.2000°, 55.3000° · W07 unique description mirage · Nature, Desert, Edited Category · #sand, #comet, #edited-tag"
+        - listitem [ref=e537]:
+          - 'button "W07 Fresh Alpine 20261127 A Location not recorded · W07 unique description comet · Nature, Mountains · #alpine, #comet" [ref=e538] [cursor=pointer]':
+            - generic [ref=e539]:
+              - strong [ref=e540]: W07 Fresh Alpine 20261127 A
+              - generic [ref=e541]: "Location not recorded · W07 unique description comet · Nature, Mountains · #alpine, #comet"
+        - listitem [ref=e543]:
+          - button "API observation test 92da2187 Location not recorded" [ref=e544] [cursor=pointer]:
+            - generic [ref=e545]:
+              - strong [ref=e546]: API observation test 92da2187
+              - generic [ref=e547]: Location not recorded
+        - listitem [ref=e549]:
+          - button "API source test two 7231f389 Location not recorded" [ref=e550] [cursor=pointer]:
+            - generic [ref=e551]:
+              - strong [ref=e552]: API source test two 7231f389
+              - generic [ref=e553]: Location not recorded
+        - listitem [ref=e555]:
+          - button "API source test one 7231f389 Location not recorded" [ref=e556] [cursor=pointer]:
+            - generic [ref=e557]:
+              - strong [ref=e558]: API source test one 7231f389
+              - generic [ref=e559]: Location not recorded
+        - listitem [ref=e561]:
+          - button "API observation test d77a5116 Location not recorded" [ref=e562] [cursor=pointer]:
+            - generic [ref=e563]:
+              - strong [ref=e564]: API observation test d77a5116
+              - generic [ref=e565]: Location not recorded
+        - listitem [ref=e567]:
+          - button "API source test two 9d078e62 Location not recorded" [ref=e568] [cursor=pointer]:
+            - generic [ref=e569]:
+              - strong [ref=e570]: API source test two 9d078e62
+              - generic [ref=e571]: Location not recorded
+        - listitem [ref=e573]:
+          - button "API source test one 9d078e62 Location not recorded" [ref=e574] [cursor=pointer]:
+            - generic [ref=e575]:
+              - strong [ref=e576]: API source test one 9d078e62
+              - generic [ref=e577]: Location not recorded
+        - listitem [ref=e579]:
+          - button "W06 browser verification 20261127 Location not recorded · Synthetic observation journey" [ref=e580] [cursor=pointer]:
+            - generic [ref=e581]:
+              - strong [ref=e582]: W06 browser verification 20261127
+              - generic [ref=e583]: Location not recorded · Synthetic observation journey
+        - listitem [ref=e585]:
+          - button "API source test two ef631631 Location not recorded" [ref=e586] [cursor=pointer]:
+            - generic [ref=e587]:
+              - strong [ref=e588]: API source test two ef631631
+              - generic [ref=e589]: Location not recorded
+        - listitem [ref=e591]:
+          - button "API source test one ef631631 Location not recorded" [ref=e592] [cursor=pointer]:
+            - generic [ref=e593]:
+              - strong [ref=e594]: API source test one ef631631
+              - generic [ref=e595]: Location not recorded
+      - generic [ref=e66]:
+        - heading "W07 Fresh Desert 20261127 B" [level=3] [ref=e501]
+        - generic [ref=e502]:
+          - generic [ref=e503]:
+            - text: Title
+            - textbox "Title" [ref=e504]: W07 Fresh Desert 20261127 B
+            - alert
+          - generic [ref=e505]:
+            - text: Description (optional)
+            - textbox "Description (optional)" [ref=e506]: W07 unique description mirage
+          - generic [ref=e507]:
+            - text: Personal note (optional)
+            - textbox "Personal note (optional)" [ref=e508]: W07 private note compass edited-active
+          - group "Location (optional)" [ref=e509]:
+            - generic [ref=e511]:
+              - generic [ref=e512]:
+                - text: Latitude
+                - textbox "Latitude" [ref=e513]: "25.2"
+              - generic [ref=e514]:
+                - text: Longitude
+                - textbox "Longitude" [ref=e515]: "55.3"
+            - alert
+          - generic [ref=e516]:
+            - text: Categories (comma-separated)
+            - textbox "Categories (comma-separated)" [ref=e517]: Nature, Desert, Edited Category
+          - generic [ref=e518]:
+            - text: Tags (comma-separated)
+            - textbox "Tags (comma-separated)" [ref=e519]: sand, comet, edited-tag
+          - generic [ref=e520]:
+            - button "Save changes" [ref=e521] [cursor=pointer]
+            - button "Remove inspiration" [ref=e522] [cursor=pointer]
+          - alert [ref=e523]: Changes saved.
+        - region "Sources for this inspiration" [ref=e524]:
+          - heading "Sources for this inspiration" [level=4] [ref=e525]
+          - paragraph [ref=e526]: No sources linked yet.
+          - generic [ref=e527]:
+            - combobox "Source to link" [ref=e528]:
+              - option "Choose a source…" [selected]
+              - option "Synthetic unsupported article"
+              - option "Synthetic Kyoto Walkthrough"
+              - option "API observation source 92da2187"
+              - option "API source 7231f389"
+              - option "API observation source d77a5116"
+              - option "API source 9d078e62"
+              - option "W06 browser source"
+              - option "API source ef631631"
+            - button "Link source" [ref=e529] [cursor=pointer]
+          - alert [ref=e530]
+      - region "Sources" [ref=e67]:
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Reference shelf
+            - heading "Sources" [level=2] [ref=e71]
+          - generic [ref=e136]: 8 sources
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=e74]:
+              - /placeholder: https://…
+          - generic [ref=e75]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=e76]
+          - generic [ref=e77]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=e78]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [ref=e79] [cursor=pointer]
+          - alert [ref=e80]
+        - list [ref=e137]:
+          - listitem [ref=e138]:
+            - generic [ref=e139]:
+              - button "Synthetic unsupported article" [ref=e140] [cursor=pointer]
+              - generic [ref=e141]: Article
+          - listitem [ref=e142]:
+            - generic [ref=e143]:
+              - button "Synthetic Kyoto Walkthrough" [ref=e144] [cursor=pointer]
+              - generic [ref=e145]: YouTube video
+          - listitem [ref=e146]:
+            - generic [ref=e147]:
+              - button "API observation source 92da2187" [ref=e148] [cursor=pointer]
+              - generic [ref=e149]: Type not recorded
+          - listitem [ref=e150]:
+            - generic [ref=e151]:
+              - button "API source 7231f389" [ref=e152] [cursor=pointer]
+              - generic [ref=e153]: Type not recorded
+          - listitem [ref=e154]:
+            - generic [ref=e155]:
+              - button "API observation source d77a5116" [ref=e156] [cursor=pointer]
+              - generic [ref=e157]: Type not recorded
+          - listitem [ref=e158]:
+            - generic [ref=e159]:
+              - button "API source 9d078e62" [ref=e160] [cursor=pointer]
+              - generic [ref=e161]: Type not recorded
+          - listitem [ref=e162]:
+            - generic [ref=e163]:
+              - button "W06 browser source" [ref=e164] [cursor=pointer]
+              - generic [ref=e165]: Video
+          - listitem [ref=e166]:
+            - generic [ref=e167]:
+              - button "API source ef631631" [ref=e168] [cursor=pointer]
+              - generic [ref=e169]: Type not recorded
+  - generic [ref=e81]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

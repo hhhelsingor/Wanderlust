@@ -1,0 +1,298 @@
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - paragraph [ref=f1e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=f1e6]
+    - generic [ref=f1e7]: Local collection
+  - paragraph [ref=f1e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=f1e9]:
+    - generic [ref=f1e10]:
+      - paragraph [ref=f1e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=f1e12]
+      - paragraph [ref=f1e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=f1e14]:
+      - generic [ref=f1e15]:
+        - text: Title *
+        - textbox "Title" [ref=f1e16]
+        - alert
+      - generic [ref=f1e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=f1e18]
+      - generic [ref=f1e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=f1e20]
+      - group "Location (optional)" [ref=f1e21]:
+        - generic [ref=f1e23]:
+          - generic [ref=f1e24]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=f1e25]
+            - alert
+          - generic [ref=f1e26]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=f1e27]
+            - alert
+      - button "Save inspiration" [ref=f1e28] [cursor=pointer]
+      - alert [ref=f1e29]
+  - region "Geographic exploration" [ref=f1e30]:
+    - generic [ref=f1e31]:
+      - generic [ref=f1e32]:
+        - generic [ref=f1e33]:
+          - strong [ref=f1e34]: Explore the Earth
+          - generic [ref=f1e35]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=f1e36]:
+          - button "Zoom out" [ref=f1e37] [cursor=pointer]: −
+          - button "Zoom in" [ref=f1e38] [cursor=pointer]: +
+          - button "Reset view" [ref=f1e39] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=f1e40]
+      - status [ref=f1e42]: Local globe ready · 8 located markers.
+    - complementary "Saved inspirations" [ref=f1e43]:
+      - generic [ref=f1e44]:
+        - generic [ref=f1e45]:
+          - paragraph [ref=f1e46]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=f1e47]
+        - generic [ref=f1e48]: 28 inspirations
+      - paragraph [ref=f1e49]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - list [ref=f1e50]:
+        - listitem [ref=f1e502]:
+          - button "W05 Verify Inspiration B 20261126-1338 Location not recorded · Synthetic W05 verification record B" [ref=f1e503] [cursor=pointer]:
+            - generic [ref=f1e504]:
+              - strong [ref=f1e505]: W05 Verify Inspiration B 20261126-1338
+              - generic [ref=f1e506]: Location not recorded · Synthetic W05 verification record B
+        - listitem [ref=f1e508]:
+          - button "W05 Verify Inspiration A 20261126-1338 Location not recorded · Synthetic W05 verification record A" [ref=f1e509] [cursor=pointer]:
+            - generic [ref=f1e510]:
+              - strong [ref=f1e511]: W05 Verify Inspiration A 20261126-1338
+              - generic [ref=f1e512]: Location not recorded · Synthetic W05 verification record A
+        - listitem [ref=f1e514]:
+          - button "API source test two 2075e623 Location not recorded" [ref=f1e515] [cursor=pointer]:
+            - generic [ref=f1e516]:
+              - strong [ref=f1e517]: API source test two 2075e623
+              - generic [ref=f1e518]: Location not recorded
+        - listitem [ref=f1e520]:
+          - button "API source test one 2075e623 Location not recorded" [ref=f1e521] [cursor=pointer]:
+            - generic [ref=f1e522]:
+              - strong [ref=f1e523]: API source test one 2075e623
+              - generic [ref=f1e524]: Location not recorded
+        - listitem [ref=f1e526]:
+          - button "W05 Coast e49f758d Location not recorded" [ref=f1e527] [cursor=pointer]:
+            - generic [ref=f1e528]:
+              - strong [ref=f1e529]: W05 Coast e49f758d
+              - generic [ref=f1e530]: Location not recorded
+        - listitem [ref=f1e532]:
+          - button "W05 Alpine e49f758d Location not recorded" [ref=f1e533] [cursor=pointer]:
+            - generic [ref=f1e534]:
+              - strong [ref=f1e535]: W05 Alpine e49f758d
+              - generic [ref=f1e536]: Location not recorded
+        - listitem [ref=f1e538]:
+          - button "W05 Coast ab6219d6 Location not recorded" [ref=f1e539] [cursor=pointer]:
+            - generic [ref=f1e540]:
+              - strong [ref=f1e541]: W05 Coast ab6219d6
+              - generic [ref=f1e542]: Location not recorded
+        - listitem [ref=f1e544]:
+          - button "W05 Alpine ab6219d6 Location not recorded" [ref=f1e545] [cursor=pointer]:
+            - generic [ref=f1e546]:
+              - strong [ref=f1e547]: W05 Alpine ab6219d6
+              - generic [ref=f1e548]: Location not recorded
+        - listitem [ref=f1e550]:
+          - button "W03-FINAL-located-20261126-1318 35.0116°, 135.7681° · Final located description" [ref=f1e551] [cursor=pointer]:
+            - generic [ref=f1e552]:
+              - strong [ref=f1e553]: W03-FINAL-located-20261126-1318
+              - generic [ref=f1e554]: 35.0116°, 135.7681° · Final located description
+        - listitem [ref=f1e556]:
+          - button "W03-FINAL-title-only-20261126-1318 Location not recorded" [ref=f1e557] [cursor=pointer]:
+            - generic [ref=f1e558]:
+              - strong [ref=f1e559]: W03-FINAL-title-only-20261126-1318
+              - generic [ref=f1e560]: Location not recorded
+        - listitem [ref=f1e562]:
+          - button "Iteration 3 unlocated Location not recorded · No location yet" [ref=f1e563] [cursor=pointer]:
+            - generic [ref=f1e564]:
+              - strong [ref=f1e565]: Iteration 3 unlocated
+              - generic [ref=f1e566]: Location not recorded · No location yet
+        - listitem [ref=f1e568]:
+          - button "Iteration 3 located 35.0116°, 135.7681°" [ref=f1e569] [cursor=pointer]:
+            - generic [ref=f1e570]:
+              - strong [ref=f1e571]: Iteration 3 located
+              - generic [ref=f1e572]: 35.0116°, 135.7681°
+        - listitem [ref=f1e574]:
+          - button "Iteration 3 title-only Location not recorded" [ref=f1e575] [cursor=pointer]:
+            - generic [ref=f1e576]:
+              - strong [ref=f1e577]: Iteration 3 title-only
+              - generic [ref=f1e578]: Location not recorded
+        - listitem [ref=f1e580]:
+          - button "W03-R2-located-202611261317 35.0116°, 135.7681°" [ref=f1e581] [cursor=pointer]:
+            - generic [ref=f1e582]:
+              - strong [ref=f1e583]: W03-R2-located-202611261317
+              - generic [ref=f1e584]: 35.0116°, 135.7681°
+        - listitem [ref=f1e586]:
+          - button "W03-R2-title-only-202611261315 Location not recorded" [ref=f1e587] [cursor=pointer]:
+            - generic [ref=f1e588]:
+              - strong [ref=f1e589]: W03-R2-title-only-202611261315
+              - generic [ref=f1e590]: Location not recorded
+        - listitem [ref=f1e592]:
+          - button "W03-R1-proxy-located-20261126131308 35.0116°, 135.7681°" [ref=f1e593] [cursor=pointer]:
+            - generic [ref=f1e594]:
+              - strong [ref=f1e595]: W03-R1-proxy-located-20261126131308
+              - generic [ref=f1e596]: 35.0116°, 135.7681°
+        - listitem [ref=f1e598]:
+          - button "W03-R1-proxy-title-20261126131308 Location not recorded" [ref=f1e599] [cursor=pointer]:
+            - generic [ref=f1e600]:
+              - strong [ref=f1e601]: W03-R1-proxy-title-20261126131308
+              - generic [ref=f1e602]: Location not recorded
+        - listitem [ref=f1e604]:
+          - button "W03-R1-iter2-located-20261126131224 35.0116°, 135.7681°" [ref=f1e605] [cursor=pointer]:
+            - generic [ref=f1e606]:
+              - strong [ref=f1e607]: W03-R1-iter2-located-20261126131224
+              - generic [ref=f1e608]: 35.0116°, 135.7681°
+        - listitem [ref=f1e610]:
+          - button "W03-R1-iter2-title-20261126131224 Location not recorded" [ref=f1e611] [cursor=pointer]:
+            - generic [ref=f1e612]:
+              - strong [ref=f1e613]: W03-R1-iter2-title-20261126131224
+              - generic [ref=f1e614]: Location not recorded
+        - listitem [ref=f1e616]:
+          - button "W03-R1-iter2-title-20261126131219 Location not recorded" [ref=f1e617] [cursor=pointer]:
+            - generic [ref=f1e618]:
+              - strong [ref=f1e619]: W03-R1-iter2-title-20261126131219
+              - generic [ref=f1e620]: Location not recorded
+        - listitem [ref=f1e622]:
+          - button "W03-R1-located-20261126-1309 35.0116°, 135.7681°" [ref=f1e623] [cursor=pointer]:
+            - generic [ref=f1e624]:
+              - strong [ref=f1e625]: W03-R1-located-20261126-1309
+              - generic [ref=f1e626]: 35.0116°, 135.7681°
+        - listitem [ref=f1e628]:
+          - button "W03-R1-title-only-20261126-1309 Location not recorded" [ref=f1e629] [cursor=pointer]:
+            - generic [ref=f1e630]:
+              - strong [ref=f1e631]: W03-R1-title-only-20261126-1309
+              - generic [ref=f1e632]: Location not recorded
+        - listitem [ref=f1e634]:
+          - button "Final proxy contract check Location not recorded" [ref=f1e635] [cursor=pointer]:
+            - generic [ref=f1e636]:
+              - strong [ref=f1e637]: Final proxy contract check
+              - generic [ref=f1e638]: Location not recorded
+        - listitem [ref=f1e640]:
+          - button "Corrective located 51.5000°, -0.1200°" [ref=f1e641] [cursor=pointer]:
+            - generic [ref=f1e642]:
+              - strong [ref=f1e643]: Corrective located
+              - generic [ref=f1e644]: 51.5000°, -0.1200°
+        - listitem [ref=f1e646]:
+          - button "Corrective UI title-only Location not recorded" [ref=f1e647] [cursor=pointer]:
+            - generic [ref=f1e648]:
+              - strong [ref=f1e649]: Corrective UI title-only
+              - generic [ref=f1e650]: Location not recorded
+        - listitem [ref=f1e652]:
+          - button "Revision probe title Location not recorded" [ref=f1e653] [cursor=pointer]:
+            - generic [ref=f1e654]:
+              - strong [ref=f1e655]: Revision probe title
+              - generic [ref=f1e656]: Location not recorded
+        - listitem [ref=f1e658]:
+          - button "Unlocated W-03 idea Location not recorded" [ref=f1e659] [cursor=pointer]:
+            - generic [ref=f1e660]:
+              - strong [ref=f1e661]: Unlocated W-03 idea
+              - generic [ref=f1e662]: Location not recorded
+        - listitem [ref=f1e664]:
+          - button "W-03 Kyoto evening 35.0116°, 135.7681° · Lantern-lit lanes" [ref=f1e665] [cursor=pointer]:
+            - generic [ref=f1e666]:
+              - strong [ref=f1e667]: W-03 Kyoto evening
+              - generic [ref=f1e668]: 35.0116°, 135.7681° · Lantern-lit lanes
+      - generic [ref=f1e219]:
+        - heading "W05 Verify Inspiration A 20261126-1338" [level=3] [ref=f1e670]
+        - generic [ref=f1e671]:
+          - generic [ref=f1e672]:
+            - text: Title
+            - textbox "Title" [ref=f1e673]: W05 Verify Inspiration A 20261126-1338
+            - alert
+          - generic [ref=f1e674]:
+            - text: Description (optional)
+            - textbox "Description (optional)" [ref=f1e675]: Synthetic W05 verification record A
+          - generic [ref=f1e676]:
+            - text: Personal note (optional)
+            - textbox "Personal note (optional)" [ref=f1e677]: Temporary verification data
+          - group "Location (optional)" [ref=f1e678]:
+            - generic [ref=f1e680]:
+              - generic [ref=f1e681]:
+                - text: Latitude
+                - textbox "Latitude" [ref=f1e682]
+              - generic [ref=f1e683]:
+                - text: Longitude
+                - textbox "Longitude" [ref=f1e684]
+            - alert
+          - generic [ref=f1e685]:
+            - text: Categories (comma-separated)
+            - textbox "Categories (comma-separated)" [ref=f1e686]
+          - generic [ref=f1e687]:
+            - text: Tags (comma-separated)
+            - textbox "Tags (comma-separated)" [ref=f1e688]
+          - generic [ref=f1e689]:
+            - button "Save changes" [ref=f1e690] [cursor=pointer]
+            - button "Remove inspiration" [ref=f1e691] [cursor=pointer]
+          - alert [ref=f1e692]
+        - region "Sources for this inspiration" [ref=f1e693]:
+          - heading "Sources for this inspiration" [level=4] [ref=f1e700]
+          - list [ref=f1e701]:
+            - listitem [ref=f1e702]:
+              - generic [ref=f1e703]:
+                - button "W05 Verify Shared Source 20261126-1338" [ref=f1e704] [cursor=pointer]
+                - generic [ref=f1e705]: Article
+              - button "Remove link" [ref=f1e706] [cursor=pointer]
+          - generic [ref=f1e707]:
+            - combobox "Source to link" [ref=f1e708]:
+              - option "Choose a source…" [selected]
+              - option "W05 edit probe updated"
+              - option "API source 2075e623"
+              - option "W05 Second e49f758d"
+              - option "W05 Shared e49f758d"
+              - option "W05 Second ab6219d6"
+              - option "W05 Shared ab6219d6"
+            - button "Link source" [ref=f1e709] [cursor=pointer]
+          - alert [ref=f1e710]
+      - region "Sources" [ref=f1e220]:
+        - generic [ref=f1e221]:
+          - generic [ref=f1e222]:
+            - paragraph [ref=f1e223]: Reference shelf
+            - heading "Sources" [level=2] [ref=f1e224]
+          - generic [ref=f1e225]: 7 sources
+        - generic [ref=f1e226]:
+          - generic [ref=f1e227]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=f1e228]:
+              - /placeholder: https://…
+              - text: https://example.com/w05-verify-second-20261126-1338
+          - generic [ref=f1e229]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=f1e230]: W05 Verify Second Source 20261126-1338
+          - generic [ref=f1e231]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=f1e232]:
+              - /placeholder: Article, video, blog…
+              - text: Blog
+          - button "Save source" [active] [ref=f1e233] [cursor=pointer]
+          - alert [ref=f1e234]: Cannot read properties of null (reading 'reset')
+        - list [ref=f1e235]:
+          - listitem [ref=f1e711]:
+            - generic [ref=f1e712]:
+              - button "W05 Verify Shared Source 20261126-1338" [ref=f1e713] [cursor=pointer]
+              - generic [ref=f1e714]: Article
+          - listitem [ref=f1e715]:
+            - generic [ref=f1e716]:
+              - button "W05 edit probe updated" [ref=f1e717] [cursor=pointer]
+              - generic [ref=f1e718]: blog
+          - listitem [ref=f1e719]:
+            - generic [ref=f1e720]:
+              - button "API source 2075e623" [ref=f1e721] [cursor=pointer]
+              - generic [ref=f1e722]: Type not recorded
+          - listitem [ref=f1e723]:
+            - generic [ref=f1e724]:
+              - button "W05 Second e49f758d" [ref=f1e725] [cursor=pointer]
+              - generic [ref=f1e726]: video
+          - listitem [ref=f1e727]:
+            - generic [ref=f1e728]:
+              - button "W05 Shared e49f758d" [ref=f1e729] [cursor=pointer]
+              - generic [ref=f1e730]: article
+          - listitem [ref=f1e731]:
+            - generic [ref=f1e732]:
+              - button "W05 Second ab6219d6" [ref=f1e733] [cursor=pointer]
+              - generic [ref=f1e734]: video
+          - listitem [ref=f1e735]:
+            - generic [ref=f1e736]:
+              - button "W05 Shared ab6219d6" [ref=f1e737] [cursor=pointer]
+              - generic [ref=f1e738]: article
+  - generic [ref=f1e264]: W-04 local journey · no map tiles, cloud APIs, or runtime AI

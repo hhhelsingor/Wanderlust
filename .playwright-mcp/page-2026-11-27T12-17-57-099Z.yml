@@ -1,0 +1,190 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "Collection 9" [ref=e8] [cursor=pointer]
+      - strong [ref=e10]: Wanderlust
+      - generic [ref=e12]:
+        - button "Zoom out" [ref=e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=e15] [cursor=pointer]
+    - navigation "Located inspirations" [ref=e16]:
+      - generic [ref=e17]: No located inspirations match the current collection view.
+    - status [ref=e18]: Local globe ready · no saved locations yet.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e19] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden]:
+    - generic:
+      - generic:
+        - paragraph: Your collection
+        - heading [level=2]: Saved inspirations
+        - text: 9 of 9 inspirations
+      - button: ×
+    - paragraph: Every inspiration is reachable here, including places without coordinates.
+    - search:
+      - generic:
+        - text: Search collection
+        - searchbox
+      - generic:
+        - generic:
+          - text: Category
+          - combobox
+        - generic:
+          - text: Tag
+          - combobox
+      - button: Clear filters
+    - paragraph
+    - list:
+      - listitem:
+        - button:
+          - generic:
+            - strong: API observation test 92da2187
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two 7231f389
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one 7231f389
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API observation test d77a5116
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: W06 browser verification 20261127
+            - generic: Location not recorded · Synthetic observation journey
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two ef631631
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one ef631631
+            - generic: Location not recorded
+    - region:
+      - generic:
+        - generic:
+          - paragraph: Reference shelf
+          - heading [level=2]: Sources
+        - generic: 10 sources
+      - generic:
+        - generic:
+          - text: URL (optional)
+          - textbox:
+            - /placeholder: https://…
+        - generic:
+          - text: Title (optional)
+          - textbox
+        - generic:
+          - text: Source type (optional)
+          - textbox:
+            - /placeholder: Article, video, blog…
+        - button: Save source
+        - alert
+      - list:
+        - listitem:
+          - generic:
+            - button: W09 Synthetic Source
+            - generic: Article
+        - listitem:
+          - generic:
+            - button: W08 source 988787c1
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: Synthetic unsupported article
+            - generic: Article
+        - listitem:
+          - generic:
+            - button: Synthetic Kyoto Walkthrough
+            - generic: YouTube video
+        - listitem:
+          - generic:
+            - button: API observation source 92da2187
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API source 7231f389
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API observation source d77a5116
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API source 9d078e62
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: W06 browser source
+            - generic: Video
+        - listitem:
+          - generic:
+            - button: API source ef631631
+            - generic: Type not recorded
+  - complementary [aria-hidden]:
+    - generic:
+      - generic:
+        - paragraph: Selected place
+        - heading [level=2]: Inspiration details
+      - button: ×
+    - generic:
+      - paragraph: Select a marker to see its details.
+  - dialog "Save something to return to" [ref=e20]:
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - paragraph [ref=e23]: Begin an inspiration
+        - heading "Save something to return to" [level=2] [ref=e24]
+      - button "Close add inspiration" [ref=e25] [cursor=pointer]: ×
+    - paragraph [ref=e26]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - text: Title *
+        - textbox "Title" [active] [ref=e29]
+        - alert
+      - generic [ref=e30]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=e31]
+      - generic [ref=e32]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=e33]
+      - generic [ref=e34]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=e35]
+      - generic [ref=e36]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=e37]
+      - group "Location (optional)" [ref=e38]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=e42]
+            - alert
+          - generic [ref=e43]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=e44]
+            - alert
+      - generic [ref=e45]:
+        - button "Save inspiration" [ref=e46] [cursor=pointer]
+        - alert

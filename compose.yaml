@@ -1,0 +1,49 @@
+name: ${COMPOSE_PROJECT_NAME:?Set COMPOSE_PROJECT_NAME in .env}
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - app_postgres:/var/lib/postgresql/data
+
+  backend:
+    build: ./backend
+    environment:
+      WANDERLUST_ENVIRONMENT: ${WANDERLUST_ENVIRONMENT:?Set WANDERLUST_ENVIRONMENT in .env}
+      WANDERLUST_REVISION: ${WANDERLUST_REVISION:?Set WANDERLUST_REVISION in .env}
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      DATABASE_HOST: db
+      APP_DATA_DIR: /var/lib/wanderlust
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:?Set BACKEND_PORT in .env}:8000"
+    volumes:
+      - app_data:/var/lib/wanderlust
+
+  frontend:
+    build: ./frontend
+    environment:
+      BACKEND_URL: http://backend:8000
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:?Set FRONTEND_PORT in .env}:5173"
+
+volumes:
+  app_postgres:
+    name: ${POSTGRES_VOLUME_NAME:?Set POSTGRES_VOLUME_NAME in .env}
+  app_data:
+    name: ${APP_VOLUME_NAME:?Set APP_VOLUME_NAME in .env}

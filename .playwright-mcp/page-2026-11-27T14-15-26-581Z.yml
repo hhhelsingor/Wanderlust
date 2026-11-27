@@ -1,0 +1,79 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "＋ Add source" [ref=e8] [cursor=pointer]
+        - button "Collection 2" [ref=e9] [cursor=pointer]
+      - generic [ref=e10]:
+        - strong [ref=e11]: Wanderlust
+        - generic [ref=e12]: Drag · scroll · select a marker
+      - generic [ref=e13]:
+        - button "Zoom out" [ref=e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=e16] [cursor=pointer]
+    - status [ref=e17]: Local globe ready · 2 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Saved inspirations" [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - paragraph [ref=e22]: Your collection
+        - heading "Saved inspirations" [level=2] [ref=e23]
+        - text: 2 of 2 inspirations
+      - button "Close collection" [active] [ref=e24] [cursor=pointer]: ×
+    - paragraph [ref=e25]: Every inspiration is reachable here, including places without coordinates.
+    - search "Search and filter collection" [ref=e26]:
+      - generic [ref=e27]:
+        - text: Search collection
+        - searchbox "Search collection" [ref=e28]
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - text: Category
+          - combobox "Category" [ref=e31]:
+            - option "All categories" [selected]
+            - option "Attraction"
+        - generic [ref=e32]:
+          - text: Tag
+          - combobox "Tag" [ref=e33]:
+            - option "All tags" [selected]
+      - button "Clear filters" [ref=e34] [cursor=pointer]
+    - paragraph [ref=e35]
+    - list [ref=e36]:
+      - listitem [ref=e37]:
+        - button "Gardens by the Bay 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction" [ref=e38] [cursor=pointer]:
+          - generic [ref=e39]:
+            - strong [ref=e40]: Gardens by the Bay
+            - generic [ref=e41]: 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction
+      - listitem [ref=e43]:
+        - button "The Jewel Changi Airport 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction" [ref=e44] [cursor=pointer]:
+          - generic [ref=e45]:
+            - strong [ref=e46]: The Jewel Changi Airport
+            - generic [ref=e47]: 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction
+    - region "Sources" [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - paragraph [ref=e52]: Reference shelf
+          - heading "Sources" [level=2] [ref=e53]
+        - generic [ref=e54]: 2 sources
+      - button "＋ Add source" [ref=e55] [cursor=pointer]
+      - list [ref=e56]:
+        - listitem [ref=e57]:
+          - generic [ref=e58]:
+            - link "Wonders of Singapore, More Travel Please" [ref=e59] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=q6WfR8H956s
+            - generic [ref=e60]: YouTube
+          - generic [ref=e61]:
+            - button "View details" [ref=e62] [cursor=pointer]
+            - button "Edit" [ref=e63] [cursor=pointer]
+            - button "Delete" [ref=e64] [cursor=pointer]
+        - listitem [ref=e65]:
+          - generic [ref=e66]:
+            - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=e67] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I
+            - generic [ref=e68]: YouTube
+          - generic [ref=e69]:
+            - button "View details" [ref=e70] [cursor=pointer]
+            - button "Edit" [ref=e71] [cursor=pointer]
+            - button "Delete" [ref=e72] [cursor=pointer]

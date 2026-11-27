@@ -1,0 +1,108 @@
+- main [ref=f8e2]:
+  - region "Geographic exploration" [ref=f8e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f8e4]
+    - generic "Globe controls":
+      - generic [ref=f8e6]:
+        - button "＋ Add inspiration" [ref=f8e7] [cursor=pointer]
+        - button "Collection" [ref=f8e8] [cursor=pointer]
+      - strong [ref=f8e10]: Wanderlust
+      - generic [ref=f8e11]:
+        - button "Zoom out" [ref=f8e12] [cursor=pointer]: −
+        - button "Zoom in" [ref=f8e13] [cursor=pointer]: ＋
+        - button "Reset" [ref=f8e14] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f8e15]:
+      - generic [ref=f8e16]: No located inspirations match the current collection view.
+    - status [ref=f8e17]: Loading saved inspirations…
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f8e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden] [ref=f8e19]:
+    - generic [ref=f8e20]:
+      - generic [ref=f8e21]:
+        - paragraph [ref=f8e22]: Your collection
+        - heading [level=2] [ref=f8e23]: Saved inspirations
+        - text: 0 of 0 inspirations
+      - button [ref=f8e24] [cursor=pointer]: ×
+    - paragraph [ref=f8e25]: Every inspiration is reachable here, including places without coordinates.
+    - search [ref=f8e26]:
+      - generic [ref=f8e27]:
+        - text: Search collection
+        - searchbox [ref=f8e28]
+      - generic [ref=f8e29]:
+        - generic [ref=f8e30]:
+          - text: Category
+          - combobox [ref=f8e31]
+        - generic [ref=f8e32]:
+          - text: Tag
+          - combobox [ref=f8e33]
+      - button [ref=f8e34] [cursor=pointer]: Clear filters
+    - paragraph [ref=f8e35]
+    - list [ref=f8e36]:
+      - listitem [ref=f8e37]: Loading saved inspirations…
+    - region [ref=f8e38]:
+      - generic [ref=f8e39]:
+        - generic [ref=f8e40]:
+          - paragraph [ref=f8e41]: Reference shelf
+          - heading [level=2] [ref=f8e42]: Sources
+        - generic [ref=f8e43]: 10 sources
+      - generic [ref=f8e44]:
+        - generic [ref=f8e45]:
+          - text: URL (optional)
+          - textbox [ref=f8e46]:
+            - /placeholder: https://…
+        - generic [ref=f8e47]:
+          - text: Title (optional)
+          - textbox [ref=f8e48]
+        - generic [ref=f8e49]:
+          - text: Source type (optional)
+          - textbox [ref=f8e50]:
+            - /placeholder: Article, video, blog…
+        - button [ref=f8e51] [cursor=pointer]: Save source
+        - alert [ref=f8e52]
+      - list [ref=f8e53]:
+        - listitem [ref=f8e54]:
+          - generic [ref=f8e55]:
+            - button [ref=f8e56] [cursor=pointer]: W09 Synthetic Source
+            - generic [ref=f8e57]: Article
+        - listitem [ref=f8e58]:
+          - generic [ref=f8e59]:
+            - button [ref=f8e60] [cursor=pointer]: W08 source 988787c1
+            - generic [ref=f8e61]: Type not recorded
+        - listitem [ref=f8e62]:
+          - generic [ref=f8e63]:
+            - button [ref=f8e64] [cursor=pointer]: Synthetic unsupported article
+            - generic [ref=f8e65]: Article
+        - listitem [ref=f8e66]:
+          - generic [ref=f8e67]:
+            - button [ref=f8e68] [cursor=pointer]: Synthetic Kyoto Walkthrough
+            - generic [ref=f8e69]: YouTube video
+        - listitem [ref=f8e70]:
+          - generic [ref=f8e71]:
+            - button [ref=f8e72] [cursor=pointer]: API observation source 92da2187
+            - generic [ref=f8e73]: Type not recorded
+        - listitem [ref=f8e74]:
+          - generic [ref=f8e75]:
+            - button [ref=f8e76] [cursor=pointer]: API source 7231f389
+            - generic [ref=f8e77]: Type not recorded
+        - listitem [ref=f8e78]:
+          - generic [ref=f8e79]:
+            - button [ref=f8e80] [cursor=pointer]: API observation source d77a5116
+            - generic [ref=f8e81]: Type not recorded
+        - listitem [ref=f8e82]:
+          - generic [ref=f8e83]:
+            - button [ref=f8e84] [cursor=pointer]: API source 9d078e62
+            - generic [ref=f8e85]: Type not recorded
+        - listitem [ref=f8e86]:
+          - generic [ref=f8e87]:
+            - button [ref=f8e88] [cursor=pointer]: W06 browser source
+            - generic [ref=f8e89]: Video
+        - listitem [ref=f8e90]:
+          - generic [ref=f8e91]:
+            - button [ref=f8e92] [cursor=pointer]: API source ef631631
+            - generic [ref=f8e93]: Type not recorded
+  - complementary [aria-hidden] [ref=f8e94]:
+    - generic [ref=f8e95]:
+      - generic [ref=f8e96]:
+        - paragraph [ref=f8e97]: Selected place
+        - heading [level=2] [ref=f8e98]: Inspiration details
+      - button [ref=f8e99] [cursor=pointer]: ×
+    - paragraph [ref=f8e101]: Select a marker to see its details.

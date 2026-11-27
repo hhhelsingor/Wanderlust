@@ -1,0 +1,4 @@
+[     418ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:15275/favicon.ico:1
+[    5601ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://127.0.0.1:15275/api/inspirations:1
+[   11757ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://127.0.0.1:15275/api/inspirations:1
+[   19876ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://127.0.0.1:15275/api/inspirations:1

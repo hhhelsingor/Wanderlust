@@ -1,0 +1,121 @@
+- main [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - paragraph [ref=f3e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=f3e6]
+    - generic [ref=f3e7]: Local collection
+  - paragraph [ref=f3e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=f3e9]:
+    - generic [ref=f3e10]:
+      - paragraph [ref=f3e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=f3e12]
+      - paragraph [ref=f3e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=f3e14]:
+      - generic [ref=f3e15]:
+        - text: Title *
+        - textbox "Title" [ref=f3e16]
+        - alert
+      - generic [ref=f3e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=f3e18]
+      - generic [ref=f3e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=f3e20]
+      - generic [ref=f3e21]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=f3e22]
+      - generic [ref=f3e23]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=f3e24]
+      - group "Location (optional)" [ref=f3e25]:
+        - generic [ref=f3e27]:
+          - generic [ref=f3e28]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=f3e29]
+            - alert
+          - generic [ref=f3e30]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=f3e31]
+            - alert
+      - button "Save inspiration" [ref=f3e32] [cursor=pointer]
+      - alert [ref=f3e33]
+  - region "Geographic exploration" [ref=f3e34]:
+    - generic [ref=f3e35]:
+      - generic [ref=f3e36]:
+        - generic [ref=f3e37]:
+          - strong [ref=f3e38]: Explore the Earth
+          - generic [ref=f3e39]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=f3e40]:
+          - button "Zoom out" [ref=f3e41] [cursor=pointer]: −
+          - button "Zoom in" [ref=f3e42] [cursor=pointer]: +
+          - button "Reset view" [ref=f3e43] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=f3e44]
+      - navigation "Located inspirations" [ref=f3e46]:
+        - button "W10 Aurora Fjord Enriched 64.15°, -21.94°" [ref=f3e48] [cursor=pointer]:
+          - text: W10 Aurora Fjord Enriched
+          - generic [ref=f3e49]: 64.15°, -21.94°
+      - status [ref=f3e50]: Local globe ready · 1 located marker.
+    - complementary "Saved inspirations" [ref=f3e51]:
+      - generic [ref=f3e52]:
+        - generic [ref=f3e53]:
+          - paragraph [ref=f3e54]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=f3e55]
+        - generic [ref=f3e56]: 2 of 2 inspirations
+      - paragraph [ref=f3e57]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - search "Search and filter collection" [ref=f3e58]:
+        - generic [ref=f3e59]:
+          - text: Search collection
+          - searchbox "Search collection" [ref=f3e60]
+        - generic [ref=f3e61]:
+          - generic [ref=f3e62]:
+            - text: Category
+            - combobox "Category" [ref=f3e63]:
+              - option "All categories" [selected]
+              - option "City"
+              - option "Nature"
+          - generic [ref=f3e64]:
+            - text: Tag
+            - combobox "Tag" [ref=f3e65]:
+              - option "All tags" [selected]
+              - option "fjord"
+              - option "w10"
+        - button "Clear filters" [ref=f3e66] [cursor=pointer]
+      - paragraph [ref=f3e67]
+      - list [ref=f3e68]:
+        - listitem [ref=f3e69]:
+          - button "W10 Unlocated Test Location not recorded" [ref=f3e70] [cursor=pointer]:
+            - generic [ref=f3e71]:
+              - strong [ref=f3e72]: W10 Unlocated Test
+              - generic [ref=f3e73]: Location not recorded
+        - listitem [ref=f3e75]:
+          - 'button "W10 Aurora Fjord Enriched 64.1466°, -21.9426° · Synthetic W10 located inspiration · Nature, City · #w10, #fjord" [ref=f3e76] [cursor=pointer]':
+            - generic [ref=f3e77]:
+              - strong [ref=f3e78]: W10 Aurora Fjord Enriched
+              - generic [ref=f3e79]: "64.1466°, -21.9426° · Synthetic W10 located inspiration · Nature, City · #w10, #fjord"
+      - generic [ref=f3e81]: Select a marker or collection item to see its details.
+      - region "Sources" [ref=f3e82]:
+        - generic [ref=f3e83]:
+          - generic [ref=f3e84]:
+            - paragraph [ref=f3e85]: Reference shelf
+            - heading "Sources" [level=2] [ref=f3e86]
+          - generic [ref=f3e87]: 1 source
+        - generic [ref=f3e88]:
+          - generic [ref=f3e89]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=f3e90]:
+              - /placeholder: https://…
+          - generic [ref=f3e91]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=f3e92]
+          - generic [ref=f3e93]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=f3e94]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [ref=f3e95] [cursor=pointer]
+          - alert [ref=f3e96]
+        - list [ref=f3e97]:
+          - listitem [ref=f3e98]:
+            - generic [ref=f3e99]:
+              - button "W10 Shared Source" [ref=f3e100] [cursor=pointer]
+              - generic [ref=f3e101]: Article
+  - generic [ref=f3e102]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

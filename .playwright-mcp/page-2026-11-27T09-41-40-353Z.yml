@@ -1,0 +1,224 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=e6]
+    - generic [ref=e7]: Local collection
+  - paragraph [ref=e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=e9]:
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=e12]
+      - paragraph [ref=e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - text: Title *
+        - textbox "Title" [ref=e16]
+        - alert
+      - generic [ref=e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=e18]
+      - generic [ref=e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=e20]
+      - generic [ref=e21]:
+        - text: Categories (optional, comma-separated)
+        - textbox "Categories (optional, comma-separated)" [ref=e22]
+      - generic [ref=e23]:
+        - text: Tags (optional, comma-separated)
+        - textbox "Tags (optional, comma-separated)" [ref=e24]
+      - group "Location (optional)" [ref=e25]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=e29]
+            - alert
+          - generic [ref=e30]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=e31]
+            - alert
+      - button "Save inspiration" [ref=e32] [cursor=pointer]
+      - alert [ref=e33]: Inspiration saved.
+  - region "Geographic exploration" [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - strong [ref=e38]: Explore the Earth
+          - generic [ref=e39]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=e40]:
+          - button "Zoom out" [ref=e41] [cursor=pointer]: −
+          - button "Zoom in" [ref=e42] [cursor=pointer]: +
+          - button "Reset view" [ref=e43] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=e44]
+      - navigation "Located inspirations" [ref=e46]:
+        - button "W09 Test Tokyo B 35.01°, 139.01°" [ref=e479] [cursor=pointer]:
+          - text: W09 Test Tokyo B
+          - generic [ref=e480]: 35.01°, 139.01°
+        - button "W09 Test Tokyo A 35.00°, 139.00°" [ref=e481] [cursor=pointer]:
+          - text: W09 Test Tokyo A
+          - generic [ref=e482]: 35.00°, 139.00°
+      - status [ref=e48]: Local globe ready · 2 located markers.
+    - complementary "Saved inspirations" [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - paragraph [ref=e52]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=e53]
+        - generic [ref=e54]: 12 of 12 inspirations
+      - paragraph [ref=e55]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - search "Search and filter collection" [ref=e56]:
+        - generic [ref=e57]:
+          - text: Search collection
+          - searchbox "Search collection" [ref=e58]
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - text: Category
+            - combobox "Category" [ref=e61]:
+              - option "All categories" [selected]
+          - generic [ref=e62]:
+            - text: Tag
+            - combobox "Tag" [ref=e63]:
+              - option "All tags" [selected]
+        - button "Clear filters" [ref=e64] [cursor=pointer]
+      - paragraph [ref=e65]
+      - list [ref=e66]:
+        - listitem [ref=e483]:
+          - button "W09 Test Unlocated C Location not recorded · Synthetic unlocated record" [ref=e484] [cursor=pointer]:
+            - generic [ref=e485]:
+              - strong [ref=e486]: W09 Test Unlocated C
+              - generic [ref=e487]: Location not recorded · Synthetic unlocated record
+        - listitem [ref=e489]:
+          - button "W09 Test Tokyo B 35.0100°, 139.0100° · Synthetic nearby located record B" [ref=e490] [cursor=pointer]:
+            - generic [ref=e491]:
+              - strong [ref=e492]: W09 Test Tokyo B
+              - generic [ref=e493]: 35.0100°, 139.0100° · Synthetic nearby located record B
+        - listitem [ref=e495]:
+          - button "W09 Test Tokyo A 35.0000°, 139.0000° · Synthetic nearby located record A" [ref=e496] [cursor=pointer]:
+            - generic [ref=e497]:
+              - strong [ref=e498]: W09 Test Tokyo A
+              - generic [ref=e499]: 35.0000°, 139.0000° · Synthetic nearby located record A
+        - listitem [ref=e501]:
+          - button "API observation test 92da2187 Location not recorded" [ref=e502] [cursor=pointer]:
+            - generic [ref=e503]:
+              - strong [ref=e504]: API observation test 92da2187
+              - generic [ref=e505]: Location not recorded
+        - listitem [ref=e507]:
+          - button "API source test two 7231f389 Location not recorded" [ref=e508] [cursor=pointer]:
+            - generic [ref=e509]:
+              - strong [ref=e510]: API source test two 7231f389
+              - generic [ref=e511]: Location not recorded
+        - listitem [ref=e513]:
+          - button "API source test one 7231f389 Location not recorded" [ref=e514] [cursor=pointer]:
+            - generic [ref=e515]:
+              - strong [ref=e516]: API source test one 7231f389
+              - generic [ref=e517]: Location not recorded
+        - listitem [ref=e519]:
+          - button "API observation test d77a5116 Location not recorded" [ref=e520] [cursor=pointer]:
+            - generic [ref=e521]:
+              - strong [ref=e522]: API observation test d77a5116
+              - generic [ref=e523]: Location not recorded
+        - listitem [ref=e525]:
+          - button "API source test two 9d078e62 Location not recorded" [ref=e526] [cursor=pointer]:
+            - generic [ref=e527]:
+              - strong [ref=e528]: API source test two 9d078e62
+              - generic [ref=e529]: Location not recorded
+        - listitem [ref=e531]:
+          - button "API source test one 9d078e62 Location not recorded" [ref=e532] [cursor=pointer]:
+            - generic [ref=e533]:
+              - strong [ref=e534]: API source test one 9d078e62
+              - generic [ref=e535]: Location not recorded
+        - listitem [ref=e537]:
+          - button "W06 browser verification 20261127 Location not recorded · Synthetic observation journey" [ref=e538] [cursor=pointer]:
+            - generic [ref=e539]:
+              - strong [ref=e540]: W06 browser verification 20261127
+              - generic [ref=e541]: Location not recorded · Synthetic observation journey
+        - listitem [ref=e543]:
+          - button "API source test two ef631631 Location not recorded" [ref=e544] [cursor=pointer]:
+            - generic [ref=e545]:
+              - strong [ref=e546]: API source test two ef631631
+              - generic [ref=e547]: Location not recorded
+        - listitem [ref=e549]:
+          - button "API source test one ef631631 Location not recorded" [ref=e550] [cursor=pointer]:
+            - generic [ref=e551]:
+              - strong [ref=e552]: API source test one ef631631
+              - generic [ref=e553]: Location not recorded
+      - generic [ref=e68]:
+        - heading "W09 Synthetic Source" [level=3] [ref=e585]
+        - generic [ref=e586]:
+          - generic [ref=e587]:
+            - text: URL
+            - textbox "URL" [ref=e588]: https://example.com/w09-synthetic-source
+          - generic [ref=e589]:
+            - text: Title
+            - textbox "Title" [ref=e590]: W09 Synthetic Source
+          - generic [ref=e591]:
+            - text: Source type
+            - textbox "Source type" [ref=e592]: Article
+          - button "Save source changes" [ref=e593] [cursor=pointer]
+          - alert [ref=e594]
+        - generic [ref=e595]:
+          - heading "Supports these inspirations" [level=4] [ref=e596]
+          - paragraph [ref=e597]: Navigate back to an inspiration to manage its links.
+          - list [ref=e598]:
+            - listitem [ref=e599]: No inspirations linked yet.
+      - region "Sources" [ref=e69]:
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - paragraph [ref=e72]: Reference shelf
+            - heading "Sources" [level=2] [ref=e73]
+          - generic [ref=e139]: 10 sources
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=e76]:
+              - /placeholder: https://…
+          - generic [ref=e77]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=e78]
+          - generic [ref=e79]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=e80]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [active] [ref=e81] [cursor=pointer]
+          - alert [ref=e82]: Source saved.
+        - list [ref=e140]:
+          - listitem [ref=e600]:
+            - generic [ref=e601]:
+              - button "W09 Synthetic Source" [ref=e602] [cursor=pointer]
+              - generic [ref=e603]: Article
+          - listitem [ref=e604]:
+            - generic [ref=e605]:
+              - button "W08 source 988787c1" [ref=e606] [cursor=pointer]
+              - generic [ref=e607]: Type not recorded
+          - listitem [ref=e608]:
+            - generic [ref=e609]:
+              - button "Synthetic unsupported article" [ref=e610] [cursor=pointer]
+              - generic [ref=e611]: Article
+          - listitem [ref=e612]:
+            - generic [ref=e613]:
+              - button "Synthetic Kyoto Walkthrough" [ref=e614] [cursor=pointer]
+              - generic [ref=e615]: YouTube video
+          - listitem [ref=e616]:
+            - generic [ref=e617]:
+              - button "API observation source 92da2187" [ref=e618] [cursor=pointer]
+              - generic [ref=e619]: Type not recorded
+          - listitem [ref=e620]:
+            - generic [ref=e621]:
+              - button "API source 7231f389" [ref=e622] [cursor=pointer]
+              - generic [ref=e623]: Type not recorded
+          - listitem [ref=e624]:
+            - generic [ref=e625]:
+              - button "API observation source d77a5116" [ref=e626] [cursor=pointer]
+              - generic [ref=e627]: Type not recorded
+          - listitem [ref=e628]:
+            - generic [ref=e629]:
+              - button "API source 9d078e62" [ref=e630] [cursor=pointer]
+              - generic [ref=e631]: Type not recorded
+          - listitem [ref=e632]:
+            - generic [ref=e633]:
+              - button "W06 browser source" [ref=e634] [cursor=pointer]
+              - generic [ref=e635]: Video
+          - listitem [ref=e636]:
+            - generic [ref=e637]:
+              - button "API source ef631631" [ref=e638] [cursor=pointer]
+              - generic [ref=e639]: Type not recorded
+  - generic [ref=e83]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

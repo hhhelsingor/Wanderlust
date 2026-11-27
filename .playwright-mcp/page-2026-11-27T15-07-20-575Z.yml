@@ -1,0 +1,107 @@
+- main [ref=f3e2]:
+  - region "Geographic exploration" [ref=f3e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f3e4]
+    - generic "Globe controls":
+      - generic [ref=f3e6]:
+        - button "＋ Add inspiration" [ref=f3e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f3e8] [cursor=pointer]
+        - button "Collection 6" [ref=f3e9] [cursor=pointer]
+      - generic [ref=f3e10]:
+        - strong [ref=f3e11]: Wanderlust
+        - generic [ref=f3e12]: Drag · scroll · select a marker
+      - generic [ref=f3e13]:
+        - button "Zoom out" [ref=f3e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=f3e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=f3e16] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f3e17]:
+      - button "W30 Separate Example 25.14°, 55.13°" [ref=f3e19] [cursor=pointer]:
+        - text: W30 Separate Example
+        - generic [ref=f3e20]: 25.14°, 55.13°
+      - button "W30 Pasted Example 25.14°, 55.13°" [ref=f3e21] [cursor=pointer]:
+        - text: W30 Pasted Example
+        - generic [ref=f3e22]: 25.14°, 55.13°
+      - button "The Merlion 1.29°, 103.85°" [ref=f3e23] [cursor=pointer]:
+        - text: The Merlion
+        - generic [ref=f3e24]: 1.29°, 103.85°
+      - button "Sentosa Island 1.25°, 103.83°" [ref=f3e25] [cursor=pointer]:
+        - text: Sentosa Island
+        - generic [ref=f3e26]: 1.25°, 103.83°
+      - button "Gardens by the Bay 1.28°, 103.86°" [ref=f3e27] [cursor=pointer]:
+        - text: Gardens by the Bay
+        - generic [ref=f3e28]: 1.28°, 103.86°
+      - button "The Jewel Changi Airport 1.36°, 103.99°" [ref=f3e29] [cursor=pointer]:
+        - text: The Jewel Changi Airport
+        - generic [ref=f3e30]: 1.36°, 103.99°
+    - status [ref=f3e31]: Local globe ready · 6 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f3e32] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Inspiration details" [ref=f3e33]:
+    - generic [ref=f3e34]:
+      - generic [ref=f3e35]:
+        - paragraph [ref=f3e36]: Selected place
+        - heading "Inspiration details" [level=2] [ref=f3e37]
+      - button "Close place details" [ref=f3e38] [cursor=pointer]: ×
+    - generic [ref=f3e39]:
+      - generic [ref=f3e40]:
+        - heading "W30 Pasted Example" [level=3] [ref=f3e41]
+        - generic [ref=f3e42]:
+          - term [ref=f3e43]: Location
+          - definition [ref=f3e44]: 25.1388°, 55.1277°
+        - generic [ref=f3e45]:
+          - button "Edit" [ref=f3e46] [cursor=pointer]
+          - button "Delete inspiration" [ref=f3e47] [cursor=pointer]
+      - generic [ref=f3e48]:
+        - generic [ref=f3e49]:
+          - text: Title
+          - textbox "Title" [ref=f3e50]: W30 Pasted Example
+          - alert
+        - generic [ref=f3e51]:
+          - text: Description (optional)
+          - textbox "Description (optional)" [ref=f3e52]
+        - generic [ref=f3e53]:
+          - text: Personal note (optional)
+          - textbox "Personal note (optional)" [ref=f3e54]
+        - group "Location (optional)" [ref=f3e55]:
+          - generic [ref=f3e57]:
+            - text: Paste coordinates (latitude, longitude)
+            - textbox "Paste coordinates (latitude, longitude)" [ref=f3e58]:
+              - /placeholder: 25.1388049554517, 55.127674195745826
+            - alert
+          - generic [ref=f3e59]:
+            - generic [ref=f3e60]:
+              - text: Latitude
+              - textbox "Latitude" [ref=f3e61]: "25.1388049554517"
+            - generic [ref=f3e62]:
+              - text: Longitude
+              - textbox "Longitude" [ref=f3e63]: "55.127674195745826"
+          - alert
+        - generic [ref=f3e64]:
+          - text: Categories (comma-separated)
+          - textbox "Categories (comma-separated)" [ref=f3e65]
+        - generic [ref=f3e66]:
+          - text: Tags (comma-separated)
+          - textbox "Tags (comma-separated)" [ref=f3e67]
+        - generic [ref=f3e68]:
+          - button "Save changes" [ref=f3e69] [cursor=pointer]
+          - button "Delete inspiration" [ref=f3e70] [cursor=pointer]
+        - alert [ref=f3e71]
+      - region "Sources for this inspiration" [ref=f3e72]:
+        - heading "Sources for this inspiration" [level=4] [ref=f3e73]
+        - paragraph [ref=f3e74]: No sources linked yet.
+        - generic [ref=f3e75]:
+          - combobox "Source to link" [ref=f3e76]:
+            - option "Choose a source…" [selected]
+            - option "Wonders of Singapore, More Travel Please"
+            - option "Best things to do in Singapore 2027 - Island Hopper TV"
+          - button "Link source" [ref=f3e77] [cursor=pointer]
+        - alert [ref=f3e78]
+  - dialog "Delete inspiration" [ref=f3e79]:
+    - generic [ref=f3e80]:
+      - generic [ref=f3e81]:
+        - paragraph [ref=f3e82]: Please confirm
+        - heading "Delete inspiration" [level=2] [ref=f3e83]
+      - button "Cancel confirmation" [active] [ref=f3e84] [cursor=pointer]: ×
+    - paragraph [ref=f3e85]: Delete “W30 Pasted Example”? This removes the inspiration and its linked source associations and observations, but does not delete the source records themselves.
+    - generic [ref=f3e86]:
+      - button "Cancel" [ref=f3e87] [cursor=pointer]
+      - button "Delete inspiration" [ref=f3e88] [cursor=pointer]

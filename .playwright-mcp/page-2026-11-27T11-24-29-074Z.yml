@@ -1,0 +1,161 @@
+- main [ref=f10e2]:
+  - region "Geographic exploration" [ref=f10e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f10e4]
+    - generic "Globe controls":
+      - generic [ref=f10e6]:
+        - button "＋ Add inspiration" [ref=f10e7] [cursor=pointer]
+        - button "Collection 10" [ref=f10e8] [cursor=pointer]
+      - generic [ref=f10e9]:
+        - strong [ref=f10e10]: Wanderlust
+        - generic [ref=f10e11]: Drag · scroll · select a marker
+      - generic [ref=f10e12]:
+        - button "Zoom out" [ref=f10e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=f10e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=f10e15] [cursor=pointer]
+    - navigation "Located inspirations" [ref=f10e16]:
+      - button "W16 Singapore pin 20261127 1.35°, 103.82°" [ref=f10e18] [cursor=pointer]:
+        - text: W16 Singapore pin 20261127
+        - generic [ref=f10e19]: 1.35°, 103.82°
+    - status [ref=f10e20]: Local globe ready · 1 located marker.
+    - link "© OpenStreetMap contributors" [ref=f10e21] [cursor=pointer]:
+      - /url: https://www.openstreetmap.org/copyright
+  - complementary [aria-hidden] [ref=f10e22]:
+    - generic [ref=f10e23]:
+      - generic [ref=f10e24]:
+        - paragraph [ref=f10e25]: Your collection
+        - heading [level=2] [ref=f10e26]: Saved inspirations
+        - text: 10 of 10 inspirations
+      - button [ref=f10e27] [cursor=pointer]: ×
+    - paragraph [ref=f10e28]: Every inspiration is reachable here, including places without coordinates.
+    - search [ref=f10e29]:
+      - generic [ref=f10e30]:
+        - text: Search collection
+        - searchbox [ref=f10e31]
+      - generic [ref=f10e32]:
+        - generic [ref=f10e33]:
+          - text: Category
+          - combobox [ref=f10e34]
+        - generic [ref=f10e35]:
+          - text: Tag
+          - combobox [ref=f10e36]
+      - button [ref=f10e37] [cursor=pointer]: Clear filters
+    - paragraph [ref=f10e38]
+    - list [ref=f10e39]:
+      - listitem [ref=f10e40]:
+        - button [ref=f10e41] [cursor=pointer]:
+          - generic [ref=f10e42]:
+            - strong [ref=f10e43]: W16 Singapore pin 20261127
+            - generic [ref=f10e44]: 1.3521°, 103.8198°
+      - listitem [ref=f10e46]:
+        - button [ref=f10e47] [cursor=pointer]:
+          - generic [ref=f10e48]:
+            - strong [ref=f10e49]: API observation test 92da2187
+            - generic [ref=f10e50]: Location not recorded
+      - listitem [ref=f10e52]:
+        - button [ref=f10e53] [cursor=pointer]:
+          - generic [ref=f10e54]:
+            - strong [ref=f10e55]: API source test two 7231f389
+            - generic [ref=f10e56]: Location not recorded
+      - listitem [ref=f10e58]:
+        - button [ref=f10e59] [cursor=pointer]:
+          - generic [ref=f10e60]:
+            - strong [ref=f10e61]: API source test one 7231f389
+            - generic [ref=f10e62]: Location not recorded
+      - listitem [ref=f10e64]:
+        - button [ref=f10e65] [cursor=pointer]:
+          - generic [ref=f10e66]:
+            - strong [ref=f10e67]: API observation test d77a5116
+            - generic [ref=f10e68]: Location not recorded
+      - listitem [ref=f10e70]:
+        - button [ref=f10e71] [cursor=pointer]:
+          - generic [ref=f10e72]:
+            - strong [ref=f10e73]: API source test two 9d078e62
+            - generic [ref=f10e74]: Location not recorded
+      - listitem [ref=f10e76]:
+        - button [ref=f10e77] [cursor=pointer]:
+          - generic [ref=f10e78]:
+            - strong [ref=f10e79]: API source test one 9d078e62
+            - generic [ref=f10e80]: Location not recorded
+      - listitem [ref=f10e82]:
+        - button [ref=f10e83] [cursor=pointer]:
+          - generic [ref=f10e84]:
+            - strong [ref=f10e85]: W06 browser verification 20261127
+            - generic [ref=f10e86]: Location not recorded · Synthetic observation journey
+      - listitem [ref=f10e88]:
+        - button [ref=f10e89] [cursor=pointer]:
+          - generic [ref=f10e90]:
+            - strong [ref=f10e91]: API source test two ef631631
+            - generic [ref=f10e92]: Location not recorded
+      - listitem [ref=f10e94]:
+        - button [ref=f10e95] [cursor=pointer]:
+          - generic [ref=f10e96]:
+            - strong [ref=f10e97]: API source test one ef631631
+            - generic [ref=f10e98]: Location not recorded
+    - region [ref=f10e100]:
+      - generic [ref=f10e101]:
+        - generic [ref=f10e102]:
+          - paragraph [ref=f10e103]: Reference shelf
+          - heading [level=2] [ref=f10e104]: Sources
+        - generic [ref=f10e105]: 10 sources
+      - generic [ref=f10e106]:
+        - generic [ref=f10e107]:
+          - text: URL (optional)
+          - textbox [ref=f10e108]:
+            - /placeholder: https://…
+        - generic [ref=f10e109]:
+          - text: Title (optional)
+          - textbox [ref=f10e110]
+        - generic [ref=f10e111]:
+          - text: Source type (optional)
+          - textbox [ref=f10e112]:
+            - /placeholder: Article, video, blog…
+        - button [ref=f10e113] [cursor=pointer]: Save source
+        - alert [ref=f10e114]
+      - list [ref=f10e115]:
+        - listitem [ref=f10e116]:
+          - generic [ref=f10e117]:
+            - button [ref=f10e118] [cursor=pointer]: W09 Synthetic Source
+            - generic [ref=f10e119]: Article
+        - listitem [ref=f10e120]:
+          - generic [ref=f10e121]:
+            - button [ref=f10e122] [cursor=pointer]: W08 source 988787c1
+            - generic [ref=f10e123]: Type not recorded
+        - listitem [ref=f10e124]:
+          - generic [ref=f10e125]:
+            - button [ref=f10e126] [cursor=pointer]: Synthetic unsupported article
+            - generic [ref=f10e127]: Article
+        - listitem [ref=f10e128]:
+          - generic [ref=f10e129]:
+            - button [ref=f10e130] [cursor=pointer]: Synthetic Kyoto Walkthrough
+            - generic [ref=f10e131]: YouTube video
+        - listitem [ref=f10e132]:
+          - generic [ref=f10e133]:
+            - button [ref=f10e134] [cursor=pointer]: API observation source 92da2187
+            - generic [ref=f10e135]: Type not recorded
+        - listitem [ref=f10e136]:
+          - generic [ref=f10e137]:
+            - button [ref=f10e138] [cursor=pointer]: API source 7231f389
+            - generic [ref=f10e139]: Type not recorded
+        - listitem [ref=f10e140]:
+          - generic [ref=f10e141]:
+            - button [ref=f10e142] [cursor=pointer]: API observation source d77a5116
+            - generic [ref=f10e143]: Type not recorded
+        - listitem [ref=f10e144]:
+          - generic [ref=f10e145]:
+            - button [ref=f10e146] [cursor=pointer]: API source 9d078e62
+            - generic [ref=f10e147]: Type not recorded
+        - listitem [ref=f10e148]:
+          - generic [ref=f10e149]:
+            - button [ref=f10e150] [cursor=pointer]: W06 browser source
+            - generic [ref=f10e151]: Video
+        - listitem [ref=f10e152]:
+          - generic [ref=f10e153]:
+            - button [ref=f10e154] [cursor=pointer]: API source ef631631
+            - generic [ref=f10e155]: Type not recorded
+  - complementary [aria-hidden] [ref=f10e156]:
+    - generic [ref=f10e157]:
+      - generic [ref=f10e158]:
+        - paragraph [ref=f10e159]: Selected place
+        - heading [level=2] [ref=f10e160]: Inspiration details
+      - button [ref=f10e161] [cursor=pointer]: ×
+    - paragraph [ref=f10e163]: Select a marker to see its details.

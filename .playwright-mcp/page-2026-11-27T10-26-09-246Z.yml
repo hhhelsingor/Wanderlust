@@ -1,0 +1,215 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "Collection 10" [ref=e571] [cursor=pointer]
+      - strong [ref=e10]: Wanderlust
+      - generic [ref=e12]:
+        - button "Zoom out" [ref=e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=e15] [cursor=pointer]
+    - navigation "Located inspirations" [ref=e16]:
+      - button "W11-W15 marker verification 20261127 35.01°, 135.77°" [ref=e653] [cursor=pointer]:
+        - text: W11-W15 marker verification 20261127
+        - generic [ref=e654]: 35.01°, 135.77°
+    - status [ref=e18]: Local globe ready · 1 located marker.
+  - complementary [aria-hidden] [ref=e511]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - paragraph [ref=e22]: Your collection
+        - heading [level=2] [ref=e512]: Saved inspirations
+        - text: 10 of 10 inspirations
+      - button [ref=e513] [cursor=pointer]: ×
+    - paragraph [ref=e25]: Every inspiration is reachable here, including places without coordinates.
+    - search [ref=e514]:
+      - generic [ref=e27]:
+        - text: Search collection
+        - searchbox [ref=e515]
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - text: Category
+          - combobox [ref=e516]
+        - generic [ref=e32]:
+          - text: Tag
+          - combobox [ref=e517]
+      - button [ref=e518] [cursor=pointer]: Clear filters
+    - paragraph [ref=e35]
+    - list [ref=e36]:
+      - listitem [ref=e655]:
+        - button [ref=e656] [cursor=pointer]:
+          - generic [ref=e657]:
+            - strong [ref=e658]: W11-W15 marker verification 20261127
+            - generic [ref=e659]: 35.0116°, 135.7681° · Temporary marker verification
+      - listitem [ref=e661]:
+        - button [ref=e662] [cursor=pointer]:
+          - generic [ref=e663]:
+            - strong [ref=e664]: API observation test 92da2187
+            - generic [ref=e665]: Location not recorded
+      - listitem [ref=e667]:
+        - button [ref=e668] [cursor=pointer]:
+          - generic [ref=e669]:
+            - strong [ref=e670]: API source test two 7231f389
+            - generic [ref=e671]: Location not recorded
+      - listitem [ref=e673]:
+        - button [ref=e674] [cursor=pointer]:
+          - generic [ref=e675]:
+            - strong [ref=e676]: API source test one 7231f389
+            - generic [ref=e677]: Location not recorded
+      - listitem [ref=e679]:
+        - button [ref=e680] [cursor=pointer]:
+          - generic [ref=e681]:
+            - strong [ref=e682]: API observation test d77a5116
+            - generic [ref=e683]: Location not recorded
+      - listitem [ref=e685]:
+        - button [ref=e686] [cursor=pointer]:
+          - generic [ref=e687]:
+            - strong [ref=e688]: API source test two 9d078e62
+            - generic [ref=e689]: Location not recorded
+      - listitem [ref=e691]:
+        - button [ref=e692] [cursor=pointer]:
+          - generic [ref=e693]:
+            - strong [ref=e694]: API source test one 9d078e62
+            - generic [ref=e695]: Location not recorded
+      - listitem [ref=e697]:
+        - button [ref=e698] [cursor=pointer]:
+          - generic [ref=e699]:
+            - strong [ref=e700]: W06 browser verification 20261127
+            - generic [ref=e701]: Location not recorded · Synthetic observation journey
+      - listitem [ref=e703]:
+        - button [ref=e704] [cursor=pointer]:
+          - generic [ref=e705]:
+            - strong [ref=e706]: API source test two ef631631
+            - generic [ref=e707]: Location not recorded
+      - listitem [ref=e709]:
+        - button [ref=e710] [cursor=pointer]:
+          - generic [ref=e711]:
+            - strong [ref=e712]: API source test one ef631631
+            - generic [ref=e713]: Location not recorded
+    - region [ref=e528]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - paragraph [ref=e94]: Reference shelf
+          - heading [level=2] [ref=e529]: Sources
+        - generic [ref=e96]: 10 sources
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - text: URL (optional)
+          - textbox [ref=e530]:
+            - /placeholder: https://…
+        - generic [ref=e100]:
+          - text: Title (optional)
+          - textbox [ref=e531]
+        - generic [ref=e102]:
+          - text: Source type (optional)
+          - textbox [ref=e532]:
+            - /placeholder: Article, video, blog…
+        - button [ref=e533] [cursor=pointer]: Save source
+        - alert [ref=e105]
+      - list [ref=e106]:
+        - listitem [ref=e107]:
+          - generic [ref=e108]:
+            - button [ref=e534] [cursor=pointer]: W09 Synthetic Source
+            - generic [ref=e110]: Article
+        - listitem [ref=e111]:
+          - generic [ref=e112]:
+            - button [ref=e535] [cursor=pointer]: W08 source 988787c1
+            - generic [ref=e114]: Type not recorded
+        - listitem [ref=e115]:
+          - generic [ref=e116]:
+            - button [ref=e536] [cursor=pointer]: Synthetic unsupported article
+            - generic [ref=e118]: Article
+        - listitem [ref=e119]:
+          - generic [ref=e120]:
+            - button [ref=e537] [cursor=pointer]: Synthetic Kyoto Walkthrough
+            - generic [ref=e122]: YouTube video
+        - listitem [ref=e123]:
+          - generic [ref=e124]:
+            - button [ref=e538] [cursor=pointer]: API observation source 92da2187
+            - generic [ref=e126]: Type not recorded
+        - listitem [ref=e127]:
+          - generic [ref=e128]:
+            - button [ref=e539] [cursor=pointer]: API source 7231f389
+            - generic [ref=e130]: Type not recorded
+        - listitem [ref=e131]:
+          - generic [ref=e132]:
+            - button [ref=e540] [cursor=pointer]: API observation source d77a5116
+            - generic [ref=e134]: Type not recorded
+        - listitem [ref=e135]:
+          - generic [ref=e136]:
+            - button [ref=e541] [cursor=pointer]: API source 9d078e62
+            - generic [ref=e138]: Type not recorded
+        - listitem [ref=e139]:
+          - generic [ref=e140]:
+            - button [ref=e542] [cursor=pointer]: W06 browser source
+            - generic [ref=e142]: Video
+        - listitem [ref=e143]:
+          - generic [ref=e144]:
+            - button [ref=e543] [cursor=pointer]: API source ef631631
+            - generic [ref=e146]: Type not recorded
+  - complementary "Inspiration details" [ref=e635]:
+    - generic [ref=e148]:
+      - generic [ref=e149]:
+        - paragraph [ref=e150]: Selected place
+        - heading "Inspiration details" [level=2] [ref=e636]
+      - button "Close place details" [ref=e637] [cursor=pointer]: ×
+    - generic [ref=e153]:
+      - generic [ref=e715]:
+        - heading "W11-W15 marker verification 20261127" [level=3] [ref=e716]
+        - paragraph [ref=e717]: Temporary marker verification
+        - generic [ref=e718]:
+          - term [ref=e719]: Personal note
+          - definition [ref=e720]: Temporary note for verification
+        - generic [ref=e721]:
+          - term [ref=e722]: Location
+          - definition [ref=e723]: 35.0116°, 135.7681°
+        - button "Edit" [ref=e724] [cursor=pointer]
+      - generic [ref=e725]:
+        - generic [ref=e726]:
+          - text: Title
+          - textbox "Title" [ref=e727]: W11-W15 marker verification 20261127
+          - alert
+        - generic [ref=e728]:
+          - text: Description (optional)
+          - textbox "Description (optional)" [ref=e729]: Temporary marker verification
+        - generic [ref=e730]:
+          - text: Personal note (optional)
+          - textbox "Personal note (optional)" [ref=e731]: Temporary note for verification
+        - group "Location (optional)" [ref=e732]:
+          - generic [ref=e734]:
+            - generic [ref=e735]:
+              - text: Latitude
+              - textbox "Latitude" [ref=e736]: "35.0116"
+            - generic [ref=e737]:
+              - text: Longitude
+              - textbox "Longitude" [ref=e738]: "135.7681"
+          - alert
+        - generic [ref=e739]:
+          - text: Categories (comma-separated)
+          - textbox "Categories (comma-separated)" [ref=e740]
+        - generic [ref=e741]:
+          - text: Tags (comma-separated)
+          - textbox "Tags (comma-separated)" [ref=e742]
+        - generic [ref=e743]:
+          - button "Save changes" [ref=e744] [cursor=pointer]
+          - button "Remove inspiration" [ref=e745] [cursor=pointer]
+        - alert [ref=e746]
+      - region "Sources for this inspiration" [ref=e747]:
+        - heading "Sources for this inspiration" [level=4] [ref=e748]
+        - paragraph [ref=e749]: No sources linked yet.
+        - generic [ref=e750]:
+          - combobox "Source to link" [ref=e751]:
+            - option "Choose a source…" [selected]
+            - option "W09 Synthetic Source"
+            - option "W08 source 988787c1"
+            - option "Synthetic unsupported article"
+            - option "Synthetic Kyoto Walkthrough"
+            - option "API observation source 92da2187"
+            - option "API source 7231f389"
+            - option "API observation source d77a5116"
+            - option "API source 9d078e62"
+            - option "W06 browser source"
+            - option "API source ef631631"
+          - button "Link source" [ref=e752] [cursor=pointer]
+        - alert [ref=e753]

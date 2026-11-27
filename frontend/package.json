@@ -1,0 +1,17 @@
+{
+  "name": "wanderlust-w02-globe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild app.js --bundle --minify --loader:.geojson=json --outfile=dist/app.js",
+    "check": "node --check app.js && node --check server.cjs",
+    "test": "npm run check && node test_handoff.mjs && npm run build"
+  },
+  "dependencies": {
+    "maplibre-gl": "5.24.1",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

@@ -1,0 +1,82 @@
+- main [ref=f1e2]:
+  - region "Geographic exploration" [ref=f1e3]:
+    - generic "Interactive three-dimensional Earth" [ref=f1e4]
+    - generic "Globe controls":
+      - generic [ref=f1e6]:
+        - button "＋ Add inspiration" [ref=f1e7] [cursor=pointer]
+        - button "＋ Add source" [ref=f1e8] [cursor=pointer]
+        - button "Collection 3" [ref=f1e9] [cursor=pointer]
+      - strong [ref=f1e11]: Wanderlust
+      - generic [ref=f1e12]:
+        - button "Zoom out" [ref=f1e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=f1e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=f1e15] [cursor=pointer]
+    - status [ref=f1e16]: Local globe ready · 1 located marker.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=f1e17] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Saved inspirations" [ref=f1e18]:
+    - generic [ref=f1e19]:
+      - generic [ref=f1e20]:
+        - paragraph [ref=f1e21]: Your collection
+        - heading "Saved inspirations" [level=2] [ref=f1e22]
+        - text: 3 of 3 inspirations
+      - button "Close collection" [active] [ref=f1e23] [cursor=pointer]: ×
+    - paragraph [ref=f1e24]: Every inspiration is reachable here, including places without coordinates.
+    - search "Search and filter collection" [ref=f1e25]:
+      - generic [ref=f1e26]:
+        - text: Search collection
+        - searchbox "Search collection" [ref=f1e27]
+      - generic [ref=f1e28]:
+        - generic [ref=f1e29]:
+          - text: Category
+          - combobox "Category" [ref=f1e30]:
+            - option "All categories" [selected]
+            - option "Attraction"
+        - generic [ref=f1e31]:
+          - text: Tag
+          - combobox "Tag" [ref=f1e32]:
+            - option "All tags" [selected]
+      - button "Clear filters" [ref=f1e33] [cursor=pointer]
+    - paragraph [ref=f1e34]
+    - list [ref=f1e35]:
+      - listitem [ref=f1e36]:
+        - button "W25 linked inspiration two Location not recorded" [ref=f1e37] [cursor=pointer]:
+          - generic [ref=f1e38]:
+            - strong [ref=f1e39]: W25 linked inspiration two
+            - generic [ref=f1e40]: Location not recorded
+      - listitem [ref=f1e42]:
+        - button "W25 linked inspiration one Location not recorded" [ref=f1e43] [cursor=pointer]:
+          - generic [ref=f1e44]:
+            - strong [ref=f1e45]: W25 linked inspiration one
+            - generic [ref=f1e46]: Location not recorded
+      - listitem [ref=f1e48]:
+        - button "The Jewel Changi Airport 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction" [ref=f1e49] [cursor=pointer]:
+          - generic [ref=f1e50]:
+            - strong [ref=f1e51]: The Jewel Changi Airport
+            - generic [ref=f1e52]: 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction
+    - region "Sources" [ref=f1e54]:
+      - generic [ref=f1e55]:
+        - generic [ref=f1e56]:
+          - paragraph [ref=f1e57]: Reference shelf
+          - heading "Sources" [level=2] [ref=f1e58]
+        - generic [ref=f1e59]: 2 sources
+      - button "＋ Add source" [ref=f1e60] [cursor=pointer]
+      - list [ref=f1e61]:
+        - listitem [ref=f1e62]:
+          - generic [ref=f1e63]:
+            - link "W24 disposable video source" [ref=f1e64] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=ScMzIvxBSi4
+            - generic [ref=f1e65]: YouTube
+          - generic [ref=f1e66]:
+            - button "View details" [ref=f1e67] [cursor=pointer]
+            - button "Edit" [ref=f1e68] [cursor=pointer]
+            - button "Delete" [ref=f1e69] [cursor=pointer]
+        - listitem [ref=f1e70]:
+          - generic [ref=f1e71]:
+            - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=f1e72] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I
+            - generic [ref=f1e73]: YouTube
+          - generic [ref=f1e74]:
+            - button "View details" [ref=f1e75] [cursor=pointer]
+            - button "Edit" [ref=f1e76] [cursor=pointer]
+            - button "Delete" [ref=f1e77] [cursor=pointer]

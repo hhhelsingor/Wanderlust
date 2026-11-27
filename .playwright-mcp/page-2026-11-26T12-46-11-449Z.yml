@@ -1,0 +1,1 @@
+- generic [active] [ref=e1]: "{\"status\": \"ok\", \"service\": \"backend\", \"environment\": \"w03-local\", \"revision\": \"w05-r1-local\", \"database_host\": \"db\", \"app_data_dir\": \"/var/lib/wanderlust\"}"

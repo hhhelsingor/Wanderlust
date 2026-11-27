@@ -1,0 +1,119 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]: Wanderlust · your travel journal
+      - heading "Places worth wandering toward" [level=1] [ref=e6]
+    - generic [ref=e7]: Local collection
+  - paragraph [ref=e8]: Save a spark of inspiration now, then give it a place and more meaning when you are ready.
+  - region "Save something to return to" [ref=e9]:
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: Begin an inspiration
+      - heading "Save something to return to" [level=2] [ref=e12]
+      - paragraph [ref=e13]: A title is enough. Everything else can remain unrecorded until it becomes clear.
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - text: Title *
+        - textbox "Title" [ref=e16]
+        - alert
+      - generic [ref=e17]:
+        - text: Description (optional)
+        - textbox "Description (optional)" [ref=e18]
+      - generic [ref=e19]:
+        - text: Personal note (optional)
+        - textbox "Personal note (optional)" [ref=e20]
+      - group "Location (optional)" [ref=e21]:
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - text: Latitude
+            - spinbutton "Latitude" [ref=e25]
+            - alert
+          - generic [ref=e26]:
+            - text: Longitude
+            - spinbutton "Longitude" [ref=e27]
+            - alert
+      - button "Save inspiration" [ref=e28] [cursor=pointer]
+      - alert [ref=e29]: Inspiration saved.
+  - region "Geographic exploration" [ref=e30]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - strong [ref=e34]: Explore the Earth
+          - generic [ref=e35]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=e36]:
+          - button "Zoom out" [ref=e37] [cursor=pointer]: −
+          - button "Zoom in" [ref=e38] [cursor=pointer]: +
+          - button "Reset view" [ref=e39] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=e40]
+      - status [ref=e42]: Local globe ready · no saved locations yet.
+    - complementary "Saved inspirations" [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - paragraph [ref=e46]: Your collection
+          - heading "Saved inspirations" [level=2] [ref=e47]
+        - generic [ref=e48]: 3 inspirations
+      - paragraph [ref=e49]: Every inspiration is reachable here by keyboard, including when the globe is unavailable.
+      - list [ref=e50]:
+        - listitem [ref=e86]:
+          - button "W06 browser verification 20261127 Location not recorded · Synthetic observation journey" [ref=e87] [cursor=pointer]:
+            - generic [ref=e88]:
+              - strong [ref=e89]: W06 browser verification 20261127
+              - generic [ref=e90]: Location not recorded · Synthetic observation journey
+        - listitem [ref=e92]:
+          - button "API source test two ef631631 Location not recorded" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]:
+              - strong [ref=e95]: API source test two ef631631
+              - generic [ref=e96]: Location not recorded
+        - listitem [ref=e98]:
+          - button "API source test one ef631631 Location not recorded" [ref=e99] [cursor=pointer]:
+            - generic [ref=e100]:
+              - strong [ref=e101]: API source test one ef631631
+              - generic [ref=e102]: Location not recorded
+      - generic [ref=e52]:
+        - heading "W06 browser source" [level=3] [ref=e134]
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - text: URL
+            - textbox "URL" [ref=e137]: https://www.youtube.com/watch?v=w06demo
+          - generic [ref=e138]:
+            - text: Title
+            - textbox "Title" [ref=e139]: W06 browser source
+          - generic [ref=e140]:
+            - text: Source type
+            - textbox "Source type" [ref=e141]: Video
+          - button "Save source changes" [ref=e142] [cursor=pointer]
+          - alert [ref=e143]
+        - generic [ref=e144]:
+          - heading "Supports these inspirations" [level=4] [ref=e145]
+          - paragraph [ref=e146]: Navigate back to an inspiration to manage its links.
+          - list [ref=e147]:
+            - listitem [ref=e148]: No inspirations linked yet.
+      - region "Sources" [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - paragraph [ref=e56]: Reference shelf
+            - heading "Sources" [level=2] [ref=e57]
+          - generic [ref=e80]: 2 sources
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - text: URL (optional)
+            - textbox "URL (optional)" [ref=e60]:
+              - /placeholder: https://…
+          - generic [ref=e61]:
+            - text: Title (optional)
+            - textbox "Title (optional)" [ref=e62]
+          - generic [ref=e63]:
+            - text: Source type (optional)
+            - textbox "Source type (optional)" [ref=e64]:
+              - /placeholder: Article, video, blog…
+          - button "Save source" [active] [ref=e65] [cursor=pointer]
+          - alert [ref=e66]: Source saved.
+        - list [ref=e81]:
+          - listitem [ref=e149]:
+            - generic [ref=e150]:
+              - button "W06 browser source" [ref=e151] [cursor=pointer]
+              - generic [ref=e152]: Video
+          - listitem [ref=e153]:
+            - generic [ref=e154]:
+              - button "API source ef631631" [ref=e155] [cursor=pointer]
+              - generic [ref=e156]: Type not recorded
+  - generic [ref=e67]: W-06 local journey · no map tiles, cloud APIs, or runtime AI

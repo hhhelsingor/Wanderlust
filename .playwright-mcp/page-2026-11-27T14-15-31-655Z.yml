@@ -1,0 +1,25 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "＋ Add source" [ref=e8] [cursor=pointer]
+        - button "Collection 2" [active] [ref=e9] [cursor=pointer]
+      - generic [ref=e10]:
+        - strong [ref=e11]: Wanderlust
+        - generic [ref=e12]: Drag · scroll · select a marker
+      - generic [ref=e13]:
+        - button "Zoom out" [ref=e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=e16] [cursor=pointer]
+    - navigation "Located inspirations" [ref=e73]:
+      - button "Gardens by the Bay 1.28°, 103.86°" [ref=e75] [cursor=pointer]:
+        - text: Gardens by the Bay
+        - generic [ref=e76]: 1.28°, 103.86°
+      - button "The Jewel Changi Airport 1.36°, 103.99°" [ref=e77] [cursor=pointer]:
+        - text: The Jewel Changi Airport
+        - generic [ref=e78]: 1.36°, 103.99°
+    - status [ref=e17]: Local globe ready · 2 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/

@@ -1,0 +1,213 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "Collection 10" [ref=e8] [cursor=pointer]
+      - strong [ref=e10]: Wanderlust
+      - generic [ref=e12]:
+        - button "Zoom out" [ref=e13] [cursor=pointer]: −
+        - button "Zoom in" [ref=e14] [cursor=pointer]: ＋
+        - button "Reset" [ref=e15] [cursor=pointer]
+    - navigation "Located inspirations" [ref=e16]:
+      - button "W17-19 Final Mobile Denmark 56.16°, 10.20°" [ref=e43] [cursor=pointer]:
+        - text: W17-19 Final Mobile Denmark
+        - generic [ref=e44]: 56.16°, 10.20°
+    - status [ref=e20]: Local globe ready · 1 located marker.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e21] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - complementary [aria-hidden]:
+    - generic:
+      - generic:
+        - paragraph: Your collection
+        - heading [level=2]: Saved inspirations
+        - text: 10 of 10 inspirations
+      - button: ×
+    - paragraph: Every inspiration is reachable here, including places without coordinates.
+    - search:
+      - generic:
+        - text: Search collection
+        - searchbox
+      - generic:
+        - generic:
+          - text: Category
+          - combobox
+        - generic:
+          - text: Tag
+          - combobox
+      - button: Clear filters
+    - paragraph
+    - list:
+      - listitem:
+        - button:
+          - generic:
+            - strong: W17-19 Final Mobile Denmark
+            - generic: 56.1629°, 10.2039°
+      - listitem:
+        - button:
+          - generic:
+            - strong: API observation test 92da2187
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two 7231f389
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one 7231f389
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API observation test d77a5116
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one 9d078e62
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: W06 browser verification 20261127
+            - generic: Location not recorded · Synthetic observation journey
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test two ef631631
+            - generic: Location not recorded
+      - listitem:
+        - button:
+          - generic:
+            - strong: API source test one ef631631
+            - generic: Location not recorded
+    - region:
+      - generic:
+        - generic:
+          - paragraph: Reference shelf
+          - heading [level=2]: Sources
+        - generic: 10 sources
+      - generic:
+        - generic:
+          - text: URL (optional)
+          - textbox:
+            - /placeholder: https://…
+        - generic:
+          - text: Title (optional)
+          - textbox
+        - generic:
+          - text: Source type (optional)
+          - textbox:
+            - /placeholder: Article, video, blog…
+        - button: Save source
+        - alert
+      - list:
+        - listitem:
+          - generic:
+            - button: W09 Synthetic Source
+            - generic: Article
+        - listitem:
+          - generic:
+            - button: W08 source 988787c1
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: Synthetic unsupported article
+            - generic: Article
+        - listitem:
+          - generic:
+            - button: Synthetic Kyoto Walkthrough
+            - generic: YouTube video
+        - listitem:
+          - generic:
+            - button: API observation source 92da2187
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API source 7231f389
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API observation source d77a5116
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: API source 9d078e62
+            - generic: Type not recorded
+        - listitem:
+          - generic:
+            - button: W06 browser source
+            - generic: Video
+        - listitem:
+          - generic:
+            - button: API source ef631631
+            - generic: Type not recorded
+  - complementary "Inspiration details" [ref=e25]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - paragraph [ref=e28]: Selected place
+        - heading "Inspiration details" [level=2] [ref=e29]
+      - button "Close place details" [ref=e30] [cursor=pointer]: ×
+    - generic [ref=e31]:
+      - generic [ref=e45]:
+        - heading "W17-19 Final Mobile Denmark" [level=3] [ref=e46]
+        - generic [ref=e47]:
+          - term [ref=e48]: Location
+          - definition [ref=e49]: 56.1629°, 10.2039°
+        - button "Edit" [ref=e50] [cursor=pointer]
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - text: Title
+          - textbox "Title" [ref=e53]: W17-19 Final Mobile Denmark
+          - alert
+        - generic [ref=e54]:
+          - text: Description (optional)
+          - textbox "Description (optional)" [ref=e55]
+        - generic [ref=e56]:
+          - text: Personal note (optional)
+          - textbox "Personal note (optional)" [ref=e57]
+        - group "Location (optional)" [ref=e58]:
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - text: Latitude
+              - textbox "Latitude" [ref=e62]: "56.1629"
+            - generic [ref=e63]:
+              - text: Longitude
+              - textbox "Longitude" [ref=e64]: "10.2039"
+          - alert
+        - generic [ref=e65]:
+          - text: Categories (comma-separated)
+          - textbox "Categories (comma-separated)" [ref=e66]
+        - generic [ref=e67]:
+          - text: Tags (comma-separated)
+          - textbox "Tags (comma-separated)" [ref=e68]
+        - generic [ref=e69]:
+          - button "Save changes" [ref=e70] [cursor=pointer]
+          - button "Remove inspiration" [ref=e71] [cursor=pointer]
+        - alert [ref=e72]
+      - region "Sources for this inspiration" [ref=e73]:
+        - heading "Sources for this inspiration" [level=4] [ref=e74]
+        - paragraph [ref=e75]: No sources linked yet.
+        - generic [ref=e76]:
+          - combobox "Source to link" [ref=e77]:
+            - option "Choose a source…" [selected]
+            - option "W09 Synthetic Source"
+            - option "W08 source 988787c1"
+            - option "Synthetic unsupported article"
+            - option "Synthetic Kyoto Walkthrough"
+            - option "API observation source 92da2187"
+            - option "API source 7231f389"
+            - option "API observation source d77a5116"
+            - option "API source 9d078e62"
+            - option "W06 browser source"
+            - option "API source ef631631"
+          - button "Link source" [ref=e78] [cursor=pointer]
+        - alert [ref=e79]

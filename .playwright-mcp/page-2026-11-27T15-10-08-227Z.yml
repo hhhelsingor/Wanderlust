@@ -1,0 +1,95 @@
+- main [ref=e2]:
+  - region "Geographic exploration" [ref=e3]:
+    - generic "Interactive three-dimensional Earth" [ref=e4]
+    - generic "Globe controls":
+      - generic [ref=e6]:
+        - button "＋ Add inspiration" [ref=e7] [cursor=pointer]
+        - button "＋ Add source" [ref=e8] [cursor=pointer]
+        - button "Collection 5" [ref=e48] [cursor=pointer]
+      - generic [ref=e10]:
+        - strong [ref=e11]: Wanderlust
+        - generic [ref=e12]: Drag · scroll · select a marker
+      - generic [ref=e13]:
+        - button "Zoom out" [ref=e14] [cursor=pointer]: −
+        - button "Zoom in" [ref=e15] [cursor=pointer]: ＋
+        - button "Reset" [ref=e16] [cursor=pointer]
+    - status [ref=e17]: Local globe ready · 4 located markers.
+    - link "© OpenFreeMap · © OpenStreetMap" [ref=e18] [cursor=pointer]:
+      - /url: https://openfreemap.org/
+  - dialog "Saved inspirations" [ref=e49]:
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - paragraph [ref=e52]: Your collection
+        - heading "Saved inspirations" [level=2] [ref=e53]
+        - text: 5 of 5 inspirations
+      - button "Close collection" [active] [ref=e54] [cursor=pointer]: ×
+    - paragraph [ref=e55]: Every inspiration is reachable here, including places without coordinates.
+    - search "Search and filter collection" [ref=e56]:
+      - generic [ref=e57]:
+        - text: Search collection
+        - searchbox "Search collection" [ref=e58]
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - text: Category
+          - combobox "Category" [ref=e61]:
+            - option "All categories" [selected]
+            - option "Attraction"
+        - generic [ref=e62]:
+          - text: Tag
+          - combobox "Tag" [ref=e63]:
+            - option "All tags" [selected]
+            - option "Instagrammable"
+      - button "Clear filters" [ref=e64] [cursor=pointer]
+    - paragraph [ref=e65]
+    - list [ref=e66]:
+      - listitem [ref=e67]:
+        - button "W30 Unlocated Optional Location not recorded" [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]:
+            - strong [ref=e70]: W30 Unlocated Optional
+            - generic [ref=e71]: Location not recorded
+      - listitem [ref=e73]:
+        - 'button "The Merlion 1.2868°, 103.8545° · A statue in Singapore of the mythical merlion · Attraction · #Instagrammable" [ref=e74] [cursor=pointer]':
+          - generic [ref=e75]:
+            - strong [ref=e76]: The Merlion
+            - generic [ref=e77]: "1.2868°, 103.8545° · A statue in Singapore of the mythical merlion · Attraction · #Instagrammable"
+      - listitem [ref=e79]:
+        - button "Sentosa Island 1.2494°, 103.8303° · Island off Singapore · Attraction" [ref=e80] [cursor=pointer]:
+          - generic [ref=e81]:
+            - strong [ref=e82]: Sentosa Island
+            - generic [ref=e83]: 1.2494°, 103.8303° · Island off Singapore · Attraction
+      - listitem [ref=e85]:
+        - button "Gardens by the Bay 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction" [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]:
+            - strong [ref=e88]: Gardens by the Bay
+            - generic [ref=e89]: 1.2824°, 103.8643° · Botanical Garden in Singapore · Attraction
+      - listitem [ref=e91]:
+        - button "The Jewel Changi Airport 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction" [ref=e92] [cursor=pointer]:
+          - generic [ref=e93]:
+            - strong [ref=e94]: The Jewel Changi Airport
+            - generic [ref=e95]: 1.3592°, 103.9894° · Indoor circular waterfall in the mall connected to Changi Airport in Singapore · Attraction
+    - region "Sources" [ref=e97]:
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - paragraph [ref=e100]: Reference shelf
+          - heading "Sources" [level=2] [ref=e101]
+        - generic [ref=e102]: 2 sources
+      - button "＋ Add source" [ref=e103] [cursor=pointer]
+      - list [ref=e104]:
+        - listitem [ref=e105]:
+          - generic [ref=e106]:
+            - link "Wonders of Singapore, More Travel Please" [ref=e107] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=q6WfR8H956s
+            - generic [ref=e108]: YouTube
+          - generic [ref=e109]:
+            - button "View details" [ref=e110] [cursor=pointer]
+            - button "Edit" [ref=e111] [cursor=pointer]
+            - button "Delete" [ref=e112] [cursor=pointer]
+        - listitem [ref=e113]:
+          - generic [ref=e114]:
+            - link "Best things to do in Singapore 2027 - Island Hopper TV" [ref=e115] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=hm5EwcGzJ9I
+            - generic [ref=e116]: YouTube
+          - generic [ref=e117]:
+            - button "View details" [ref=e118] [cursor=pointer]
+            - button "Edit" [ref=e119] [cursor=pointer]
+            - button "Delete" [ref=e120] [cursor=pointer]

@@ -1,0 +1,64 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]: Wanderlust · W-02 feasibility slice
+      - heading "Places worth wandering toward" [level=1] [ref=e6]
+    - generic [ref=e7]: Synthetic collection
+  - paragraph [ref=e8]: A local, tactile globe for exploring saved inspirations. Drag to turn the Earth, scroll to travel closer, or use the collection below.
+  - region "Geographic exploration" [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - strong [ref=e13]: Explore the Earth
+          - generic [ref=e14]: Drag · scroll · select a marker
+        - generic "Globe view controls" [ref=e15]:
+          - button "Zoom out" [ref=e16] [cursor=pointer]: −
+          - button "Zoom in" [ref=e17] [cursor=pointer]: +
+          - button "Reset view" [ref=e18] [cursor=pointer]
+      - generic "Interactive three-dimensional Earth" [ref=e19]
+      - status [ref=e21]: Local globe ready · 6 located markers · collection is always available.
+    - complementary "Synthetic inspirations" [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: Your collection
+          - heading "Synthetic inspirations" [level=2] [ref=e26]
+        - generic [ref=e27]: 7 records
+      - paragraph [ref=e28]: Every record is reachable by keyboard, including when the globe is unavailable.
+      - list [ref=e29]:
+        - listitem [ref=e30]:
+          - button "Aurora over Tromsø 69.6492°, 18.9553° · Northern light trail" [ref=e31] [cursor=pointer]:
+            - generic [ref=e32]:
+              - strong [ref=e33]: Aurora over Tromsø
+              - generic [ref=e34]: 69.6492°, 18.9553° · Northern light trail
+        - listitem [ref=e36]:
+          - button "Tea terraces of Munnar 10.0889°, 77.0595° · A green hillside ritual" [ref=e37] [cursor=pointer]:
+            - generic [ref=e38]:
+              - strong [ref=e39]: Tea terraces of Munnar
+              - generic [ref=e40]: 10.0889°, 77.0595° · A green hillside ritual
+        - listitem [ref=e42]:
+          - button "Lanterns in Kyoto 35.0116°, 135.7681° · Evening walk" [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]:
+              - strong [ref=e45]: Lanterns in Kyoto
+              - generic [ref=e46]: 35.0116°, 135.7681° · Evening walk
+        - listitem [ref=e48]:
+          - button "Quiet lanes of Nara 35.0211°, 135.7622° · Deer and old gardens" [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]:
+              - strong [ref=e51]: Quiet lanes of Nara
+              - generic [ref=e52]: 35.0211°, 135.7622° · Deer and old gardens
+        - listitem [ref=e54]:
+          - button "Same horizon · north -33.8568°, 151.2153° · Harbour light" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]:
+              - strong [ref=e57]: Same horizon · north
+              - generic [ref=e58]: "-33.8568°, 151.2153° · Harbour light"
+        - listitem [ref=e60]:
+          - button "Same horizon · south -33.8568°, 151.2153° · A second perspective" [ref=e61] [cursor=pointer]:
+            - generic [ref=e62]:
+              - strong [ref=e63]: Same horizon · south
+              - generic [ref=e64]: "-33.8568°, 151.2153° · A second perspective"
+        - listitem [ref=e66]:
+          - button "A recipe still to place Coordinates not recorded" [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]:
+              - strong [ref=e69]: A recipe still to place
+              - generic [ref=e70]: Coordinates not recorded
+      - generic [ref=e72]: Select a marker or collection item to see its coordinates.
+  - generic [ref=e73]: W-02 local experiment · no map tiles, cloud APIs, or saved data
